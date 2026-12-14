@@ -1,5 +1,5 @@
 // 사이트 전체 설정. 도메인을 사면 SITE_URL만 바꾸면 됩니다.
-export const SITE_URL = 'https://mathpamine.funyou4529.workers.dev';
+export const SITE_URL = 'https://mathpamine.com';
 export const SITE_NAME = 'Mathpamine';
 export const SITE_TAGLINE = '수학이 재밌어지는 순간';
 export const SITE_DESCRIPTION =

@@ -6,5 +6,9 @@
   "assets": {
     "directory": "./dist",
     "not_found_handling": "404-page"
-  }
+  },
+  // 정식 주소. 예전 workers.dev 주소는 끈다(검색엔진에 같은 글이 두 주소로 잡히지 않게).
+  "routes": [{ "pattern": "mathpamine.com", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false
 }
