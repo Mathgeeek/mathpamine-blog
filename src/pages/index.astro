@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import PostCard from '../components/PostCard.astro';
+import { getPosts } from '../lib/posts';
+import { SITE_NAME, SITE_DESCRIPTION } from '../site.config.mjs';
+const posts = await getPosts();
+const categories = [...new Set(posts.map((p) => p.data.category))];
+const jsonLd = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE_NAME, url: Astro.site?.href, description: SITE_DESCRIPTION, inLanguage: 'ko-KR' }];
+---
+<Base jsonLd={jsonLd}>
+  <section class="hero-home">
+    <div class="wrap">
+      <p class="eyebrow">수학 이야기 블로그</p>
+      <h1>“어? 진짜?”<br />수학이 <span class="hl">재밌어지는</span> 순간을 모았어요</h1>
+      <p class="lead">공식 외우기 대신, 신기한 질문 하나에서 출발해 끝까지 직접 따라가 봅니다. 초등학생부터 어른까지 누구나 읽을 수 있게 썼어요.</p>
+      {categories.length > 0 && (
+        <div class="chips">{categories.map((c) => <a class="chip chip-lg" href={`/posts/#${c}`}>{c}</a>)}</div>
+      )}
+    </div>
+  </section>
+  <section class="wrap">
+    <h2 class="section-title">새로 올라온 이야기</h2>
+    <div class="grid">{posts.map((p, i) => <PostCard post={p} eager={i < 2} />)}</div>
+  </section>
+</Base>

@@ -1,0 +1,22 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getPosts } from '../../lib/posts';
+const posts = await getPosts();
+const groups = new Map<string, typeof posts>();
+for (const p of posts) groups.set(p.data.category, [...(groups.get(p.data.category) ?? []), p]);
+---
+<Base title="모든 글" description="Mathpamine에 올라온 수학 이야기를 주제별로 모았습니다.">
+  <div class="wrap-narrow page">
+    <h1>모든 글</h1>
+    {[...groups].map(([cat, list]) => (
+      <section class="cat-group" id={cat}>
+        <h2>{cat} <small>{list.length}편</small></h2>
+        <ul class="post-list">
+          {list.map((p) => (
+            <li><a href={`/${p.id}/`}>{p.data.title}</a><time datetime={p.data.pubDate.toISOString()}>{p.data.pubDate.toLocaleDateString('ko-KR')}</time></li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
+</Base>
