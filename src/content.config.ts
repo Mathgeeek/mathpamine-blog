@@ -17,7 +17,10 @@ const posts = defineCollection({
       heroImage: image(),
       heroAlt: z.string(),
       mpId: z.string().optional(),
-      faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
+      // 글 연결(문어발 구조). slug = 연결할 글의 폴더 이름. 아직 없는 글이면 화면에는 안 나오고 '글연결_현황.md'의 '써야 할 글'에 올라간다.
+      // prerequisites: 이 글이 어렵다면 먼저 읽을 기초 개념 글 / related: 같이 보면 좋은 글
+      prerequisites: z.array(z.object({ slug: z.string(), why: z.string().optional() })).default([]),
+      related: z.array(z.object({ slug: z.string(), why: z.string().optional() })).default([]),
       draft: z.boolean().default(false),
     }),
 });

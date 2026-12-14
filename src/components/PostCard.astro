@@ -2,7 +2,6 @@
 import { Image } from 'astro:assets';
 const { post, eager = false } = Astro.props;
 const d = post.data;
-const date = d.pubDate.toLocaleDateString('ko-KR', { year: 'numeric', month: 'long', day: 'numeric' });
 ---
 <article class="card">
   <a href={`/${post.id}/`} class="card-link">
@@ -11,7 +10,6 @@ const date = d.pubDate.toLocaleDateString('ko-KR', { year: 'numeric', month: 'lo
       <span class="chip">{d.category}</span>
       <h3 class="card-title">{d.title}</h3>
       <p class="card-desc">{d.description}</p>
-      <time datetime={d.pubDate.toISOString()} class="meta">{date}</time>
     </div>
   </a>
 </article>

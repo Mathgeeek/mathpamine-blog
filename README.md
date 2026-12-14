@@ -20,9 +20,12 @@ tags: ["몬티 홀", "확률"]
 heroImage: ./01-thumbnail.jpg  # 대표 그림 (16:9 권장)
 heroAlt: "대표 그림 설명"
 mpId: "MP-0002"
-faq:                         # 선택: 검색엔진용 자주 묻는 질문
-  - q: "질문"
-    a: "답 (수식 기호 $ 없이 글로)"
+prerequisites:               # 이 글이 어렵다면 먼저 읽을 기초 개념 글 (폴더 이름)
+  - slug: multiplication-rule
+    why: "왜 연결하는지 한 줄"
+related:                     # 같이 보면 좋은 글
+  - slug: birthday-problem-probability
+    why: "한 줄 설명"
 draft: false                 # true면 공개 사이트에 안 나옵니다
 ---
 ```
@@ -33,6 +36,13 @@ draft: false                 # true면 공개 사이트에 안 나옵니다
    - 그림: `![그림 설명](./02-image.jpg)` — 설명(alt)은 검색에 쓰이니 꼭 적습니다.
    - 정답 숨기기: `<details class="answer"><summary>정답 보기</summary>` … `</details>` (앞뒤에 빈 줄)
 5. 저장소에 올리면(main 브랜치) 1~2분 뒤 사이트에 반영됩니다.
+
+## 글 연결(문어발 구조)
+
+- 아직 없는 글도 slug로 미리 연결해 둘 수 있습니다. 화면에는 그 글이 생길 때 자동으로 나타납니다.
+- 예정 글의 제목은 `src/data/planned-posts.json`에 적습니다.
+- `npm run links`를 실행하면 `글연결_현황.md`에 **써야 할 글 목록**(많이 연결된 순)과 연결 현황이 정리됩니다.
+- 글에는 날짜를 표시하지 않습니다(검색엔진용 구조화데이터에만 들어감).
 
 ## 광고 자리
 

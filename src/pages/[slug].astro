@@ -16,11 +16,14 @@ const d = post.data;
 const { Content, headings } = await render(post);
 const toc = headings.filter((h) => h.depth === 2);
 const og = await getImage({ src: d.heroImage, width: 1200, format: 'jpg' });
-const date = d.pubDate.toLocaleDateString('ko-KR', { year: 'numeric', month: 'long', day: 'numeric' });
-const plain = (post.body ?? '').replace(/\$\$[\s\S]*?\$\$|\$[^$]*\$|[#>*|`\-\[\]()!]/g, '');
-const minutes = Math.max(1, Math.round(plain.replace(/\s/g, '').length / 500));
 const url = new URL(`/${post.id}/`, Astro.site).href;
-const related = all.filter((p) => p.id !== post.id).sort((a, b) => Number(b.data.category === d.category) - Number(a.data.category === d.category)).slice(0, 3);
+const byId = new Map(all.map((p) => [p.id, p]));
+const pick = (list: { slug: string; why?: string }[]) => list.filter((l) => byId.has(l.slug)).map((l) => ({ post: byId.get(l.slug)!, why: l.why }));
+const prereqs = pick(d.prerequisites);
+const relatedLinks = pick(d.related);
+// 직접 연결한 글 외에 같은 분야 최신 글로 카드 3개를 채운다
+const linkedIds = new Set([post.id, ...prereqs.map((x) => x.post.id), ...relatedLinks.map((x) => x.post.id)]);
+const moreCards = all.filter((p) => !linkedIds.has(p.id)).sort((a, b) => Number(b.data.category === d.category) - Number(a.data.category === d.category)).slice(0, 3);
 
 const jsonLd: object[] = [
   {
@@ -47,13 +50,6 @@ const jsonLd: object[] = [
     ],
   },
 ];
-if (d.faq.length) {
-  jsonLd.push({
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: d.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
-  });
-}
 ---
 <Base title={d.seoTitle ?? d.title} description={d.description} image={og.src} type="article" jsonLd={jsonLd}
   publishedTime={d.pubDate.toISOString()} modifiedTime={(d.updatedDate ?? d.pubDate).toISOString()}>
@@ -61,7 +57,6 @@ if (d.faq.length) {
     <header class="post-head wrap-narrow">
       <nav class="crumbs" aria-label="현재 위치"><a href="/">홈</a> › <a href={`/posts/#${d.category}`}>{d.category}</a></nav>
       <h1>{d.title}</h1>
-      <p class="meta"><time datetime={d.pubDate.toISOString()}>{date}</time> · 약 {minutes}분 읽기</p>
     </header>
     <figure class="hero wrap-narrow">
       <Image src={d.heroImage} alt={d.heroAlt} widths={[480, 800, 1200]} sizes="(max-width: 760px) 100vw, 720px" loading="eager" fetchpriority="high" />
@@ -76,13 +71,26 @@ if (d.faq.length) {
       <div class="prose">
         <Content />
       </div>
+      {prereqs.length > 0 && (
+        <aside class="links-box prereq">
+          <h2>이 글이 어렵게 느껴졌다면</h2>
+          <p>아래 기초 개념을 먼저 읽고 오면 훨씬 쉽게 따라올 수 있어요.</p>
+          <ul>{prereqs.map(({ post: p, why }) => <li><a href={`/${p.id}/`}>{p.data.title}</a>{why && <span class="why">{why}</span>}</li>)}</ul>
+        </aside>
+      )}
+      {relatedLinks.length > 0 && (
+        <aside class="links-box">
+          <h2>같이 보면 좋은 글</h2>
+          <ul>{relatedLinks.map(({ post: p, why }) => <li><a href={`/${p.id}/`}>{p.data.title}</a>{why && <span class="why">{why}</span>}</li>)}</ul>
+        </aside>
+      )}
       {d.tags.length > 0 && <ul class="tags" aria-label="태그">{d.tags.map((t) => <li>#{t}</li>)}</ul>}
     </div>
   </article>
-  {related.length > 0 && (
+  {moreCards.length > 0 && (
     <section class="wrap related">
-      <h2>함께 읽으면 좋은 글</h2>
-      <div class="grid">{related.map((p) => <PostCard post={p} />)}</div>
+      <h2>다른 이야기도 읽어 보세요</h2>
+      <div class="grid">{moreCards.map((p) => <PostCard post={p} />)}</div>
     </section>
   )}
   {ADSENSE_CLIENT && ADSENSE_IN_ARTICLE_SLOT && (

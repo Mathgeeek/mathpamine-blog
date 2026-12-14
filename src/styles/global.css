@@ -94,8 +94,8 @@ a:hover { color: var(--accent); }
 .prose tr:last-child td { border-bottom: 0; }
 .prose .katex-display { overflow-x: auto; overflow-y: hidden; padding: 8px 0; margin: 20px 0; }
 .prose .katex { font-size: 1.05em; }
-/* 문장 속 분수가 윗줄·아랫줄과 겹치지 않도록 그 줄만 간격을 넓힘 */
-.prose p:has(.mfrac), .prose li:has(.mfrac), .prose td:has(.mfrac), .prose th:has(.mfrac) { line-height: 2.3; }
+/* 문장 속 분수는 큰 크기(displaystyle)로 그려지고, 그 줄만 자동으로 높아진다 */
+.prose .katex .mord.mtight, .prose .katex .mfrac .vlist { line-height: normal; }
 .prose .katex .mfrac { padding: 0 .1em; }
 .prose details.answer { margin: 20px 0; background: var(--sky-soft); border-radius: var(--radius); padding: 14px 20px; }
 .prose details.answer summary { cursor: pointer; font-weight: 700; color: #2b56b3; }
@@ -127,3 +127,14 @@ a:hover { color: var(--accent); }
   .logo-text { font-size: 1.05rem; }
   .post-list li { flex-direction: column; gap: 2px; }
 }
+
+/* 글 연결 상자 */
+.links-box { margin: 48px 0 0; padding: 20px 22px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line); }
+.links-box h2 { font-size: 1.1rem; margin: 0 0 4px; }
+.links-box p { margin: 0 0 10px; color: var(--muted); font-size: .95rem; }
+.links-box ul { list-style: none; padding: 0; margin: 0; }
+.links-box li { margin: 6px 0; }
+.links-box a { font-weight: 600; text-decoration: none; }
+.links-box a:hover { text-decoration: underline; }
+.links-box .why { display: block; color: var(--muted); font-size: .88rem; font-weight: 400; }
+.links-box.prereq { background: var(--mint-soft); border-color: transparent; }
