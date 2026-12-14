@@ -12,3 +12,7 @@ export const AUTHOR_NAME = 'Mathpamine';
 export const ADSENSE_CLIENT = '';
 // 본문 중간 광고 단위 ID (애드센스에서 '디스플레이/인아티클 광고' 단위를 만들면 생김)
 export const ADSENSE_IN_ARTICLE_SLOT = '';
+
+// 검색엔진 소유 확인 코드 (content="..." 안의 값만 넣음)
+export const NAVER_SITE_VERIFICATION = '20dfc5a7cb966b4e3fd7eb6f4f0cd5f6fa157b17';
+export const GOOGLE_SITE_VERIFICATION = '';
