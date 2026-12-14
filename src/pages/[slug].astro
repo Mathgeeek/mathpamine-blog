@@ -70,7 +70,7 @@ if (d.faq.length) {
       {toc.length > 2 && (
         <details class="toc" open>
           <summary>이 글의 순서</summary>
-          <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+          <ul>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ul>
         </details>
       )}
       <div class="prose">
