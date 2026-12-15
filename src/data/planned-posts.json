@@ -4,11 +4,6 @@
     "title": "거듭제곱: 같은 수를 여러 번 곱하면 왜 폭발할까",
     "type": "기초개념"
   },
-  "prime-factorization-cryptography": {
-    "title": "곱하기는 쉬운데 거꾸로는 왜 어려울까: 소인수분해와 암호",
-    "type": "이야기",
-    "mpId": "MP-0040"
-  },
   "square-root": {
     "title": "제곱근(루트)이란 무엇일까: 제곱을 거꾸로 되돌리는 수",
     "type": "기초개념"
