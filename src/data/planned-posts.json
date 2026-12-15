@@ -1,18 +1,8 @@
 {
   "_설명": "아직 쓰지 않았지만 다른 글이 연결하고 있는 글 목록. 글을 쓰면 이 목록에서 지우고 src/content/posts/<slug>/ 를 만든다. type: 기초개념 = 짧은 개념 설명 글, 이야기 = 메인 이야기 글",
-  "simpsons-paradox": {
-    "title": "두 집단에서 모두 앞섰는데 합치면 뒤진다? 심프슨의 역설",
-    "type": "이야기",
-    "mpId": "MP-0010"
-  },
   "exponents-and-powers": {
     "title": "거듭제곱: 같은 수를 여러 번 곱하면 왜 폭발할까",
     "type": "기초개념"
-  },
-  "dividing-by-zero": {
-    "title": "왜 0으로 나누면 안 될까: 6÷0과 0÷0이 막히는 이유",
-    "type": "이야기",
-    "mpId": "MP-0011"
   },
   "prime-factorization-cryptography": {
     "title": "곱하기는 쉬운데 거꾸로는 왜 어려울까: 소인수분해와 암호",
