@@ -1,26 +1,26 @@
 {
   "_설명": "아직 쓰지 않았지만 다른 글이 연결하고 있는 글 목록. 글을 쓰면 이 목록에서 지우고 src/content/posts/<slug>/ 를 만든다. type: 기초개념 = 짧은 개념 설명 글, 이야기 = 메인 이야기 글",
-  "square-root": {
-    "title": "제곱근(루트)이란 무엇일까: 제곱을 거꾸로 되돌리는 수",
+  "negative-times-negative": {
+    "title": "음수 곱하기 음수는 왜 양수일까: 규칙을 지키려는 수학의 선택",
+    "type": "기초개념",
+    "mpId": "MP-0014"
+  },
+  "fibonacci-and-golden-ratio": {
+    "title": "앞의 두 수를 더했을 뿐인데 황금비가 나온다: 피보나치 수열",
+    "type": "이야기",
+    "mpId": "MP-0029"
+  },
+  "logarithm": {
+    "title": "로그란 무엇일까: 거듭제곱을 거꾸로 묻는 수",
     "type": "기초개념"
   },
-  "weighted-average": {
-    "title": "가중평균이란 무엇일까: 똑같이 나누는 평균이 틀릴 때",
+  "function-basics": {
+    "title": "함수란 무엇일까: 값을 넣으면 답이 딱 하나 나오는 규칙",
     "type": "기초개념"
   },
-  "circle-division-by-chords": {
-    "title": "1, 2, 4, 8, 16 다음은 32가 아니다? 원 위 점들의 반전",
+  "complex-multiplication-rotation": {
+    "title": "복소수를 곱하면 왜 회전이 될까: 허수 i의 기하학",
     "type": "이야기",
-    "mpId": "MP-0059"
-  },
-  "benfords-law": {
-    "title": "무작위 숫자의 첫 자리는 왜 1이 가장 많을까: 벤포드의 법칙",
-    "type": "이야기",
-    "mpId": "MP-0066"
-  },
-  "hilberts-hotel": {
-    "title": "만실인데 방이 또 남는다? 무한을 보여 주는 힐베르트 호텔",
-    "type": "이야기",
-    "mpId": "MP-0003"
+    "mpId": "MP-0021"
   }
 }
