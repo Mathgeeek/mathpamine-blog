@@ -102,7 +102,7 @@ a:hover { color: var(--accent); }
 /* 문장 속 수식이 중간에서 두 줄로 쪼개지지 않게 한다(예: '14 ×' / '30 + 15') */
 .prose .katex-html { white-space: nowrap; }
 /* 분수가 든 문장 속 수식은 위아래로 숨 쉴 틈을 조금 준다(윗줄·아랫줄 글자에 닿지 않게) */
-.prose .katex:has(.mfrac) { display: inline-block; padding: .2em 0; }
+.prose .katex:has(.mfrac) { display: inline-block; padding: .3em 0; }
 .prose .katex .mfrac { padding: 0 .1em; }
 .prose details.answer { margin: 20px 0; background: var(--sky-soft); border-radius: var(--radius); padding: 14px 20px; }
 .prose details.answer summary { cursor: pointer; font-weight: 700; color: #2b56b3; }

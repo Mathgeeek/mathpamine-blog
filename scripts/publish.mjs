@@ -1,4 +1,4 @@
-// 원샷 발행: 03_콘텐츠작업의 완성 글을 사이트로 복사 → 빌드·점검 → 글 연결 보고서 → 발행본·발행대장 기록 → (옵션) 커밋·푸시
+// 원샷 발행: 03_콘텐츠작업의 완성 글을 사이트로 복사 → 빌드·점검 → 화면 검사 → 글 연결 보고서 → 발행본·발행대장 기록 → (옵션) 커밋·푸시
 // 실행(05_블로그사이트에서): node scripts/publish.mjs <작업폴더이름> [<작업폴더이름> ...] [--push]
 // 각 작업폴더에 필요한 것:
 //   발행.json  {"slug":"monty-hall-problem","contentId":"MP-0002-B1","topicId":"MP-0002","version":"블로그 초안 v2 (GPT 검증 반영)","file":"블로그/초안_v2.md"}
@@ -42,6 +42,7 @@ for (const f of folders) {
 writeFileSync('src/data/planned-posts.json', JSON.stringify(planned, null, 2) + '\n');
 
 run('npm run build'); // 실패하면 여기서 멈춤(기호 노출 점검 포함)
+run('npm run check:render'); // 휴대폰·PC 화면 검사(수식 겹침·넘침, 그림, 링크). 실패하면 여기서 멈춤
 run('npm run links');
 
 // 발행본 보존 + 발행대장
