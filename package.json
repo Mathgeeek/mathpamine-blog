@@ -8,7 +8,8 @@
     "build": "astro build && node scripts/check-output.mjs",
     "preview": "astro preview",
     "check": "astro check",
-    "links": "node scripts/link-report.mjs"
+    "links": "node scripts/link-report.mjs",
+    "publish": "node scripts/publish.mjs"
   },
   "dependencies": {
     "@astrojs/markdown-remark": "^7.4.0",
