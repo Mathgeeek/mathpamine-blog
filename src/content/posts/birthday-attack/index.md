@@ -12,9 +12,13 @@ prerequisites:
     why: "23명 중 생일이 같은 사람이 있을 확률이 절반을 넘는 이유"
   - slug: counting-pairs
     why: "사람 수가 늘면 짝의 수는 훨씬 빨리 늘어난다"
+  - slug: exponents-and-powers
+    why: "2의 128제곱처럼 큰 수가 얼마나 큰지"
 related:
   - slug: pigeonhole-principle
     why: "지문이 겹치는 문서가 반드시 존재한다는 증명"
+  - slug: prime-factorization-cryptography
+    why: "암호를 지키는 또 하나의 수학: 곱하기는 쉽고 거꾸로는 어렵다"
 ---
 
 "100만 원을 지급한다"는 계약서에 전자 서명을 했습니다. 그런데 나중에 상대가 내민 건 "1억 원을 지급한다"는 계약서예요. 서명은 진짜이고, 위조 검사도 통과합니다.

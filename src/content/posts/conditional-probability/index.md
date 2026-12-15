@@ -17,6 +17,10 @@ related:
     why: "사회자가 문 하나를 열어 준 뒤 확률은 어떻게 바뀔까"
   - slug: birthday-problem-probability
     why: "앞사람들과 겹치지 않았다는 조건 아래 확률을 차례로 곱하기"
+  - slug: simpsons-paradox
+    why: "기준 집단을 나누면 비율이 뒤집히는 역설"
+  - slug: dividing-by-zero
+    why: "P(A) > 0 조건이 붙는 이유: 0으로는 나눌 수 없다"
 ---
 
 친구가 컵 속에서 공정한 주사위를 흔들어 던지고는 손으로 가렸습니다. "6이 나왔을까?" 하고 물으면, 확률은 $\frac{1}{6}$이죠.

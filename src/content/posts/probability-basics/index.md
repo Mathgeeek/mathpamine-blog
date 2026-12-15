@@ -16,6 +16,8 @@ related:
     why: "'일어나지 않을 확률'로 거꾸로 구하는 법"
   - slug: monty-hall-problem
     why: "경우를 잘못 세면 직감이 얼마나 틀리는지 보여 주는 문제"
+  - slug: permutations-and-combinations
+    why: "경우의 수를 빠르게 세는 방법"
 ---
 
 친구가 주사위 두 개를 내밀며 내기를 제안합니다.
