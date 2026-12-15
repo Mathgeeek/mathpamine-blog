@@ -15,6 +15,8 @@ prerequisites:
 related:
   - slug: birthday-problem-probability
     why: "여사건으로 '23명 중 생일이 겹칠 확률'을 구합니다"
+  - slug: birthday-attack
+    why: "여사건으로 해시 충돌 확률을 구하는 실제 예"
 ---
 
 17세기 프랑스에 '슈발리에 드 메레'라는 이름으로 알려진 도박 좋아하는 귀족이 있었습니다. 그는 주사위 내기 두 가지를 놓고 고민했다고 해요. (주사위는 공정하고, 던질 때마다 결과가 서로 영향을 주지 않는다고 할게요.)

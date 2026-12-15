@@ -16,9 +16,13 @@ prerequisites:
     why: "2의 128제곱처럼 큰 수가 얼마나 큰지"
 related:
   - slug: pigeonhole-principle
-    why: "지문이 겹치는 문서가 반드시 존재한다는 증명"
+    why: "지문이 겹치는 문서가 반드시 존재할 수밖에 없는 원리"
   - slug: prime-factorization-cryptography
     why: "암호를 지키는 또 하나의 수학: 곱하기는 쉽고 거꾸로는 어렵다"
+  - slug: square-root
+    why: "√N 근처에서 겹친다는 말 속 제곱근"
+  - slug: complement-event
+    why: "'겹치지 않을 확률'을 1에서 빼는 계산"
 ---
 
 "100만 원을 지급한다"는 계약서에 전자 서명을 했습니다. 그런데 나중에 상대가 내민 건 "1억 원을 지급한다"는 계약서예요. 서명은 진짜이고, 위조 검사도 통과합니다.

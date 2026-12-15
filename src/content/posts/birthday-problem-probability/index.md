@@ -22,7 +22,7 @@ related:
   - slug: monty-hall-problem
     why: "직감을 배신하는 또 하나의 확률 문제"
   - slug: pigeonhole-principle
-    why: "366명이면 '반드시' 겹친다는 걸 증명하는 방법"
+    why: "367명이면 '반드시' 겹친다는 걸 증명하는 방법"
   - slug: birthday-attack
     why: "생일 문제가 실제로 쓰이는 곳: 암호 보안"
 ---
