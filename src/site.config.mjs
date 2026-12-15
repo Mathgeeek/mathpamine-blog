@@ -19,4 +19,4 @@ export const GOOGLE_SITE_VERIFICATION = '';
 
 // 구글 애널리틱스 4 측정 ID ('G-XXXXXXXXXX'). 비어 있으면 방문 통계 코드가 들어가지 않습니다.
 // 실제 사이트(mathpamine.com)에서만 동작하고, 내 컴퓨터 미리 보기·화면 검사에서는 기록하지 않습니다.
-export const GA_MEASUREMENT_ID = '';
+export const GA_MEASUREMENT_ID = 'G-885KMJLQ8M';
