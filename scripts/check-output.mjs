@@ -16,6 +16,9 @@ const problems = [];
 for (const f of files) {
   let html = readFileSync(f, 'utf8');
   const main = html.split('<main')[1]?.split('</main>')[0] ?? '';
+  // 취소선은 글에서 쓰지 않는다. 생기면 대개 '100~200' 같은 범위 표기가 잘못 바뀐 것
+  const del = main.match(/<(del|s|strike)[\s>][\s\S]*?<\/\1>/);
+  if (del) problems.push(`${f}: 취소선(<${del[1]}>) → "${del[0].replace(/<[^>]+>/g, '').slice(0, 40)}" (물결 ~ 범위 표기가 취소선으로 바뀌었는지 확인)`);
   if (main.includes('katex-error')) problems.push(`${f}: 수식 오류(katex-error)`);
   // 수식(katex)·스크립트 제거 후 눈에 보이는 글자만 검사
   const text = main
