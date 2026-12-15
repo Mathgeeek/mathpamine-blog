@@ -1,7 +1,9 @@
 ---
 import '../styles/global.css';
 import Seo from '../components/Seo.astro';
-import { SITE_NAME, ADSENSE_CLIENT, NAVER_SITE_VERIFICATION, GOOGLE_SITE_VERIFICATION } from '../site.config.mjs';
+import { SITE_NAME, SITE_URL, ADSENSE_CLIENT, NAVER_SITE_VERIFICATION, GOOGLE_SITE_VERIFICATION, GA_MEASUREMENT_ID } from '../site.config.mjs';
+const gaOn = import.meta.env.PROD && GA_MEASUREMENT_ID;
+const siteHost = new URL(SITE_URL).hostname;
 const props = Astro.props;
 const year = new Date().getFullYear();
 const path = Astro.url.pathname;
@@ -18,6 +20,21 @@ const path = Astro.url.pathname;
     <Seo {...props} />
     {NAVER_SITE_VERIFICATION && <meta name="naver-site-verification" content={NAVER_SITE_VERIFICATION} />}
     {GOOGLE_SITE_VERIFICATION && <meta name="google-site-verification" content={GOOGLE_SITE_VERIFICATION} />}
+    {gaOn && (
+      <script is:inline define:vars={{ id: GA_MEASUREMENT_ID, host: siteHost }}>
+        // 실제 사이트 주소(www 포함)에서만 방문 통계를 기록한다
+        if (location.hostname === host || location.hostname === 'www.' + host) {
+          window.dataLayer = window.dataLayer || [];
+          window.gtag = function () { dataLayer.push(arguments); };
+          gtag('js', new Date());
+          gtag('config', id);
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+          document.head.appendChild(s);
+        }
+      </script>
+    )}
     {ADSENSE_CLIENT && (
       <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`} crossorigin="anonymous"></script>
     )}
