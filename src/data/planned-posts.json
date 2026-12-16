@@ -1,25 +1,26 @@
 {
   "_설명": "아직 쓰지 않았지만 다른 글이 연결하고 있는 글 목록. 글을 쓰면 이 목록에서 지우고 src/content/posts/<slug>/ 를 만든다. type: 기초개념 = 짧은 개념 설명 글, 이야기 = 메인 이야기 글",
-  "eulers-number-e": {
-    "title": "자연상수 e는 왜 2.71828…일까: 이자를 계속 쪼개면 만나는 수",
+  "radians-and-degrees": {
+    "title": "각도를 왜 360도가 아니라 π(라디안)로 잴까: 호도법이 만들어진 이유",
     "type": "기초개념"
   },
-  "dot-product": {
-    "title": "벡터의 내적은 왜 이렇게 계산할까: 두 화살표가 얼마나 같은 방향인지 재는 법",
+  "determinant": {
+    "title": "행렬식(ad−bc)은 왜 이렇게 정했을까: 변환이 넓이를 몇 배로 바꾸는지 재는 수",
     "type": "기초개념"
   },
-  "variance-and-standard-deviation": {
-    "title": "분산과 표준편차란 무엇일까: 왜 편차를 그냥 더하지 않고 제곱할까",
-    "type": "기초개념"
-  },
-  "accuracy-paradox": {
-    "title": "정확도 99%인 AI가 쓸모없을 수도 있다: 정확도의 역설",
+  "regression-to-the-mean": {
+    "title": "어제 잘한 선수는 오늘 왜 못할까: 평균으로의 회귀",
     "type": "이야기",
-    "mpId": "MP-0665"
+    "mpId": "MP-0323"
   },
-  "klein-bottle": {
-    "title": "안과 밖이 없고 가장자리마저 없는 병: 클라인 병",
+  "braess-paradox": {
+    "title": "길을 하나 더 뚫었는데 모두 더 늦게 도착한다? 브라에스의 역설",
     "type": "이야기",
-    "mpId": "MP-0074"
+    "mpId": "MP-0063"
+  },
+  "mutilated-chessboard": {
+    "title": "체스판의 마주 보는 두 모서리를 자르면 도미노로 덮을 수 있을까?",
+    "type": "이야기",
+    "mpId": "MP-0051"
   }
 }

@@ -16,6 +16,8 @@ related:
     why: "친구 수의 평균도 가중평균처럼 비중이 달라져요"
   - slug: variance-and-standard-deviation
     why: "평균만으로는 모르는 '흩어진 정도'를 재는 법"
+  - slug: regression-to-the-mean
+    why: "잘한 다음엔 평균 쪽으로 돌아오는 통계 현상"
 ---
 
 A반은 10명이고 평균이 80점이에요. B반은 30명이고 평균이 90점이에요. 두 반을 합친 40명의 평균은 몇 점일까요?
