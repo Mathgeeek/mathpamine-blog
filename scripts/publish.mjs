@@ -62,6 +62,15 @@ for (const d of done) {
 writeFileSync(ledgerPath, ledger);
 console.log('✓ 발행본·발행대장 기록');
 
+// 15편째마다 감사 묶음(글모음 md + 휴대폰 화면 PDF)을 90_운영자료/품질감사/묶음_N-M/에 자동 생성
+const total = new Set([...ledger.matchAll(/mathpamine\.com\/([a-z0-9-]+)\//g)].map((m) => m[1])
+  .filter((s) => existsSync(join('src/content/posts', s, 'index.md')))).size;
+const lastMult = Math.floor(total / 15) * 15;
+if (lastMult >= 15 && !existsSync(join(ROOT, '90_운영자료/품질감사', `묶음_${lastMult - 14}-${lastMult}`))) {
+  run(`node scripts/audit-bundle.mjs ${lastMult}`);
+  console.log(`★ 발행 ${total}편: 15편 감사 묶음 생성 → 보고 때 글모음 md와 화면 PDF를 첨부할 것`);
+}
+
 if (push) {
   run('git add -A');
   run(`git commit -q -m "새 글 ${done.length}편: ${done.map((d) => d.slug).join(', ')}" -m "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"`);
