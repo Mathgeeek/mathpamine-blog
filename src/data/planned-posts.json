@@ -1,25 +1,25 @@
 {
   "_설명": "아직 쓰지 않았지만 다른 글이 연결하고 있는 글 목록. 글을 쓰면 이 목록에서 지우고 src/content/posts/<slug>/ 를 만든다. type: 기초개념 = 짧은 개념 설명 글, 이야기 = 메인 이야기 글",
-  "limit-basics": {
-    "title": "극한이란 무엇일까: 닿지 않고도 어디로 가는지 아는 법",
+  "trigonometric-functions": {
+    "title": "삼각함수(sin·cos)란 무엇일까: 직각삼각형에서 원 위의 회전까지",
     "type": "기초개념"
   },
-  "fourier-series-epicycles": {
-    "title": "빙글빙글 도는 원들로 그림을 그릴 수 있을까: 푸리에 급수",
+  "what-is-pi": {
+    "title": "원주율 π는 왜 3.14159…일까: 다각형으로 원을 가둬 구하는 법",
+    "type": "기초개념"
+  },
+  "colliding-blocks-pi": {
+    "title": "블록이 부딪힌 횟수를 세었더니 원주율 π가 나온다?",
     "type": "이야기",
-    "mpId": "MP-0023"
+    "mpId": "MP-0030"
   },
-  "geometric-series": {
-    "title": "등비수열과 등비급수: 두 배씩 커지거나 반씩 줄어드는 수의 합",
-    "type": "기초개념"
-  },
-  "pythagorean-theorem": {
-    "title": "피타고라스 정리는 왜 성립할까: a²+b²=c²을 그림으로 확인하기",
-    "type": "기초개념"
-  },
-  "mobius-strip": {
-    "title": "종이띠를 한 번 비틀면 안과 밖이 사라진다: 뫼비우스의 띠",
+  "floating-point-error": {
+    "title": "컴퓨터는 왜 0.1 + 0.2를 0.30000000000000004로 계산할까",
     "type": "이야기",
-    "mpId": "MP-0073"
+    "mpId": "MP-0157"
+  },
+  "vector-basics": {
+    "title": "벡터란 무엇일까: 크기와 방향을 한꺼번에 담는 화살표",
+    "type": "기초개념"
   }
 }

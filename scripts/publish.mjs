@@ -72,7 +72,13 @@ if (lastMult >= 15 && !existsSync(join(ROOT, '90_운영자료/품질감사', `�
 }
 
 if (push) {
-  run('git add -A');
+  // 사이트 파일만 올린다: 새 글 폴더 + 이 스크립트가 고친 파일. git add -A 는 다른 작업의 메모·그림까지 공개 저장소에 올려서 쓰지 않는다(2026-12-16).
+  const paths = [...done.map((d) => `src/content/posts/${d.slug}`), 'src/data/planned-posts.json', '글연결_현황.md']
+    .filter((p) => existsSync(p));
+  run(`git add -- ${paths.map((p) => `"${p}"`).join(' ')}`);
+  const stray = execSync('git status --porcelain --untracked-files=all', { encoding: 'utf8' })
+    .split('\n').filter((l) => l && !/^[MADR] /.test(l));
+  if (stray.length) console.log(`(올리지 않은 파일 ${stray.length}개:)\n${stray.join('\n')}`);
   run(`git commit -q -m "새 글 ${done.length}편: ${done.map((d) => d.slug).join(', ')}" -m "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"`);
   run('git push -q');
   console.log('✓ 푸시 완료. 1~3분 뒤 https://mathpamine.com 에 반영');
