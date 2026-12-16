@@ -9,7 +9,7 @@ export const AUTHOR_NAME = 'Mathpamine';
 
 // 구글 애드센스 승인 후 'ca-pub-XXXXXXXXXXXXXXXX' 형태로 넣습니다.
 // 비어 있으면 광고 코드와 광고 자리가 화면에 전혀 나타나지 않습니다.
-export const ADSENSE_CLIENT = '';
+export const ADSENSE_CLIENT = 'ca-pub-2729923240782909';
 // ads.txt와 소유 확인 메타 태그도 ADSENSE_CLIENT 값으로 자동 생성됩니다 (/ads.txt).
 // 본문 중간 광고 단위 ID (애드센스에서 '디스플레이/인아티클 광고' 단위를 만들면 생김)
 export const ADSENSE_IN_ARTICLE_SLOT = '';
