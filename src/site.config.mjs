@@ -10,6 +10,7 @@ export const AUTHOR_NAME = 'Mathpamine';
 // 구글 애드센스 승인 후 'ca-pub-XXXXXXXXXXXXXXXX' 형태로 넣습니다.
 // 비어 있으면 광고 코드와 광고 자리가 화면에 전혀 나타나지 않습니다.
 export const ADSENSE_CLIENT = '';
+// ads.txt와 소유 확인 메타 태그도 ADSENSE_CLIENT 값으로 자동 생성됩니다 (/ads.txt).
 // 본문 중간 광고 단위 ID (애드센스에서 '디스플레이/인아티클 광고' 단위를 만들면 생김)
 export const ADSENSE_IN_ARTICLE_SLOT = '';
 
@@ -20,3 +21,6 @@ export const GOOGLE_SITE_VERIFICATION = '';
 // 구글 애널리틱스 4 측정 ID ('G-XXXXXXXXXX'). 비어 있으면 방문 통계 코드가 들어가지 않습니다.
 // 실제 사이트(mathpamine.com)에서만 동작하고, 내 컴퓨터 미리 보기·화면 검사에서는 기록하지 않습니다.
 export const GA_MEASUREMENT_ID = 'G-885KMJLQ8M';
+
+// 문의 페이지(/contact/)에 보여 줄 이메일. 비어 있으면 문의 페이지 링크가 메뉴에 나타나지 않습니다.
+export const CONTACT_EMAIL = '';
