@@ -3,8 +3,8 @@
 // 찾는 것(오류 → 종료 코드 1):
 //   - 문장 속 수식이 윗줄·아랫줄 글자나 다른 수식과 겹침, 글 폭 밖으로 넘침
 //   - 페이지 전체가 가로로 넘침(휴대폰에서 옆으로 밀림)
+//   - 표·블록 수식이 화면 폭보다 넓어 일부가 잘려 보임(옆으로 밀어야 보임)
 //   - 그림이 안 뜸, 사이트 안 링크가 없는 페이지를 가리킴
-// 경고(멈추지 않음): 블록 수식이 폭보다 넓어 옆으로 밀어야 보임
 // 문제가 있으면 render-check/ 폴더에 해당 문단 화면을 저장한다(저장소에는 안 올라감).
 import { createServer } from 'node:http';
 import { readFileSync, existsSync, statSync, readdirSync, mkdirSync, rmSync } from 'node:fs';
@@ -108,8 +108,12 @@ for (const slug of slugs) {
         const box = (u.k.closest('p,li,td,th,blockquote,h2,h3') || prose).getBoundingClientRect();
         if (u.g.r > box.right + 2 && !u.k.closest('.table-wrap')) report('수식이 글 폭 밖으로 넘침');
       }
+      // 가로 넘침: 표·블록 수식이 화면 폭보다 넓으면 휴대폰에서 일부가 잘려 보임(옆으로 밀어야 보임) → 실패
+      prose.querySelectorAll('.table-wrap').forEach((d) => {
+        if (d.scrollWidth > d.clientWidth + 1) mark(d.querySelector('th,td') || d, 'error', `표가 화면 폭보다 넓어 잘림(${d.scrollWidth}px > ${d.clientWidth}px)`, (d.querySelector('tr')?.textContent));
+      });
       prose.querySelectorAll('.katex-display').forEach((d) => {
-        if (d.scrollWidth > d.clientWidth + 1) mark(d, 'warn', '블록 수식이 폭보다 넓어 옆으로 밀어야 보임');
+        if (d.scrollWidth > d.clientWidth + 1) mark(d, 'error', `블록 수식이 화면 폭보다 넓어 잘림(${d.scrollWidth}px > ${d.clientWidth}px)`);
       });
       document.querySelectorAll('img').forEach((i) => { if (!i.naturalWidth) mark(i, 'error', `그림이 안 뜸: ${i.getAttribute('src')}`, i.alt); });
       if (document.documentElement.scrollWidth > window.innerWidth + 1) found.push({ kind: 'error', msg: `페이지가 가로로 넘침(${document.documentElement.scrollWidth}px)`, text: '' });
