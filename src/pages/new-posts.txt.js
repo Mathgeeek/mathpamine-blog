@@ -15,7 +15,8 @@ export async function GET({ site }) {
     `# 전체 ${posts.length}편`,
     '',
   ];
-  return new Response(head.concat(lines).join('\n') + '\n', {
+  // 맨 앞 BOM: 정적 호스팅이 charset 없이 text/plain으로 보내도 브라우저·AI가 UTF-8로 읽게 한다
+  return new Response('\uFEFF' + head.concat(lines).join('\n') + '\n', {
     headers: { 'Content-Type': 'text/plain; charset=utf-8' },
   });
 }
