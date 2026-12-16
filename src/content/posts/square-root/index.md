@@ -21,6 +21,8 @@ related:
     why: "음수를 제곱하면 왜 양수가 될까"
   - slug: complex-multiplication-rotation
     why: "제곱해서 -1이 되는 수를 만들면 생기는 일"
+  - slug: irrational-numbers
+    why: "√2는 왜 끝내 분수로 쓸 수 없을까"
 ---
 
 한 변이 1인 정사각형 색종이는 넓이가 1이에요. 그럼 넓이가 2인 정사각형은 한 변이 얼마일까요?

@@ -1,26 +1,25 @@
 {
   "_설명": "아직 쓰지 않았지만 다른 글이 연결하고 있는 글 목록. 글을 쓰면 이 목록에서 지우고 src/content/posts/<slug>/ 를 만든다. type: 기초개념 = 짧은 개념 설명 글, 이야기 = 메인 이야기 글",
-  "sigma-notation": {
-    "title": "시그마(Σ)는 왜 이렇게 쓸까: 긴 덧셈을 한 줄로 줄이는 기호",
+  "integral-basics": {
+    "title": "적분이란 무엇일까: 잘게 쪼개서 더하면 넓이가 되는 이유",
     "type": "기초개념"
   },
-  "natural-numbers-sum-minus-one-twelfth": {
-    "title": "1+2+3+…가 정말 -1/12일까: 유명 수학 영상이 숨긴 것",
+  "friendship-paradox": {
+    "title": "왜 내 친구들은 나보다 친구가 더 많을까: 친구의 역설",
     "type": "이야기",
-    "mpId": "MP-0061"
+    "mpId": "MP-0064"
   },
-  "matrix-multiplication": {
-    "title": "행렬은 왜 같은 자리끼리 곱하지 않을까: 변환을 이어 붙이는 규칙",
-    "type": "기초개념",
-    "mpId": "MP-0020"
-  },
-  "square-cube-law": {
-    "title": "거인이 현실에 있을 수 없는 이유: 제곱-세제곱 법칙",
+  "harmonic-series-book-stacking": {
+    "title": "책을 쌓으면 탁자 밖으로 끝없이 뻗어 나갈 수 있을까: 조화급수",
     "type": "이야기",
-    "mpId": "MP-0065"
+    "mpId": "MP-0891"
   },
-  "derivative-basics": {
-    "title": "미분이란 무엇일까: 순간의 빠르기를 재는 방법",
+  "factorial-and-zero-factorial": {
+    "title": "팩토리얼(n!)이란 무엇일까: 0!은 왜 1일까",
+    "type": "기초개념"
+  },
+  "irrational-numbers": {
+    "title": "무리수란 무엇일까: √2는 왜 끝내 분수로 쓸 수 없을까",
     "type": "기초개념"
   }
 }

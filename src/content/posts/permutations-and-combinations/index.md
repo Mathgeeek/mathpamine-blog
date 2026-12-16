@@ -19,6 +19,8 @@ related:
     why: "짝의 수가 확률을 키우는 예"
   - slug: circle-division-by-chords
     why: "조합으로 원 위 점들이 만드는 조각 세기"
+  - slug: factorial-and-zero-factorial
+    why: "3×2×1을 3!로 쓰는 이유와 0!이 1인 까닭"
 ---
 
 우리 반에서 후보 다섯 명이 나왔어요. A, B, C, D, E예요. 투표로 두 명을 뽑는데, 한 번은 반장과 부반장을 뽑고, 다른 한 번은 청소 대표 두 명을 뽑아요.
