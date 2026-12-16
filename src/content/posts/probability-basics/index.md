@@ -9,7 +9,7 @@ heroImage: ./01-thumbnail.jpg
 heroAlt: "주사위 두 개와 확률 공식을 보여 주는 그림"
 related:
   - slug: birthday-problem-probability
-    why: "이 방법으로 '23명 중 생일이 겹칠 확률'을 구해 봅니다"
+    why: "이 방법으로 '23명 중 생일이 겹칠 확률'을 구해 봐요"
   - slug: multiplication-rule
     why: "여러 일이 연달아 일어날 확률을 구하는 법"
   - slug: complement-event

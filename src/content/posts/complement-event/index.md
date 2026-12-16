@@ -14,7 +14,7 @@ prerequisites:
     why: "'한 번도 안 나올 확률'을 곱해서 구하는 이유"
 related:
   - slug: birthday-problem-probability
-    why: "여사건으로 '23명 중 생일이 겹칠 확률'을 구합니다"
+    why: "여사건으로 '23명 중 생일이 겹칠 확률'을 구해요"
   - slug: birthday-attack
     why: "여사건으로 해시 충돌 확률을 구하는 실제 예"
 ---
