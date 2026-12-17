@@ -21,6 +21,8 @@ related:
     why: "피보나치 수를 차례로 더하는 긴 덧셈을 한 줄로 쓰는 기호"
   - slug: natural-numbers-sum-minus-one-twelfth
     why: "1+2+3+…처럼 끝없이 더하면 어떻게 될까"
+  - slug: collatz-conjecture
+    why: "규칙 하나로 다음 수를 정하는데 아직 아무도 끝을 증명하지 못한 수열"
 ---
 
 1, 1, 2, 3, 5, 8, 13, 21. 다음에 올 수는 무엇일까요?

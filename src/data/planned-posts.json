@@ -1,26 +1,25 @@
 {
   "_설명": "아직 쓰지 않았지만 다른 글이 연결하고 있는 글 목록. 글을 쓰면 이 목록에서 지우고 src/content/posts/<slug>/ 를 만든다. type: 기초개념 = 짧은 개념 설명 글, 이야기 = 메인 이야기 글",
-  "radians-and-degrees": {
-    "title": "각도를 왜 360도가 아니라 π(라디안)로 잴까: 호도법이 만들어진 이유",
+  "100-prisoners-problem": {
+    "title": "100명의 죄수가 자기 번호를 찾는 기적의 전략: 100명의 죄수 문제",
+    "type": "이야기",
+    "mpId": "MP-0840"
+  },
+  "bayes-theorem": {
+    "title": "베이즈 정리란 무엇일까: 새 증거를 만나면 확률은 어떻게 바뀔까",
     "type": "기초개념"
   },
-  "determinant": {
-    "title": "행렬식(ad−bc)은 왜 이렇게 정했을까: 변환이 넓이를 몇 배로 바꾸는지 재는 수",
+  "normal-distribution": {
+    "title": "정규분포란 무엇일까: 키와 시험 점수가 종 모양으로 모이는 이유",
     "type": "기초개념"
   },
-  "regression-to-the-mean": {
-    "title": "어제 잘한 선수는 오늘 왜 못할까: 평균으로의 회귀",
+  "collatz-conjecture": {
+    "title": "어느 수에서 시작해도 결국 1이 될까: 아직 풀리지 않은 콜라츠 추측",
     "type": "이야기",
-    "mpId": "MP-0323"
+    "mpId": "MP-0213"
   },
-  "braess-paradox": {
-    "title": "길을 하나 더 뚫었는데 모두 더 늦게 도착한다? 브라에스의 역설",
-    "type": "이야기",
-    "mpId": "MP-0063"
-  },
-  "mutilated-chessboard": {
-    "title": "체스판의 마주 보는 두 모서리를 자르면 도미노로 덮을 수 있을까?",
-    "type": "이야기",
-    "mpId": "MP-0051"
+  "inverse-matrix": {
+    "title": "역행렬이란 무엇일까: 행렬의 나눗셈과 되돌릴 수 없는 변환",
+    "type": "기초개념"
   }
 }
