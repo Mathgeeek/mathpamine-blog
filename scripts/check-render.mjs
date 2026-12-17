@@ -54,6 +54,8 @@ const links = new Map(); // href -> 처음 나온 글
 for (const slug of slugs) {
   for (const v of VIEWS) {
     const page = await browser.newPage({ viewport: { width: v.w, height: v.h }, deviceScaleFactor: 2 });
+    // 광고(애드센스) 등 외부 요청은 막는다: 계속 통신해서 networkidle이 오지 않음(2026-12-17)
+    await page.route((u) => !u.href.startsWith(base), (r) => r.abort());
     await page.goto(`${base}/${slug}/`, { waitUntil: 'networkidle' });
     await page.evaluate(async () => {
       document.querySelectorAll('img[loading="lazy"]').forEach((i) => { i.loading = 'eager'; });
