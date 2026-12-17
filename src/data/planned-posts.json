@@ -5,14 +5,6 @@
     "type": "이야기",
     "mpId": "MP-0840"
   },
-  "bayes-theorem": {
-    "title": "베이즈 정리란 무엇일까: 새 증거를 만나면 확률은 어떻게 바뀔까",
-    "type": "기초개념"
-  },
-  "normal-distribution": {
-    "title": "정규분포란 무엇일까: 키와 시험 점수가 종 모양으로 모이는 이유",
-    "type": "기초개념"
-  },
   "collatz-conjecture": {
     "title": "어느 수에서 시작해도 결국 1이 될까: 아직 풀리지 않은 콜라츠 추측",
     "type": "이야기",
