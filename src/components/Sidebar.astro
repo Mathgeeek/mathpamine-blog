@@ -1,0 +1,68 @@
+---
+// 왼쪽 목차: PC(1024px 이상)는 고정 사이드바, 휴대폰은 '목차' 버튼으로 여는 서랍. JS 없이 체크박스 + <details>.
+import { getPosts } from '../lib/posts';
+import { levels, courses, courseTree, coursePosts, storyTopics } from '../lib/curriculum';
+const { currentSlug = '', currentCourse = '', currentCategory = '' } = Astro.props;
+const all = await getPosts();
+const topics = storyTopics(all);
+---
+<input type="checkbox" id="side-toggle" class="side-toggle" aria-hidden="true" tabindex="-1" />
+<label for="side-toggle" class="side-open" aria-label="목차 열기">
+  <span aria-hidden="true">☰</span> 목차
+</label>
+<label for="side-toggle" class="side-scrim" aria-hidden="true"></label>
+<aside class="sidebar" aria-label="사이트 목차">
+  <div class="side-top">
+    <b>목차</b>
+    <label for="side-toggle" class="side-close" aria-label="목차 닫기">✕</label>
+  </div>
+  <section class="side-sec">
+    <h2 class="side-h"><a href="/curriculum/">교과 개념</a></h2>
+    {levels.map((lv) => (
+      <div class="side-level">
+        <p class="side-level-name">{lv.name}</p>
+        <ul class="side-courses">
+          {lv.courses.map((c) => {
+            const n = coursePosts(all, c).length;
+            const info = courses[c];
+            if (n === 0) return <li class="side-course soon">{info.name} <small>준비 중</small></li>;
+            return (
+              <li class="side-course">
+                <details open={c === currentCourse}>
+                  <summary><a href={`/curriculum/${c}/`}>{info.name}</a> <small>{n}편</small></summary>
+                  {courseTree(all, c).filter((u) => u.posts.length > 0).map((u) => (
+                    <div class="side-unit">
+                      <p class="side-unit-name">{u.unit}</p>
+                      <ol>
+                        {u.posts.map((p) => (
+                          <li><a href={`/${p.id}/`} aria-current={p.id === currentSlug ? 'page' : undefined}>{p.data.title.split(/[:：]/)[0]}</a></li>
+                        ))}
+                      </ol>
+                    </div>
+                  ))}
+                </details>
+              </li>
+            );
+          })}
+        </ul>
+      </div>
+    ))}
+  </section>
+  <section class="side-sec">
+    <h2 class="side-h"><a href="/posts/">수학 이야기</a></h2>
+    <ul class="side-topics">
+      {topics.map(([cat, list]) => (
+        <li>
+          <details open={cat === currentCategory}>
+            <summary>{cat} <small>{list.length}편</small></summary>
+            <ul>
+              {list.map((p) => (
+                <li><a href={`/${p.id}/`} aria-current={p.id === currentSlug ? 'page' : undefined}>{p.data.title}</a></li>
+              ))}
+            </ul>
+          </details>
+        </li>
+      ))}
+    </ul>
+  </section>
+</aside>

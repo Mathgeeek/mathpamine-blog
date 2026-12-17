@@ -5,6 +5,7 @@ import 'katex/dist/katex.min.css';
 import Base from '../layouts/Base.astro';
 import PostCard from '../components/PostCard.astro';
 import { getPosts } from '../lib/posts';
+import { courses, coursePosts } from '../lib/curriculum';
 import { SITE_NAME, AUTHOR_NAME, ADSENSE_CLIENT, ADSENSE_IN_ARTICLE_SLOT } from '../site.config.mjs';
 
 export async function getStaticPaths() {
@@ -24,6 +25,16 @@ const relatedLinks = pick(d.related);
 // 직접 연결한 글 외에 같은 분야 최신 글로 카드 3개를 채운다
 const linkedIds = new Set([post.id, ...prereqs.map((x) => x.post.id), ...relatedLinks.map((x) => x.post.id)]);
 const moreCards = all.filter((p) => !linkedIds.has(p.id)).sort((a, b) => Number(b.data.category === d.category) - Number(a.data.category === d.category)).slice(0, 3);
+
+// 교과 개념 글: 같은 과정의 order 기준 이전·다음 개념
+const courseInfo = d.course ? courses[d.course] : undefined;
+const siblings = d.course ? coursePosts(all, d.course) : [];
+const idx = siblings.findIndex((p) => p.id === post.id);
+const prevConcept = idx > 0 ? siblings[idx - 1] : undefined;
+const nextConcept = idx >= 0 && idx < siblings.length - 1 ? siblings[idx + 1] : undefined;
+const crumb = courseInfo
+  ? { name: `교과 개념 · ${courseInfo.name}`, href: `/curriculum/${d.course}/` }
+  : { name: d.category, href: `/posts/#${d.category}` };
 
 const jsonLd: object[] = [
   {
@@ -45,17 +56,18 @@ const jsonLd: object[] = [
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: '홈', item: new URL('/', Astro.site).href },
-      { '@type': 'ListItem', position: 2, name: d.category, item: new URL(`/posts/#${encodeURIComponent(d.category)}`, Astro.site).href },
+      { '@type': 'ListItem', position: 2, name: crumb.name, item: courseInfo ? new URL(crumb.href, Astro.site).href : new URL(`/posts/#${encodeURIComponent(d.category)}`, Astro.site).href },
       { '@type': 'ListItem', position: 3, name: d.title, item: url },
     ],
   },
 ];
 ---
 <Base title={d.seoTitle ?? d.title} description={d.description} image={og.src} type="article" jsonLd={jsonLd}
-  publishedTime={d.pubDate.toISOString()} modifiedTime={(d.updatedDate ?? d.pubDate).toISOString()}>
+  publishedTime={d.pubDate.toISOString()} modifiedTime={(d.updatedDate ?? d.pubDate).toISOString()}
+  side={{ currentSlug: post.id, currentCourse: d.course, currentCategory: d.category }}>
   <article class="post">
     <header class="post-head wrap-narrow">
-      <nav class="crumbs" aria-label="현재 위치"><a href="/">홈</a> › <a href={`/posts/#${d.category}`}>{d.category}</a></nav>
+      <nav class="crumbs" aria-label="현재 위치"><a href="/">홈</a> › <a href={crumb.href}>{crumb.name}</a></nav>
       <h1>{d.title}</h1>
     </header>
     <figure class="hero wrap-narrow">
@@ -71,6 +83,12 @@ const jsonLd: object[] = [
       <div class="prose">
         <Content />
       </div>
+      {(prevConcept || nextConcept) && (
+        <nav class="concept-nav" aria-label="이전·다음 개념">
+          {prevConcept && <a class="prev" href={`/${prevConcept.id}/`}><span>← 이전 개념</span><b>{prevConcept.data.title.split(/[:：]/)[0]}</b></a>}
+          {nextConcept && <a class="next" href={`/${nextConcept.id}/`}><span>다음 개념 →</span><b>{nextConcept.data.title.split(/[:：]/)[0]}</b></a>}
+        </nav>
+      )}
       {prereqs.length > 0 && (
         <aside class="links-box prereq">
           <h2>이 글이 어렵게 느껴졌다면</h2>

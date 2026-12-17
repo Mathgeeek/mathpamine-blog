@@ -1,0 +1,19 @@
+{
+  "_note": "교과 개념 글 과정과 대단원 순서 (2022 개정). 글 머리말의 course는 id, unit은 units 안의 이름과 똑같이 쓴다. 중학교는 교육과정 영역 이름을 대단원으로 쓴다(교과글_대기열.md).",
+  "levels": [
+    { "name": "중학교", "courses": ["middle-1", "middle-2", "middle-3"] },
+    { "name": "고등학교", "courses": ["common-1", "common-2", "algebra", "calculus-1", "prob-stat", "calculus-2", "geometry"] }
+  ],
+  "courses": {
+    "middle-1": { "name": "중1", "fullName": "중학교 1학년", "units": ["수와 연산", "변화와 관계", "도형과 측정", "자료와 가능성"] },
+    "middle-2": { "name": "중2", "fullName": "중학교 2학년", "units": ["수와 연산", "변화와 관계", "도형과 측정", "자료와 가능성"] },
+    "middle-3": { "name": "중3", "fullName": "중학교 3학년", "units": ["수와 연산", "변화와 관계", "도형과 측정", "자료와 가능성"] },
+    "common-1": { "name": "공통수학1", "fullName": "공통수학1", "units": ["다항식", "방정식과 부등식", "경우의 수", "행렬"] },
+    "common-2": { "name": "공통수학2", "fullName": "공통수학2", "units": ["도형의 방정식", "집합과 명제", "함수와 그래프"] },
+    "algebra": { "name": "대수", "fullName": "대수", "units": ["지수함수와 로그함수", "삼각함수", "수열"] },
+    "calculus-1": { "name": "미적분Ⅰ", "fullName": "미적분Ⅰ", "units": ["함수의 극한과 연속", "미분", "적분"] },
+    "prob-stat": { "name": "확률과 통계", "fullName": "확률과 통계", "units": ["경우의 수", "확률", "통계"] },
+    "calculus-2": { "name": "미적분Ⅱ", "fullName": "미적분Ⅱ", "units": ["수열의 극한", "미분법", "적분법"] },
+    "geometry": { "name": "기하", "fullName": "기하", "units": ["이차곡선", "공간도형과 공간좌표", "벡터"] }
+  }
+}

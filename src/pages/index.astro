@@ -14,7 +14,7 @@ const jsonLd = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SI
       <h1>“어? 진짜?”<br />수학이 <span class="hl">재밌어지는</span> 순간을 모았어요</h1>
       <p class="lead">공식 외우기 대신, 신기한 질문 하나에서 출발해 끝까지 직접 따라가 봅니다. 초등학생부터 어른까지 누구나 읽을 수 있게 썼어요.</p>
       {categories.length > 0 && (
-        <div class="chips">{categories.map((c) => <a class="chip chip-lg" href={`/posts/#${c}`}>{c}</a>)}</div>
+        <div class="chips">{categories.map((c) => <a class="chip chip-lg" href={c === "교과 개념" ? "/curriculum/" : `/posts/#${c}`}>{c}</a>)}</div>
       )}
     </div>
   </section>

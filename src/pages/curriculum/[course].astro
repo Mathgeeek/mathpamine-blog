@@ -1,0 +1,38 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getPosts } from '../../lib/posts';
+import { courses, coursePosts, courseTree } from '../../lib/curriculum';
+
+export async function getStaticPaths() {
+  const all = await getPosts();
+  // 글이 1편 이상 있는 과정만 페이지를 만든다(빈 페이지 만들지 않음)
+  return Object.keys(courses).filter((c) => coursePosts(all, c).length > 0).map((c) => ({ params: { course: c }, props: { course: c, all } }));
+}
+const { course, all } = Astro.props;
+const info = courses[course];
+const tree = courseTree(all, course);
+const n = coursePosts(all, course).length;
+const jsonLd = [{
+  '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: '홈', item: new URL('/', Astro.site).href },
+    { '@type': 'ListItem', position: 2, name: '교과 개념', item: new URL('/curriculum/', Astro.site).href },
+    { '@type': 'ListItem', position: 3, name: info.name, item: new URL(`/curriculum/${course}/`, Astro.site).href },
+  ],
+}];
+---
+<Base title={`${info.fullName} 수학 개념 정리`} description={`${info.fullName} 수학을 2022 개정 교과서 단원 순서대로 정리했어요. 대단원별로 개념 글을 차례대로 읽을 수 있어요.`} jsonLd={jsonLd} side={{ currentCourse: course }}>
+  <div class="wrap-narrow page">
+    <nav class="crumbs" aria-label="현재 위치"><a href="/">홈</a> › <a href="/curriculum/">교과 개념</a></nav>
+    <h1>{info.fullName} 수학 개념</h1>
+    <p>2022 개정 교과서 단원 순서대로 읽으면 돼요. 지금 {n}편, 계속 채우고 있어요.</p>
+    {tree.map((u) => (
+      <section class="unit-block">
+        <h2>{u.unit}</h2>
+        {u.posts.length > 0
+          ? <ol>{u.posts.map((p) => <li><a href={`/${p.id}/`}>{p.data.title}</a></li>)}</ol>
+          : <p class="soon">준비 중이에요.</p>}
+      </section>
+    ))}
+  </div>
+</Base>

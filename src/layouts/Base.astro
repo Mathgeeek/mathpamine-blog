@@ -1,12 +1,15 @@
 ---
 import '../styles/global.css';
 import Seo from '../components/Seo.astro';
+import Sidebar from '../components/Sidebar.astro';
 import { SITE_NAME, SITE_URL, ADSENSE_CLIENT, NAVER_SITE_VERIFICATION, GOOGLE_SITE_VERIFICATION, GA_MEASUREMENT_ID, CONTACT_EMAIL } from '../site.config.mjs';
 const gaOn = import.meta.env.PROD && GA_MEASUREMENT_ID;
 const siteHost = new URL(SITE_URL).hostname;
 const props = Astro.props;
 const year = new Date().getFullYear();
 const path = Astro.url.pathname;
+// side: 왼쪽 목차에서 지금 위치 표시 { currentSlug, currentCourse, currentCategory }
+const side = props.side ?? {};
 ---
 <!doctype html>
 <html lang="ko">
@@ -49,11 +52,13 @@ const path = Astro.url.pathname;
         </a>
         <nav class="nav" aria-label="주요 메뉴">
           <a href="/" aria-current={path === '/' ? 'page' : undefined}>홈</a>
+          <a href="/curriculum/" aria-current={path.startsWith('/curriculum') ? 'page' : undefined}>교과 개념</a>
           <a href="/posts/" aria-current={path.startsWith('/posts') ? 'page' : undefined}>모든 글</a>
           <a href="/about/" aria-current={path.startsWith('/about') ? 'page' : undefined}>소개</a>
         </nav>
       </div>
     </header>
+    <Sidebar {...side} />
     <main id="main">
       <slot />
     </main>
