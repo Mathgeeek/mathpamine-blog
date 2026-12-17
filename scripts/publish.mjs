@@ -82,4 +82,6 @@ if (push) {
   run(`git commit -q -m "새 글 ${done.length}편: ${done.map((d) => d.slug).join(', ')}" -m "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"`);
   run('git push -q');
   console.log('✓ 푸시 완료. 1~3분 뒤 https://mathpamine.com 에 반영');
+  // 반영되면 네이버·Bing에 새 글 주소를 바로 알린다(IndexNow). 실패해도 발행에는 영향 없음
+  try { run(`node scripts/indexnow.mjs ${done.map((d) => d.slug).join(' ')} --wait`); } catch { console.log('IndexNow 알림 실패(발행은 완료)'); }
 } else console.log('(--push 없이 실행: 커밋·푸시는 하지 않음)');

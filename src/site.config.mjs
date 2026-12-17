@@ -24,3 +24,7 @@ export const GA_MEASUREMENT_ID = 'G-885KMJLQ8M';
 
 // 문의 페이지(/contact/)에 보여 줄 이메일. 비어 있으면 문의 페이지 링크가 메뉴에 나타나지 않습니다.
 export const CONTACT_EMAIL = 'hello@mathpamine.com';
+
+// IndexNow 키: 새 글·수정 글 주소를 네이버·Bing에 바로 알릴 때 쓴다(구글은 참여 안 함).
+// 사이트에 /<키>.txt 파일(public 폴더)이 같은 값으로 있어야 한다. 바꾸면 그 파일도 같이 바꿀 것.
+export const INDEXNOW_KEY = '273bd56b85244e55cc46c0290009778e';

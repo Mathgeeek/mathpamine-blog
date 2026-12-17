@@ -6,7 +6,7 @@ const all = await getPosts();
 const total = all.filter((p) => p.data.course).length;
 ---
 <Base title="교과 개념" description="중1부터 고등학교 선택 과목까지, 2022 개정 교과서 단원 순서대로 수학 개념을 하나씩 설명해요.">
-  <div class="wrap-narrow page">
+  <div class="wrap-narrow page curriculum-page">
     <h1>교과 개념</h1>
     <p>2022 개정 교과서의 단원 순서를 따라 개념을 하나씩 풀어 써요. 중1부터 차례로 채우는 중이에요. 지금 {total}편.</p>
     {levels.map((lv) => (

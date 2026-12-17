@@ -8,4 +8,8 @@ import Base from '../layouts/Base.astro';
     <p>주소가 바뀌었거나 삭제된 글일 수 있어요.</p>
     <p><a class="btn" href="/">홈으로 가기</a></p>
   </div>
+  <script is:inline>
+    // 없는 주소로 들어온 경우: 어떤 주소였는지, 어디서 왔는지 기록
+    if (window.gtag) gtag('event', 'page_not_found', { page_path: location.pathname + location.search, page_referrer: document.referrer || '(direct)' });
+  </script>
 </Base>

@@ -83,6 +83,7 @@ const jsonLd: object[] = [
       <div class="prose">
         <Content />
       </div>
+      <div id="read-end" aria-hidden="true"></div>
       {(prevConcept || nextConcept) && (
         <nav class="concept-nav" aria-label="이전·다음 개념">
           {prevConcept && <a class="prev" href={`/${prevConcept.id}/`}><span>← 이전 개념</span><b>{prevConcept.data.title.split(/[:：]/)[0]}</b></a>}

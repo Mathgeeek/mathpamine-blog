@@ -26,7 +26,26 @@ const side = props.side ?? {};
     {gaOn && (
       <script is:inline define:vars={{ id: GA_MEASUREMENT_ID, host: siteHost }}>
         // 실제 사이트 주소(www 포함)에서만 방문 통계를 기록한다
-        if (location.hostname === host || location.hostname === 'www.' + host) {
+        (function () {
+          if (location.hostname !== host && location.hostname !== 'www.' + host) return;
+          // 내 방문 제외: ?me=1 로 한 번 들어오면 이 브라우저에서는 GA4를 불러오지 않는다. ?me=0 으로 해제.
+          var me = new URLSearchParams(location.search).get('me');
+          var note = '';
+          try {
+            if (me === '1') { localStorage.setItem('mp_me', '1'); note = '이 브라우저의 방문은 이제 통계에서 빠져요 (해제: ?me=0)'; }
+            if (me === '0') { localStorage.removeItem('mp_me'); note = '이 브라우저의 방문을 다시 통계에 기록해요'; }
+            var excluded = localStorage.getItem('mp_me') === '1';
+          } catch (e) { excluded = false; }
+          if (note) {
+            document.addEventListener('DOMContentLoaded', function () {
+              var b = document.createElement('div');
+              b.textContent = note;
+              b.style.cssText = 'position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:9999;background:#333;color:#fff;padding:10px 16px;border-radius:8px;font-size:14px';
+              document.body.appendChild(b);
+              setTimeout(function () { b.remove(); }, 4000);
+            });
+          }
+          if (excluded) return;
           window.dataLayer = window.dataLayer || [];
           window.gtag = function () { dataLayer.push(arguments); };
           gtag('js', new Date());
@@ -35,7 +54,37 @@ const side = props.side ?? {};
           s.async = true;
           s.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
           document.head.appendChild(s);
-        }
+
+          // 클릭 기록: 블로그 안 다른 페이지로 가는 링크만
+          var areas = [
+            ['.sidebar', 'sidebar'], ['.prose', 'body'], ['.links-box.prereq', 'prerequisite'], ['.links-box', 'related'],
+            ['.concept-nav', 'prev_next'], ['.related', 'more_cards'], ['.curriculum-page', 'curriculum_hub']
+          ];
+          document.addEventListener('click', function (ev) {
+            var a = ev.target.closest && ev.target.closest('a[href]');
+            if (!a) return;
+            var u;
+            try { u = new URL(a.getAttribute('href'), location.href); } catch (e) { return; }
+            if (u.hostname !== host && u.hostname !== 'www.' + host) return;
+            if (u.pathname === location.pathname) return; // 같은 글 안의 목차(#) 이동은 제외
+            var area = '';
+            for (var i = 0; i < areas.length; i++) if (a.closest(areas[i][0])) { area = areas[i][1]; break; }
+            if (!area) return; // 머리말·꼬리말 메뉴는 제외
+            gtag('event', area === 'sidebar' ? 'sidebar_click' : 'internal_link_click', { link_path: u.pathname, link_area: area });
+          }, true);
+
+          // 다 읽음: 글 본문 끝 표시(#read-end)가 화면에 보이면 조회당 한 번만
+          document.addEventListener('DOMContentLoaded', function () {
+            var end = document.getElementById('read-end');
+            if (!end || !('IntersectionObserver' in window)) return;
+            var io = new IntersectionObserver(function (es) {
+              if (!es.some(function (e) { return e.isIntersecting; })) return;
+              io.disconnect();
+              gtag('event', 'read_complete', { page_path: location.pathname });
+            });
+            io.observe(end);
+          });
+        })();
       </script>
     )}
     {ADSENSE_CLIENT && <meta name="google-adsense-account" content={ADSENSE_CLIENT} />}
