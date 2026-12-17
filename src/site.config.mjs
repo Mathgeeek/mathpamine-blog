@@ -23,4 +23,4 @@ export const GOOGLE_SITE_VERIFICATION = '';
 export const GA_MEASUREMENT_ID = 'G-885KMJLQ8M';
 
 // 문의 페이지(/contact/)에 보여 줄 이메일. 비어 있으면 문의 페이지 링크가 메뉴에 나타나지 않습니다.
-export const CONTACT_EMAIL = '';
+export const CONTACT_EMAIL = 'hello@mathpamine.com';
