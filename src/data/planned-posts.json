@@ -13,5 +13,23 @@
   "inverse-matrix": {
     "title": "역행렬이란 무엇일까: 행렬의 나눗셈과 되돌릴 수 없는 변환",
     "type": "기초개념"
+  },
+  "secretary-problem": {
+    "title": "차례로 본 선택지 중 최고를 고르는 37% 법칙: 비서 문제",
+    "type": "이야기",
+    "mpId": "MP-0881"
+  },
+  "expected-value": {
+    "title": "기댓값이란 무엇일까: 확률로 가중평균을 내는 이유",
+    "type": "기초개념"
+  },
+  "modular-arithmetic": {
+    "title": "나머지 연산(mod)이란 무엇일까: 12시 시계로 이해하는 암호의 수학",
+    "type": "기초개념"
+  },
+  "nontransitive-dice": {
+    "title": "가위바위보처럼 서로를 이기는 주사위가 있다: 비추이적 주사위",
+    "type": "이야기",
+    "mpId": "MP-0009"
   }
 }

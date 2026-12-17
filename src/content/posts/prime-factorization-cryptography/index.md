@@ -16,6 +16,8 @@ related:
     why: "같은 암호 세계의 또 다른 공격: 해시 충돌을 노리는 생일 공격"
   - slug: square-root
     why: "√n까지만 나눠 보면 되는 이유, 제곱근"
+  - slug: modular-arithmetic
+    why: "RSA 계산 속에 숨은 나머지 연산(mod)"
 ---
 
 $7 \times 13$은 얼마일까요? 곱하면 바로 91이죠.

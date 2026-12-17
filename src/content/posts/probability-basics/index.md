@@ -20,6 +20,8 @@ related:
     why: "경우의 수를 빠르게 세는 방법"
   - slug: conditional-probability
     why: "정보를 하나 알면 확률이 어떻게 바뀌는지"
+  - slug: nontransitive-dice
+    why: "36가지 경우를 세어 보면 뒤집히는 주사위 승부"
 ---
 
 친구가 주사위 두 개를 내밀며 내기를 제안해요.

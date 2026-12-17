@@ -19,6 +19,8 @@ related:
     why: "양 끝을 짝지어 같은 합을 만드는 같은 아이디어"
   - slug: mutilated-chessboard
     why: "개수만 세어 불가능을 보이는 또 다른 퍼즐"
+  - slug: modular-arithmetic
+    why: "나머지가 n가지뿐이라는 성질로 쓰는 비둘기집 원리"
 ---
 
 서울에는 머리카락 수가 정확히 같은 두 사람이 반드시 있어요.

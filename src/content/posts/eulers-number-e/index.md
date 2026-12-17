@@ -25,6 +25,8 @@ related:
     why: "e와 원주율 π, 허수단위 i가 만나는 회전의 연결고리"
   - slug: normal-distribution
     why: "통계의 대표 곡선인 정규분포 식에도 e가 등장하는 이유"
+  - slug: secretary-problem
+    why: "후보 중 처음 약 37%(1/e)를 보고 고르는 최적 전략"
 ---
 
 1만 원을 맡기면 1년 뒤에 2만 원을 주는 은행이 있어요. 연이율 100%예요.
