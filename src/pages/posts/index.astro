@@ -1,23 +1,102 @@
 ---
+// 모든 글: 검색 + 분야 필터 + 페이지 나눔. 목록은 HTML에 전부 들어 있고(검색엔진이 모든 링크를 봄),
+// 화면에서만 JS로 걸러 20편씩 보여 준다. 주소: /posts/?q=검색어&field=분야&page=2 (옛 주소 /posts/#분야 도 됨)
+import { Image } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
 import { getPosts } from '../../lib/posts';
 import { rad } from '../../lib/radical.mjs';
 const posts = await getPosts();
-const groups = new Map<string, typeof posts>();
-for (const p of posts) groups.set(p.data.category, [...(groups.get(p.data.category) ?? []), p]);
+const counts = new Map<string, number>();
+for (const p of posts) counts.set(p.data.category, (counts.get(p.data.category) ?? 0) + 1);
+const fields = [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'ko'));
+const STORY = '수학 이야기'; // 교과 개념이 아닌 글 전체 (홈 첫 화면 버튼이 여기로 옴)
+const storyN = posts.filter((p) => p.data.category !== '교과 개념').length;
+const fmt = (d: Date) => `${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, '0')}.${String(d.getDate()).padStart(2, '0')}`;
 ---
-<Base title="모든 글" description="Mathpamine에 올라온 수학 이야기를 주제별로 모았습니다.">
-  <div class="wrap-narrow page">
-    <h1>모든 글</h1>
-    {[...groups].map(([cat, list]) => (
-      <section class="cat-group" id={cat}>
-        <h2>{cat} <small>{list.length}편</small></h2>
-        <ul class="post-list">
-          {list.map((p) => (
-            <li><a href={`/${p.id}/`} set:html={rad(p.data.title)} /></li>
-          ))}
-        </ul>
-      </section>
-    ))}
+<Base title="모든 글" description="Mathpamine에 올라온 수학 이야기를 검색하고 분야별로 찾아보세요.">
+  <div class="wrap-narrow page all-posts">
+    <h1>모든 글 <small class="total">{posts.length}편</small></h1>
+    <form class="home-search" role="search" id="ap-form">
+      <input type="search" name="q" id="ap-q" placeholder="제목·내용·태그로 찾기" aria-label="글 검색" />
+      <button type="submit">검색</button>
+    </form>
+    <div class="field-chips" id="ap-fields">
+      <button type="button" class="fchip" data-field="" aria-pressed="true">전체 <small>{posts.length}</small></button>
+      <button type="button" class="fchip" data-field={STORY} aria-pressed="false">{STORY} <small>{storyN}</small></button>
+      {fields.map(([f, n]) => <button type="button" class="fchip" data-field={f} aria-pressed="false">{f} <small>{n}</small></button>)}
+    </div>
+    <p class="ap-status" id="ap-status" aria-live="polite"></p>
+    <ul class="ap-list" id="ap-list">
+      {posts.map((p) => (
+        <li data-field={p.data.category} data-text={[p.data.title, p.data.description, ...p.data.tags, p.data.category].join(' ').toLowerCase()}>
+          <a href={`/${p.id}/`} class="ap-item">
+            <Image src={p.data.heroImage} alt="" widths={[200, 400]} sizes="140px" loading="lazy" class="ap-img" />
+            <span class="ap-text">
+              <span class="ap-meta"><span class="chip">{p.data.category}</span> <time datetime={p.data.pubDate.toISOString()}>{fmt(p.data.pubDate)}</time></span>
+              <b set:html={rad(p.data.title)} />
+              <span class="ap-desc" set:html={rad(p.data.description)} />
+            </span>
+          </a>
+        </li>
+      ))}
+    </ul>
+    <nav class="pager" id="ap-pager" aria-label="페이지"></nav>
   </div>
 </Base>
+
+<script>
+  const PER = 20;
+  const items = [...document.querySelectorAll<HTMLLIElement>('#ap-list > li')];
+  const chips = [...document.querySelectorAll<HTMLButtonElement>('.fchip')];
+  const qInput = document.getElementById('ap-q') as HTMLInputElement;
+  const status = document.getElementById('ap-status')!;
+  const pager = document.getElementById('ap-pager')!;
+  const url = new URL(location.href);
+  const hashField = decodeURIComponent(location.hash.slice(1));
+  let state = { q: url.searchParams.get('q') ?? '', field: url.searchParams.get('field') ?? hashField, page: Number(url.searchParams.get('page')) || 1 };
+  if (state.field && !chips.some((c) => c.dataset.field === state.field)) state.field = '';
+
+  function render(push = false) {
+    const words = state.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    const hits = items.filter((li) => (!state.field || li.dataset.field === state.field || (state.field === '수학 이야기' && li.dataset.field !== '교과 개념')) && words.every((w) => li.dataset.text!.includes(w)));
+    const pages = Math.max(1, Math.ceil(hits.length / PER));
+    state.page = Math.min(Math.max(1, state.page), pages);
+    const from = (state.page - 1) * PER;
+    const show = new Set(hits.slice(from, from + PER));
+    for (const li of items) li.hidden = !show.has(li);
+    for (const c of chips) c.setAttribute('aria-pressed', String(c.dataset.field === state.field));
+    qInput.value = state.q;
+    status.textContent = state.q || state.field
+      ? (hits.length ? `${hits.length}편을 찾았어요` : '맞는 글이 없어요. 다른 낱말로 찾아보세요.')
+      : '';
+    pager.innerHTML = '';
+    if (pages > 1) {
+      const mk = (label: string, page: number, cur = false, dis = false) => {
+        const b = document.createElement('button');
+        b.type = 'button'; b.textContent = label; b.disabled = dis;
+        if (cur) b.setAttribute('aria-current', 'page');
+        b.addEventListener('click', () => { state.page = page; render(true); document.querySelector('.all-posts h1')?.scrollIntoView(); });
+        pager.appendChild(b);
+      };
+      mk('‹ 이전', state.page - 1, false, state.page === 1);
+      for (let i = 1; i <= pages; i++) if (i === 1 || i === pages || Math.abs(i - state.page) <= 2) mk(String(i), i, i === state.page);
+        else if (Math.abs(i - state.page) === 3) { const s = document.createElement('span'); s.textContent = '…'; pager.appendChild(s); }
+      mk('다음 ›', state.page + 1, false, state.page === pages);
+    }
+    const u = new URL(location.pathname, location.origin);
+    if (state.q) u.searchParams.set('q', state.q);
+    if (state.field) u.searchParams.set('field', state.field);
+    if (state.page > 1) u.searchParams.set('page', String(state.page));
+    history[push ? 'pushState' : 'replaceState'](null, '', u);
+  }
+  chips.forEach((c) => c.addEventListener('click', () => { state.field = c.dataset.field ?? ''; state.page = 1; render(true); }));
+  document.getElementById('ap-form')!.addEventListener('submit', (e) => { e.preventDefault(); state.q = qInput.value; state.page = 1; render(true); });
+  qInput.addEventListener('input', () => { state.q = qInput.value; state.page = 1; render(); });
+  addEventListener('popstate', () => {
+    const u = new URL(location.href);
+    state = { q: u.searchParams.get('q') ?? '', field: u.searchParams.get('field') ?? '', page: Number(u.searchParams.get('page')) || 1 };
+    render();
+  });
+  render();
+  if (url.searchParams.has('focus')) qInput.focus(); // 머리말 돋보기로 들어오면 바로 입력
+</script>

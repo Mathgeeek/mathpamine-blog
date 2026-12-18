@@ -1,0 +1,16 @@
+{
+  "_note": "홈 화면 구성. popular = 인기 글 후보(앞에서 popularCount편만 보임. 지금은 손으로 고름, 매달 GA4로 점검, 나중에 자동 갱신). fieldsMin = 분야별 이야기 탭에 넣을 최소 글 수. minStoryInNew = 새 글 칸에 꼭 섞을 수학 이야기 수.",
+  "popular": [
+    "birthday-problem-probability",
+    "100-prisoners-problem",
+    "hilberts-hotel",
+    "natural-numbers-sum-minus-one-twelfth",
+    "negative-times-negative",
+    "simpsons-paradox"
+  ],
+  "fieldsMin": 5,
+  "perField": 4,
+  "newCount": 6,
+  "popularCount": 4,
+  "minStoryInNew": 2
+}

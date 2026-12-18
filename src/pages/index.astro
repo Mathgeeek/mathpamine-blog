@@ -1,25 +1,133 @@
 ---
+// 홈: 첫 화면(소개 + 두 갈래 버튼) → 인기 글 4 → 분야별 이야기(탭) → 교과 개념(글 있는 과정만) → 새 글.
+// 글이 1000편이 돼도 홈 길이는 그대로. 전체 목록은 /posts/, 검색은 머리말 돋보기.
+// 구성 근거: 90_운영자료/홈개편_시안 (딥 리서치 보고서 반영, 2026-12-18)
+import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import PostCard from '../components/PostCard.astro';
 import { getPosts } from '../lib/posts';
+import { levels, courses, courseTree, coursePosts, storyTopics, isCurriculum, CURRICULUM_CATEGORY } from '../lib/curriculum';
+import { rad } from '../lib/radical.mjs';
+import home from '../data/home.json';
 import { SITE_NAME, SITE_DESCRIPTION } from '../site.config.mjs';
+
 const posts = await getPosts();
-const categories = [...new Set(posts.map((p) => p.data.category))];
-const jsonLd = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE_NAME, url: Astro.site?.href, description: SITE_DESCRIPTION, inLanguage: 'ko-KR' }];
+const bySlug = new Map(posts.map((p) => [p.id, p]));
+const popular = home.popular.map((s) => bySlug.get(s)).filter((p) => p).slice(0, home.popularCount);
+const shown = new Set(popular.map((p) => p.id));
+const isStory = (p) => !isCurriculum(p) && p.data.category !== CURRICULUM_CATEGORY;
+const storyCount = posts.filter(isStory).length;
+const curCount = posts.length - storyCount;
+
+// 분야 탭: 글이 fieldsMin편 이상인 분야만 (적은 분야는 '모든 글'에서)
+const fields = storyTopics(posts)
+  .filter(([, list]) => list.length >= home.fieldsMin)
+  .map(([name, list]) => ({ name, total: list.length, list: [...list.filter((p) => !shown.has(p.id)), ...list.filter((p) => shown.has(p.id))].slice(0, home.perField) }));
+
+// 교과 개념: 글이 있는 과정은 카드(대단원 바로가기 포함), 없는 과정은 '연재 예정' 한 줄
+const allCourses = levels.flatMap((lv) => lv.courses);
+const active = allCourses.filter((c) => coursePosts(posts, c).length > 0).map((c) => ({
+  id: c, info: courses[c], n: coursePosts(posts, c).length,
+  units: courseTree(posts, c).filter((u) => u.posts.length > 0).map((u) => ({ name: u.unit, first: u.posts[0] })),
+}));
+const soon = allCourses.filter((c) => coursePosts(posts, c).length === 0).map((c) => courses[c].name);
+
+// 새 글: 최근 newCount편. 교과 글을 몰아 올려도 수학 이야기가 최소 minStoryInNew편은 섞이게
+let latest = posts.slice(0, home.newCount);
+const need = home.minStoryInNew - latest.filter(isStory).length;
+if (need > 0) {
+  const extra = posts.filter((p) => isStory(p) && !latest.includes(p)).slice(0, need);
+  const keep = latest.filter((p) => !isStory(p)).slice(0, home.newCount - latest.filter(isStory).length - extra.length);
+  latest = [...latest.filter(isStory), ...extra, ...keep].sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+}
+
+const jsonLd = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE_NAME, url: Astro.site?.href, description: SITE_DESCRIPTION, inLanguage: 'ko-KR',
+  potentialAction: { '@type': 'SearchAction', target: `${Astro.site?.href}posts/?q={q}`, 'query-input': 'required name=q' } }];
 ---
 <Base jsonLd={jsonLd}>
-  <section class="hero-home">
+  <section class="home-hero">
     <div class="wrap">
-      <p class="eyebrow">수학 이야기 블로그</p>
-      <h1>“어? 진짜?”<br />수학이 <span class="hl">재밌어지는</span> 순간을 모았어요</h1>
-      <p class="lead">공식 외우기 대신, 신기한 질문 하나에서 출발해 끝까지 직접 따라가 봅니다. 초등학생부터 어른까지 누구나 읽을 수 있게 썼어요.</p>
-      {categories.length > 0 && (
-        <div class="chips">{categories.map((c) => <a class="chip chip-lg" href={c === "교과 개념" ? "/curriculum/" : `/posts/#${c}`}>{c}</a>)}</div>
-      )}
+      <div class="home-intro">
+        <p class="eyebrow">수학 이야기 블로그</p>
+        <h1>수학이 <span class="hl">재밌어지는</span> 순간을 모았어요</h1>
+        <p class="lead">신기한 질문 하나에서 출발해 끝까지 직접 따라가 봐요.</p>
+        <div class="home-cta">
+          <a class="cta cta-story" href="/posts/?field=%EC%88%98%ED%95%99%20%EC%9D%B4%EC%95%BC%EA%B8%B0">
+            <b>수학 이야기</b><small>"어? 진짜?" 싶은 이야기 {storyCount}편</small>
+          </a>
+          <a class="cta cta-cur" href="/curriculum/">
+            <b>교과 개념</b><small>교과서 순서대로 개념 공부 {curCount}편</small>
+          </a>
+        </div>
+      </div>
     </div>
   </section>
-  <section class="wrap">
-    <h2 class="section-title">새로 올라온 이야기</h2>
-    <div class="grid">{posts.map((p, i) => <PostCard post={p} eager={i < 2} />)}</div>
+
+  <section class="wrap home-sec home-popular">
+    <div class="sec-head"><h2>인기 글</h2></div>
+    <ol class="rank-list">
+      {popular.map((p, i) => (
+        <li>
+          <a href={`/${p.id}/`} class="rank-item">
+            <span class="rank-no">{i + 1}</span>
+            <Image src={p.data.heroImage} alt="" widths={[160, 320]} sizes="120px" loading="lazy" class="rank-img" />
+            <span class="rank-text">
+              <span class="chip">{p.data.category}</span>
+              <b set:html={rad(p.data.title)} />
+            </span>
+          </a>
+        </li>
+      ))}
+    </ol>
+  </section>
+
+  <section class="wrap home-sec home-fields">
+    <div class="sec-head"><h2>분야별 이야기</h2></div>
+    <div class="field-tabs" role="tablist">
+      {fields.map((f, i) => (
+        <button type="button" role="tab" class="field-tab" aria-selected={i === 0 ? 'true' : 'false'} aria-controls={`field-${i}`} id={`field-tab-${i}`}>{f.name}</button>
+      ))}
+    </div>
+    {fields.map((f, i) => (
+      <div class="field-panel" role="tabpanel" id={`field-${i}`} aria-labelledby={`field-tab-${i}`} hidden={i !== 0}>
+        <div class="field-grid">{f.list.map((p) => <PostCard post={p} />)}</div>
+        <a class="more" href={`/posts/?field=${encodeURIComponent(f.name)}`}>{f.name} {f.total}편 모두 보기 →</a>
+      </div>
+    ))}
+  </section>
+
+  <section class="wrap home-sec home-curriculum">
+    <div class="sec-head"><h2>교과 개념</h2><a href="/curriculum/" class="more">전체 목차 →</a></div>
+    <p class="sec-desc">2022 개정 교과서 단원 순서대로 개념을 하나씩 풀어 써요.</p>
+    <div class="course-active">
+      {active.map((c) => (
+        <div class="course-big">
+          <a href={`/curriculum/${c.id}/`} class="course-big-head"><b>{c.info.fullName}</b><small>{c.n}편</small></a>
+          <ul class="unit-links">
+            {c.units.map((u) => <li><a href={`/${u.first.id}/`}>{u.name}</a></li>)}
+          </ul>
+        </div>
+      ))}
+    </div>
+    {soon.length > 0 && <p class="soon-line"><span>연재 예정</span> {soon.join(' · ')}</p>}
+  </section>
+
+  <section class="wrap home-sec home-new">
+    <div class="sec-head"><h2>새 글</h2></div>
+    <div class="grid new-grid">{latest.map((p) => <PostCard post={p} />)}</div>
+    <p class="center"><a class="btn" href="/posts/">모든 글 보기 ({posts.length}편)</a></p>
   </section>
 </Base>
+
+<script>
+  // 분야 탭 전환
+  const tabs = [...document.querySelectorAll<HTMLButtonElement>('.field-tab')];
+  tabs.forEach((t) => t.addEventListener('click', () => {
+    for (const o of tabs) {
+      const on = o === t;
+      o.setAttribute('aria-selected', String(on));
+      const panel = document.getElementById(o.getAttribute('aria-controls')!);
+      if (panel) panel.hidden = !on;
+    }
+  }));
+</script>
