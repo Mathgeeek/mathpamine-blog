@@ -35,7 +35,7 @@ const prevConcept = idx > 0 ? siblings[idx - 1] : undefined;
 const nextConcept = idx >= 0 && idx < siblings.length - 1 ? siblings[idx + 1] : undefined;
 const crumb = courseInfo
   ? { name: `교과 개념 · ${courseInfo.name}`, href: `/curriculum/${d.course}/` }
-  : { name: d.category, href: `/posts/#${d.category}` };
+  : { name: d.category, href: `/posts/?field=${encodeURIComponent(d.category)}` };
 
 const jsonLd: object[] = [
   {
@@ -57,7 +57,7 @@ const jsonLd: object[] = [
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: '홈', item: new URL('/', Astro.site).href },
-      { '@type': 'ListItem', position: 2, name: crumb.name, item: courseInfo ? new URL(crumb.href, Astro.site).href : new URL(`/posts/#${encodeURIComponent(d.category)}`, Astro.site).href },
+      { '@type': 'ListItem', position: 2, name: crumb.name, item: new URL(crumb.href, Astro.site).href },
       { '@type': 'ListItem', position: 3, name: d.title, item: url },
     ],
   },

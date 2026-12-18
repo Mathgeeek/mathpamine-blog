@@ -3,7 +3,7 @@ course: middle-1
 unit: "도형과 측정"
 order: 22
 title: "삼각형의 합동 조건: SSS, SAS, ASA"
-seoTitle: "삼각형의 합동 조건 SSS, SAS, ASA — 중1 수학"
+seoTitle: "삼각형의 합동 조건 SSS, SAS, ASA 정리 (중1 수학)"
 description: "두 도형이 완전히 포개어지는 합동의 뜻과 기호 표기 규칙을 알아봐요. 삼각형의 세 가지 합동 조건인 SSS, SAS, ASA가 작도 조건과 어떻게 이어지는지, 그리고 SSA와 AAA가 합동이 아닌 이유까지 그림과 예시로 정리해요."
 pubDate: 2026-12-18
 category: "교과 개념"
