@@ -1,5 +1,6 @@
 ---
 import { Image } from 'astro:assets';
+import { rad } from '../lib/radical.mjs';
 const { post, eager = false } = Astro.props;
 const d = post.data;
 ---
@@ -8,8 +9,8 @@ const d = post.data;
     <Image src={d.heroImage} alt={d.heroAlt} widths={[400, 800]} sizes="(max-width: 700px) 100vw, 400px" loading={eager ? 'eager' : 'lazy'} class="card-img" />
     <div class="card-body">
       <span class="chip">{d.category}</span>
-      <h3 class="card-title">{d.title}</h3>
-      <p class="card-desc">{d.description}</p>
+      <h3 class="card-title" set:html={rad(d.title)} />
+      <p class="card-desc" set:html={rad(d.description)} />
     </div>
   </a>
 </article>

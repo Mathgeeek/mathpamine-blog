@@ -13,7 +13,9 @@ heroAlt: "좌표평면 위에 y = 6/x와 y = −6/x가 각각 좌표축에 닿�
 prerequisites:
   - slug: direct-proportion
     why: "비가 일정한 정비례를 먼저 익혀 두면 곱이 일정한 반비례와의 차이를 분명하게 구별할 수 있어요."
-related: []
+related:
+  - slug: dividing-by-zero
+    why: "반비례 그래프가 좌표축에 닿지 않는 까닭인 0으로 나눌 수 없는 이유를 자세히 다뤄요."
 ---
 
 앞에서 $x$가 $2$배, $3$배가 될 때 $y$도 똑같이 $2$배, $3$배가 되는 정비례를 배웠어요.

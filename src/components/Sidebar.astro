@@ -1,6 +1,7 @@
 ---
 // 왼쪽 목차: PC(1024px 이상)는 고정 사이드바, 휴대폰은 '목차' 버튼으로 여는 서랍. JS 없이 체크박스 + <details>.
 import { getPosts } from '../lib/posts';
+import { rad } from '../lib/radical.mjs';
 import { levels, courses, courseTree, coursePosts, storyTopics } from '../lib/curriculum';
 const { currentSlug = '', currentCourse = '', currentCategory = '' } = Astro.props;
 const all = await getPosts();
@@ -57,7 +58,7 @@ const topics = storyTopics(all);
             <summary>{cat} <small>{list.length}편</small></summary>
             <ul>
               {list.map((p) => (
-                <li><a href={`/${p.id}/`} aria-current={p.id === currentSlug ? 'page' : undefined}>{p.data.title}</a></li>
+                <li><a href={`/${p.id}/`} aria-current={p.id === currentSlug ? 'page' : undefined} set:html={rad(p.data.title)} /></li>
               ))}
             </ul>
           </details>

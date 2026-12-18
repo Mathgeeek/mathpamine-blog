@@ -13,6 +13,8 @@ heroAlt: "다각형의 내각의 합 180° × (n − 2)와 외각의 합 360°�
 prerequisites:
   - slug: triangle-congruence
     why: "삼각형의 기본 성질과 평행선의 엇각을 알고 있어야 다각형을 삼각형으로 나누어 각을 구할 수 있어요."
+  - slug: parallel-lines-angles
+    why: "삼각형 세 각의 합이 180°인 이유와 외각을 구할 때 평행선의 엇각을 그대로 써요."
 related:
   - slug: counting-pairs
     why: "두 꼭짓점을 골라 잇는 대각선 개수를 셀 때 중복을 2로 나누는 원리가 악수 문제와 같아요."

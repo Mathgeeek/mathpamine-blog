@@ -13,7 +13,9 @@ heroAlt: "일차식과 동류항 계산을 보여 주는 대표 카드. 2x + 3x 
 prerequisites:
   - slug: using-letters-in-expressions
     why: "곱셈 기호 생략과 거듭제곱 표기를 알아야 항과 차수를 구별하고 식을 정리할 수 있어요."
-related: []
+related:
+  - slug: multiplying-integers
+    why: "동류항을 묶는 근거인 분배법칙을 정수의 곱셈에서 먼저 다뤄요."
 ---
 
 앞에서 문자를 써서 식을 간단히 나타내는 법을 배웠어요. 이제는 이렇게 만든 문자식끼리 더하고 빼는 계산을 할 차례예요.

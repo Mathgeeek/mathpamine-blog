@@ -12,7 +12,9 @@ prerequisites:
     why: "행렬 곱셈과 교환법칙이 성립하지 않는 성질을 알아야 역행렬을 다뤄요."
   - slug: determinant
     why: "행렬식 ad−bc가 0인지 아닌지가 역행렬의 존재를 갈라요."
-related: []
+related:
+  - slug: dividing-integers
+    why: "수에서 나눗셈을 역수 곱하기로 바꾸는 생각이 행렬에서는 역행렬 곱하기가 돼요."
 ---
 
 숫자 방정식 $2x = 6$은 양변을 2로 나누면 $x = 3$이 바로 나와요. 그런데 행렬 방정식 $AX = B$는 왜 $X = \frac{B}{A}$라고 쓰지 못할까요?
@@ -71,7 +73,7 @@ $$
 
 ## 연립방정식 풀이와 곱셈 순서
 
-역행렬을 알면 연립방정식도 한 번에 풀 수 있어요. 예를 들어 $2x + y = 5$, $5x + 3y = 14$는 행렬식 $AX = B$로 쓸 수 있어요.
+역행렬을 알면 연립방정식도 한 번에 풀 수 있어요. 예를 들어 $2x + y = 5$, $5x + 3y = 14$는 행렬 방정식 $AX = B$로 쓸 수 있어요.
 
 $$
 \begin{pmatrix} 2 & 1 \\ 5 & 3 \end{pmatrix} \begin{pmatrix} x \\ y \end{pmatrix} = \begin{pmatrix} 5 \\ 14 \end{pmatrix}

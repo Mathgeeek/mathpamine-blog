@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { getPosts } from '../../lib/posts';
+import { rad } from '../../lib/radical.mjs';
 const posts = await getPosts();
 const groups = new Map<string, typeof posts>();
 for (const p of posts) groups.set(p.data.category, [...(groups.get(p.data.category) ?? []), p]);
@@ -13,7 +14,7 @@ for (const p of posts) groups.set(p.data.category, [...(groups.get(p.data.catego
         <h2>{cat} <small>{list.length}편</small></h2>
         <ul class="post-list">
           {list.map((p) => (
-            <li><a href={`/${p.id}/`}>{p.data.title}</a></li>
+            <li><a href={`/${p.id}/`} set:html={rad(p.data.title)} /></li>
           ))}
         </ul>
       </section>

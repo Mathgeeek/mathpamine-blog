@@ -5,6 +5,7 @@ import 'katex/dist/katex.min.css';
 import Base from '../layouts/Base.astro';
 import PostCard from '../components/PostCard.astro';
 import { getPosts } from '../lib/posts';
+import { rad } from '../lib/radical.mjs';
 import { courses, coursePosts } from '../lib/curriculum';
 import { SITE_NAME, AUTHOR_NAME, ADSENSE_CLIENT, ADSENSE_IN_ARTICLE_SLOT } from '../site.config.mjs';
 
@@ -68,7 +69,7 @@ const jsonLd: object[] = [
   <article class="post">
     <header class="post-head wrap-narrow">
       <nav class="crumbs" aria-label="현재 위치"><a href="/">홈</a> › <a href={crumb.href}>{crumb.name}</a></nav>
-      <h1>{d.title}</h1>
+      <h1 set:html={rad(d.title)} />
     </header>
     <figure class="hero wrap-narrow">
       <Image src={d.heroImage} alt={d.heroAlt} widths={[480, 800, 1200]} sizes="(max-width: 760px) 100vw, 720px" loading="eager" fetchpriority="high" />
@@ -77,7 +78,7 @@ const jsonLd: object[] = [
       {toc.length > 2 && (
         <details class="toc" open>
           <summary>이 글의 순서</summary>
-          <ul>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ul>
+          <ul>{toc.map((h) => <li><a href={`#${h.slug}`} set:html={rad(h.text)} /></li>)}</ul>
         </details>
       )}
       <div class="prose">
@@ -86,21 +87,21 @@ const jsonLd: object[] = [
       <div id="read-end" aria-hidden="true"></div>
       {(prevConcept || nextConcept) && (
         <nav class="concept-nav" aria-label="이전·다음 개념">
-          {prevConcept && <a class="prev" href={`/${prevConcept.id}/`}><span>← 이전 개념</span><b>{prevConcept.data.title.split(/[:：]/)[0]}</b></a>}
-          {nextConcept && <a class="next" href={`/${nextConcept.id}/`}><span>다음 개념 →</span><b>{nextConcept.data.title.split(/[:：]/)[0]}</b></a>}
+          {prevConcept && <a class="prev" href={`/${prevConcept.id}/`}><span>← 이전 개념</span><b set:html={rad(prevConcept.data.title.split(/[:：]/)[0])} /></a>}
+          {nextConcept && <a class="next" href={`/${nextConcept.id}/`}><span>다음 개념 →</span><b set:html={rad(nextConcept.data.title.split(/[:：]/)[0])} /></a>}
         </nav>
       )}
       {prereqs.length > 0 && (
         <aside class="links-box prereq">
           <h2>이 글이 어렵게 느껴졌다면</h2>
           <p>아래 기초 개념을 먼저 읽고 오면 훨씬 쉽게 따라올 수 있어요.</p>
-          <ul>{prereqs.map(({ post: p, why }) => <li><a href={`/${p.id}/`}>{p.data.title}</a>{why && <span class="why">{why}</span>}</li>)}</ul>
+          <ul>{prereqs.map(({ post: p, why }) => <li><a href={`/${p.id}/`} set:html={rad(p.data.title)} />{why && <span class="why" set:html={rad(why)} />}</li>)}</ul>
         </aside>
       )}
       {relatedLinks.length > 0 && (
         <aside class="links-box">
           <h2>같이 보면 좋은 글</h2>
-          <ul>{relatedLinks.map(({ post: p, why }) => <li><a href={`/${p.id}/`}>{p.data.title}</a>{why && <span class="why">{why}</span>}</li>)}</ul>
+          <ul>{relatedLinks.map(({ post: p, why }) => <li><a href={`/${p.id}/`} set:html={rad(p.data.title)} />{why && <span class="why" set:html={rad(why)} />}</li>)}</ul>
         </aside>
       )}
       {d.tags.length > 0 && <ul class="tags" aria-label="태그">{d.tags.map((t) => <li>#{t}</li>)}</ul>}

@@ -24,7 +24,7 @@ related:
   - slug: irrational-numbers
     why: "√2는 왜 끝내 분수로 쓸 수 없을까"
   - slug: pythagorean-theorem
-    why: "√9+16=5처럼 빗변을 구할 때 쓰는 정리"
+    why: "√(9+16) = 5처럼 빗변을 구할 때 쓰는 정리"
 ---
 
 한 변이 1인 정사각형 색종이는 넓이가 1이에요. 그럼 넓이가 2인 정사각형은 한 변이 얼마일까요?

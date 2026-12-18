@@ -13,7 +13,9 @@ heroAlt: "x + 3 = 5에서 양변에서 3을 빼어 x = 5 − 3으로 정리되�
 prerequisites:
   - slug: equations-and-properties
     why: "이항과 양변 나누기가 모두 등식의 성질에서 나오기 때문이에요."
-related: []
+related:
+  - slug: gcd-and-lcm
+    why: "분수 계수를 없앨 때 양변에 곱하는 수가 분모들의 최소공배수예요."
 ---
 
 앞에서 등식의 성질을 배웠어요. 양변에 같은 수를 더하거나 빼고, 0이 아닌 같은 수로 곱하거나 나누어도 등식이 그대로 성립한다는 규칙이었어요.
