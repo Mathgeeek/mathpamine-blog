@@ -12,7 +12,7 @@ heroImage: ./01-thumbnail.jpg
 heroAlt: "제한된 범위 -1 <= x <= 4에서 이차함수 y = (x - 2)² - 3의 그래프가 그려져 있고, 꼭짓점 (2, -3)이 최솟값, 끝점 (-1, 6)이 최댓값으로 표시된 좌표평면"
 prerequisites:
   - slug: quadratic-function-graph
-    why: "표준형으로 고쳐 꼭짓점과 그래프 모양을 그리는 법을 먼저 알아야 해요."
+    why: "이차함수 그래프가 포물선이고 꼭짓점과 볼록 방향이 어떻게 정해지는지 먼저 알아야 해요."
 related:
   - slug: derivative-basics
     why: "삼차 이상의 함수에서 최댓값과 최솟값을 구할 때 미분으로 이어져요."
