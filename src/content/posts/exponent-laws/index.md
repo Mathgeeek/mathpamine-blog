@@ -14,6 +14,8 @@ prerequisites: []
 related:
   - slug: exponents-and-powers
     why: "밑과 지수의 뜻, 거듭제곱 표기법을 먼저 익혀 두면 지수법칙이 자연스럽게 이어져요."
+  - slug: monomial-multiplication-division
+    why: "지수법칙을 바로 써서 단항식을 곱하고 나눠요."
 ---
 
 지수법칙은 거듭제곱끼리 곱하거나 나눌 때, 일일이 풀어 쓰지 않고 지수끼리 더해지거나 곱해지는 규칙으로 계산을 줄여 주는 법칙이에요. 자연수 $m, n$과 $a \neq 0, b \neq 0$에 대해 곱셈($a^m \times a^n = a^{m+n}$), 거듭제곱($(a^m)^n = a^{mn}$), 나눗셈($a^m \div a^n$), 분배($(ab)^n = a^n b^n$, $\left(\frac{a}{b}\right)^n = \frac{a^n}{b^n}$) 네 가지가 핵심이에요.

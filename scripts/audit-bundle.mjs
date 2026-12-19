@@ -1,8 +1,9 @@
 // 15편 감사 묶음: 최근 15편(첫 발행 순서)을 웹 제미나이에 첨부할 파일로 만든다. AI 호출 없음.
 //   1) 글모음.md  번호·제목·주소·본문(수식은 LaTeX, 표 유지, 그림은 [그림: 설명])
 //   2) 화면_N-M.pdf  휴대폰 폭(390px) 실제 화면을 잘라 붙인 PDF (그림·수식 모양 확인용, 5편씩)
-// 실행(05_블로그사이트에서, 먼저 npm run build): node scripts/audit-bundle.mjs [끝번호]
-//   끝번호를 안 주면 지금까지 발행한 글 수(15의 배수가 아니면 그 아래 15의 배수)까지.
+// 실행(05_블로그사이트에서, 먼저 npm run build): node scripts/audit-bundle.mjs [끝번호] [편수=15]
+//   끝번호를 안 주면 지금까지 발행한 글 수(편수의 배수가 아니면 그 아래 배수)까지.
+//   2026-12-19부터 151번 이후는 25편 묶음(151-175, 176-200, …): node scripts/audit-bundle.mjs 175 25
 // 순서: 04_발행과분석/발행대장.md의 행 순서 = 첫 발행 순서(같은 날 글끼리도 구분됨)
 // 결과: ../90_운영자료/품질감사/묶음_<시작>-<끝>/
 import { createServer } from 'node:http';
@@ -21,9 +22,10 @@ for (const m of ledger.matchAll(/mathpamine\.com\/([a-z0-9-]+)\//g)) {
   if (!order.includes(m[1]) && existsSync(join(POSTS, m[1], 'index.md'))) order.push(m[1]);
 }
 const argEnd = Number(process.argv[2]);
-const end = argEnd || Math.floor(order.length / 15) * 15;
-if (end < 15 || end > order.length) { console.error(`끝번호 ${end} 불가 (발행 ${order.length}편)`); process.exit(1); }
-const start = end - 14;
+const size = Number(process.argv[3]) || 15;
+const end = argEnd || Math.floor(order.length / size) * size;
+if (end < size || end > order.length) { console.error(`끝번호 ${end} 불가 (발행 ${order.length}편)`); process.exit(1); }
+const start = end - size + 1;
 const slugs = order.slice(start - 1, end);
 const OUT = join('../90_운영자료/품질감사', `묶음_${start}-${end}`);
 mkdirSync(OUT, { recursive: true });
@@ -107,6 +109,7 @@ for (const [i, s] of slugs.entries()) {
     document.querySelectorAll('details').forEach((d) => { d.open = true; }); // 정답 칸도 펼쳐서 보이기
     await document.fonts.ready;
     await Promise.all([...document.images].map((im) => im.complete ? 0 : new Promise((r) => { im.onload = im.onerror = r; })));
+    await Promise.all([...document.images].map((im) => im.decode().catch(() => 0))); // 디코딩 전에 찍혀 빈 상자로 나오던 문제(2026-12-19)
     const a = document.querySelector('article.post') ?? document.querySelector('main');
     const r = a.getBoundingClientRect();
     return { y: r.top + scrollY, h: r.height };

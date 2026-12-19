@@ -62,14 +62,18 @@ for (const d of done) {
 writeFileSync(ledgerPath, ledger);
 console.log('✓ 발행본·발행대장 기록');
 
-// 15편째마다 감사 묶음(글모음 md + 휴대폰 화면 PDF)을 90_운영자료/품질감사/묶음_N-M/에 자동 생성
+// 감사 묶음(글모음 md + 휴대폰 화면 PDF)을 90_운영자료/품질감사/묶음_N-M/에 자동 생성
+// 150편까지는 15편 단위, 151번부터는 제작 묶음과 같은 25편 단위(2026-12-19 사용자 결정: 웹 제미나이 감사를 25편마다)
 const total = new Set([...ledger.matchAll(/mathpamine\.com\/([a-z0-9-]+)\//g)].map((m) => m[1])
   .filter((s) => existsSync(join('src/content/posts', s, 'index.md')))).size;
-// 한 번에 25편씩 올리면 15의 배수를 둘 넘을 때가 있어, 빠진 묶음을 모두 만든다(2026-12-19: 91-105, 121-135 누락 사고)
-for (let m = 15; m <= Math.floor(total / 15) * 15; m += 15) {
-  if (existsSync(join(ROOT, '90_운영자료/품질감사', `묶음_${m - 14}-${m}`))) continue;
-  run(`node scripts/audit-bundle.mjs ${m}`);
-  console.log(`★ 감사 묶음 ${m - 14}-${m} 생성 → 보고 때 글모음 md와 화면 PDF를 첨부할 것`);
+// 한 번에 여러 단위를 넘을 때가 있어, 빠진 묶음을 모두 만든다(2026-12-19: 91-105, 121-135 누락 사고)
+const units = [];
+for (let m = 15; m <= Math.min(150, total); m += 15) units.push([m - 14, m]);
+for (let m = 175; m <= total; m += 25) units.push([m - 24, m]);
+for (const [s0, m] of units) {
+  if (existsSync(join(ROOT, '90_운영자료/품질감사', `묶음_${s0}-${m}`))) continue;
+  run(`node scripts/audit-bundle.mjs ${m} ${m - s0 + 1}`);
+  console.log(`★ 감사 묶음 ${s0}-${m} 생성 → 보고 때 글모음 md와 화면 PDF를 첨부할 것`);
 }
 
 if (push) {

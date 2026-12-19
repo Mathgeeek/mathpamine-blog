@@ -60,11 +60,11 @@ related:
 
 ### 직접 해 보기
 
-$\angle C=90^\circ$인 직각삼각형 $ABC$에서 $BC=6$, $CA=8$, $AB=10$이에요. $A$를 기준으로 $\sin A$, $\cos A$, $\tan A$를 각각 구해 보세요.
+$\angle C=90^\circ$인 직각삼각형 $ABC$에서 $BC=8$, $CA=15$, $AB=17$이에요. $A$를 기준으로 $\sin A$, $\cos A$, $\tan A$를 각각 구해 보세요.
 
 <details class="answer">
 <summary>정답 보기</summary>
 
-$BC$는 대변, $CA$는 이웃변, $AB$는 빗변이에요. 따라서 $\sin A=\frac{6}{10}=\frac{3}{5}$, $\cos A=\frac{8}{10}=\frac{4}{5}$, $\tan A=\frac{6}{8}=\frac{3}{4}$예요.
+$BC$는 대변, $CA$는 이웃변, $AB$는 빗변이에요. 따라서 $\sin A=\frac{8}{17}$, $\cos A=\frac{15}{17}$, $\tan A=\frac{8}{15}$예요.
 
 </details>

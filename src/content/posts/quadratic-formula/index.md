@@ -13,7 +13,9 @@ heroAlt: "이차방정식의 근의 공식, x는 음의 b 더하기 또는 빼�
 prerequisites:
   - slug: quadratic-equations-factoring
     why: "인수분해로 푸는 식과 공식이 필요한 식을 비교해요."
-related: []
+related:
+  - slug: quadratic-function-graph
+    why: "이차식을 그래프로 그리면 근이 x축과 만나는 점으로 보여요."
 ---
 
 앞 글에서는 이차방정식을 인수분해해 해를 찾았어요. **근의 공식**은 $ax^2+bx+c=0$($a\ne0$)의 해를 계수 $a,b,c$만으로 구하는 식이고, 그 값은 아래와 같아요.
