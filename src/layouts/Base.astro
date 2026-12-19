@@ -16,6 +16,7 @@ const side = props.side ?? {};
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="alternate" type="application/rss+xml" title={SITE_NAME} href="/rss.xml" />
     <link rel="sitemap" href="/sitemap-index.xml" />
@@ -32,9 +33,12 @@ const side = props.side ?? {};
           var me = new URLSearchParams(location.search).get('me');
           var note = '';
           try {
-            if (me === '1') { localStorage.setItem('mp_me', '1'); note = '이 브라우저의 방문은 이제 통계에서 빠져요 (해제: ?me=0)'; }
-            if (me === '0') { localStorage.removeItem('mp_me'); note = '이 브라우저의 방문을 다시 통계에 기록해요'; }
-            var excluded = localStorage.getItem('mp_me') === '1';
+            // localStorage는 주소마다 따로라(www 유무) 두 주소에 함께 통하는 쿠키(1년)도 같이 둔다.
+            var ck = 'mp_me=1; domain=.' + host + '; path=/; max-age=31536000; SameSite=Lax';
+            if (me === '1') { localStorage.setItem('mp_me', '1'); document.cookie = ck; note = '이 브라우저의 방문은 이제 통계에서 빠져요 (해제: ?me=0)'; }
+            if (me === '0') { localStorage.removeItem('mp_me'); document.cookie = 'mp_me=; domain=.' + host + '; path=/; max-age=0'; note = '이 브라우저의 방문을 다시 통계에 기록해요'; }
+            var excluded = localStorage.getItem('mp_me') === '1' || /(?:^|; )mp_me=1/.test(document.cookie);
+            if (excluded && me !== '0') { localStorage.setItem('mp_me', '1'); document.cookie = ck; }
           } catch (e) { excluded = false; }
           if (note) {
             document.addEventListener('DOMContentLoaded', function () {

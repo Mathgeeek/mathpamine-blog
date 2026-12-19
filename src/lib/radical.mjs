@@ -12,7 +12,7 @@ export function rad(text) {
   let out = '', i = 0;
   for (const m of String(text).matchAll(RAD)) {
     out += esc(text.slice(i, m.index));
-    out += `<span class="rad"><span class="rad-sign">√</span><span class="rad-body">${esc(body(m[1]))}</span></span>`;
+    out += `<span class="rad"><span class="sr-only">√</span><svg class="rad-sign" viewBox="0 0 12 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.6 11.6 L3 10.2 L6.4 19.2 L11.6 0.5 L12 0.5"/></svg><span class="rad-body">${esc(body(m[1]))}</span></span>`;
     i = m.index + m[0].length;
   }
   return out + esc(String(text).slice(i));
@@ -25,7 +25,10 @@ function split(value) {
     if (m.index > i) parts.push({ type: 'text', value: value.slice(i, m.index) });
     parts.push({
       type: 'element', tagName: 'span', properties: { className: ['rad'] }, children: [
-        { type: 'element', tagName: 'span', properties: { className: ['rad-sign'] }, children: [{ type: 'text', value: '√' }] },
+        { type: 'element', tagName: 'span', properties: { className: ['sr-only'] }, children: [{ type: 'text', value: '√' }] },
+        { type: 'element', tagName: 'svg', properties: { className: ['rad-sign'], viewBox: '0 0 12 20', preserveAspectRatio: 'none', ariaHidden: 'true' }, children: [
+          { type: 'element', tagName: 'path', properties: { d: 'M0.6 11.6 L3 10.2 L6.4 19.2 L11.6 0.5 L12 0.5' }, children: [] },
+        ] },
         { type: 'element', tagName: 'span', properties: { className: ['rad-body'] }, children: [{ type: 'text', value: body(m[1]) }] },
       ],
     });

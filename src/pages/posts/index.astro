@@ -13,7 +13,7 @@ const STORY = '수학 이야기'; // 교과 개념이 아닌 글 전체 (홈 첫
 const storyN = posts.filter((p) => p.data.category !== '교과 개념').length;
 const fmt = (d: Date) => `${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, '0')}.${String(d.getDate()).padStart(2, '0')}`;
 ---
-<Base title="모든 글" description="Mathpamine에 올라온 수학 이야기를 검색하고 분야별로 찾아보세요.">
+<Base title="모든 글" description="Mathpamine의 모든 수학 글을 한곳에서 찾아보세요. 중학교·고등학교 교과 개념부터 확률, 도형, 퍼즐, 역사 속 수학 이야기까지 분야별로 고르고 검색할 수 있어요.">
   <div class="wrap-narrow page all-posts">
     <h1>모든 글 <small class="total">{posts.length}편</small></h1>
     <form class="home-search" role="search" id="ap-form">

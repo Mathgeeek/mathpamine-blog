@@ -8,8 +8,10 @@ import remarkCjkFriendly from 'remark-cjk-friendly';
 import rehypeKatex from 'rehype-katex';
 import { rehypeAdSlots } from './src/lib/rehype-ad-slots.mjs';
 import { rehypeTables } from './src/lib/rehype-tables.mjs';
+import { rehypeExternalLinks } from './src/lib/rehype-external-links.mjs';
 import { rehypeRadicals } from './src/lib/radical.mjs';
 import { remarkInlineDisplay } from './src/lib/remark-inline-display.mjs';
+import { remarkMathRowGap } from './src/lib/remark-math-rowgap.mjs';
 import { SITE_URL } from './src/site.config.mjs';
 
 export default defineConfig({
@@ -23,8 +25,8 @@ export default defineConfig({
       // (취소선이 필요하면 ~~두 개~~로 쓴다. 기본 설정은 물결 하나 짝도 취소선으로 바꿔서 범위 표기가 깨졌다)
       gfm: false,
       // remarkCjkFriendly: '**약 5.9%**로'처럼 굵은 글씨 바로 뒤에 한글이 붙어도 굵게 처리
-      remarkPlugins: [[remarkGfm, { singleTilde: false }], remarkCjkFriendly, remarkMath, remarkInlineDisplay],
-      rehypePlugins: [[rehypeKatex, { output: 'html', strict: false }], rehypeRadicals, rehypeTables, rehypeAdSlots],
+      remarkPlugins: [[remarkGfm, { singleTilde: false }], remarkCjkFriendly, remarkMath, remarkMathRowGap, remarkInlineDisplay],
+      rehypePlugins: [[rehypeKatex, { output: 'html', strict: false }], rehypeRadicals, rehypeTables, rehypeExternalLinks, rehypeAdSlots],
     }),
   },
   image: {

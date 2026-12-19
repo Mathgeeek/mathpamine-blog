@@ -64,8 +64,9 @@ a:hover { color: var(--accent); }
 
 /* post */
 .post-head { padding-top: 32px; }
-.crumbs { font-size: .85rem; color: var(--muted); }
-.crumbs a { color: var(--muted); text-decoration: none; }
+.crumbs { font-size: .9rem; color: var(--muted); margin-bottom: .4rem; }
+.crumbs a { color: var(--accent-ink); text-decoration: none; font-weight: 600; }
+.crumbs a:hover { text-decoration: underline; }
 .post-head h1 { font-size: clamp(1.6rem, 4vw, 2.3rem); line-height: 1.35; letter-spacing: -.03em; margin: 10px 0 8px; }
 .hero { margin-top: 20px; margin-bottom: 28px; }
 .hero img { display: block; width: 100%; border-radius: var(--radius); box-shadow: var(--shadow); }
@@ -209,9 +210,11 @@ a:hover { color: var(--accent); }
 .unit-block .soon { color: var(--muted); font-size: .95rem; margin: 0; }
 
 /* 글자 루트 √2 → 막대 있는 근호(2026-12-18, src/lib/radical.mjs) */
-.rad { white-space: nowrap; display: inline-flex; align-items: baseline; }
-.rad-sign { font-size: 1.08em; line-height: 1; margin-right: -0.04em; }
-.rad-body { border-top: 0.075em solid currentColor; padding: 0.04em 0.08em 0 0.06em; line-height: 1.1; }
+.rad { --rad-w: .068em; line-height: 1; white-space: nowrap; position: relative; display: inline-block; padding-left: .62em; margin-left: .04em; }
+.rad-sign { position: absolute; left: 0; top: 0; bottom: -.12em; width: .62em; height: auto; overflow: visible; fill: none; stroke: currentColor; stroke-width: var(--rad-w); stroke-linejoin: round; stroke-linecap: round; }
+.rad-sign path { vector-effect: non-scaling-stroke; }
+.rad-body { display: inline-block; border-top: var(--rad-w) solid currentColor; padding: .04em .06em 0 .04em; line-height: 1; }
+h1 .rad, h2 .rad, h3 .rad, .card .rad, strong .rad, b .rad { --rad-w: .095em; }
 
 /* ===== 홈 개편 (2026-12-18): 첫 화면 → 인기 글 → 교과 개념 → 분야별 → 새 글 ===== */
 .home-hero { padding: 36px 0 12px; }
@@ -350,3 +353,5 @@ a:hover { color: var(--accent); }
 /* 본문 좌우 여백 (2026-12-18): 휴대폰 20px 그대로, 태블릿 32px, PC(왼쪽 목차 옆) 48px */
 @media (min-width: 601px) { main .wrap, main .wrap-narrow { padding-left: 32px; padding-right: 32px; } }
 @media (min-width: 1024px) { main .wrap { padding-left: 48px; padding-right: 48px; } }
+
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

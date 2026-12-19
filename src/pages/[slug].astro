@@ -6,6 +6,7 @@ import Base from '../layouts/Base.astro';
 import PostCard from '../components/PostCard.astro';
 import { getPosts } from '../lib/posts';
 import { rad } from '../lib/radical.mjs';
+import katex from 'katex';
 import { courses, coursePosts } from '../lib/curriculum';
 import { SITE_NAME, AUTHOR_NAME, ADSENSE_CLIENT, ADSENSE_IN_ARTICLE_SLOT } from '../site.config.mjs';
 
@@ -17,6 +18,14 @@ const { post, all } = Astro.props;
 const d = post.data;
 const { Content, headings } = await render(post);
 const toc = headings.filter((h) => h.depth === 2);
+// 목차: 제목 속 수식($...$)은 headings.text에서 사라지므로(22/7 → '227') 원문 '## ' 줄로 다시 그린다.
+const srcH2 = (post.body ?? '').split('\n').filter((l) => /^## /.test(l)).map((l) => l.slice(3).trim());
+const tocHtml = (h: { text: string }, i: number) => {
+  const src = toc.length === srcH2.length ? srcH2[i] : null;
+  if (!src || !src.includes('$')) return rad(h.text);
+  return src.split(/(\$[^$]+\$)/).map((t) => (t.startsWith('$') && t.endsWith('$') && t.length > 2
+    ? katex.renderToString(t.slice(1, -1), { throwOnError: false }) : rad(t.replace(/\*\*/g, '')))).join('');
+};
 const og = await getImage({ src: d.heroImage, width: 1200, format: 'jpg' });
 const url = new URL(`/${post.id}/`, Astro.site).href;
 const byId = new Map(all.map((p) => [p.id, p]));
@@ -78,7 +87,7 @@ const jsonLd: object[] = [
       {toc.length > 2 && (
         <details class="toc" open>
           <summary>이 글의 순서</summary>
-          <ul>{toc.map((h) => <li><a href={`#${h.slug}`} set:html={rad(h.text)} /></li>)}</ul>
+          <ul>{toc.map((h, i) => <li><a href={`#${h.slug}`} set:html={tocHtml(h, i)} /></li>)}</ul>
         </details>
       )}
       <div class="prose">
