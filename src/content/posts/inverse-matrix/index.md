@@ -73,7 +73,7 @@ $$
 
 ## 연립방정식 풀이와 곱셈 순서
 
-역행렬을 알면 연립방정식도 한 번에 풀 수 있어요. 예를 들어 $2x + y = 5$, $5x + 3y = 14$는 행렬 방정식 $AX = B$로 쓸 수 있어요.
+역행렬을 알면 [연립방정식](/solving-systems-substitution-elimination/)도 한 번에 풀 수 있어요. 예를 들어 $2x + y = 5$, $5x + 3y = 14$는 행렬 방정식 $AX = B$로 쓸 수 있어요.
 
 $$
 \begin{pmatrix} 2 & 1 \\ 5 & 3 \end{pmatrix} \begin{pmatrix} x \\ y \end{pmatrix} = \begin{pmatrix} 5 \\ 14 \end{pmatrix}
