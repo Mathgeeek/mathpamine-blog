@@ -4,7 +4,7 @@ import type { CollectionEntry } from 'astro:content';
 type Post = CollectionEntry<'posts'>;
 export const CURRICULUM_CATEGORY = '교과 개념';
 export const levels = data.levels as { name: string; courses: string[] }[];
-export const courses = data.courses as Record<string, { name: string; fullName: string; units: string[] }>;
+export const courses = data.courses as Record<string, { name: string; fullName: string; old?: string; units: string[] }>;
 
 export const isCurriculum = (p: Post) => !!p.data.course;
 

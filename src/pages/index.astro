@@ -24,13 +24,12 @@ const fields = storyTopics(posts)
   .filter(([, list]) => list.length >= home.fieldsMin)
   .map(([name, list]) => ({ name, total: list.length, list: [...list.filter((p) => !shown.has(p.id)), ...list.filter((p) => shown.has(p.id))].slice(0, home.perField) }));
 
-// 교과 개념: 글이 있는 과정은 카드(대단원 바로가기 포함), 없는 과정은 '연재 예정' 한 줄
+// 교과 개념: 글이 있는 과정은 카드(대단원 바로가기 포함), 없는 과정은 숨긴다
 const allCourses = levels.flatMap((lv) => lv.courses);
 const active = allCourses.filter((c) => coursePosts(posts, c).length > 0).map((c) => ({
   id: c, info: courses[c], n: coursePosts(posts, c).length,
   units: courseTree(posts, c).filter((u) => u.posts.length > 0).map((u) => ({ name: u.unit, first: u.posts[0] })),
 }));
-const soon = allCourses.filter((c) => coursePosts(posts, c).length === 0).map((c) => courses[c].name);
 
 // 새 글: 최근 newCount편. 교과 글을 몰아 올려도 수학 이야기가 최소 minStoryInNew편은 섞이게
 let latest = posts.slice(0, home.newCount);
@@ -109,7 +108,6 @@ const jsonLd = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SI
         </div>
       ))}
     </div>
-    {soon.length > 0 && <p class="soon-line"><span>연재 예정</span> {soon.join(' · ')}</p>}
   </section>
 
   <section class="wrap home-sec home-new">

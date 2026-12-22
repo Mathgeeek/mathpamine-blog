@@ -26,7 +26,7 @@ export default defineConfig({
       gfm: false,
       // remarkCjkFriendly: '**약 5.9%**로'처럼 굵은 글씨 바로 뒤에 한글이 붙어도 굵게 처리
       remarkPlugins: [[remarkGfm, { singleTilde: false }], remarkCjkFriendly, remarkMath, remarkMathRowGap, remarkInlineDisplay],
-      rehypePlugins: [[rehypeKatex, { output: 'html', strict: false }], rehypeRadicals, rehypeTables, rehypeExternalLinks, rehypeAdSlots],
+      rehypePlugins: [[rehypeKatex, { output: 'htmlAndMathml', strict: false }], rehypeRadicals, rehypeTables, rehypeExternalLinks, rehypeAdSlots],
     }),
   },
   image: {

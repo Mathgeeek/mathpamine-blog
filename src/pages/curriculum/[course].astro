@@ -11,7 +11,7 @@ export async function getStaticPaths() {
 }
 const { course, all } = Astro.props;
 const info = courses[course];
-const tree = courseTree(all, course);
+const tree = courseTree(all, course).filter((u) => u.posts.length > 0); // 글이 없는 대단원은 숨긴다
 const n = coursePosts(all, course).length;
 const jsonLd = [{
   '@context': 'https://schema.org', '@type': 'BreadcrumbList',
@@ -22,17 +22,15 @@ const jsonLd = [{
   ],
 }];
 ---
-<Base title={`${info.fullName} 수학 개념 정리`} description={`${info.fullName} 수학을 2022 개정 교과서 단원 순서대로 정리했어요. 대단원별로 개념 글을 차례대로 읽을 수 있어요.`} jsonLd={jsonLd} side={{ currentCourse: course }}>
+<Base title={`${info.fullName} 수학 개념 정리`} description={`${info.fullName}${info.old ? `(구 ${info.old})` : ''} 수학을 2022 개정 교과서 단원 순서대로 정리했어요. 대단원별로 개념 글을 차례대로 읽을 수 있어요.`} jsonLd={jsonLd} side={{ currentCourse: course }}>
   <div class="wrap-narrow page curriculum-page">
     <nav class="crumbs" aria-label="현재 위치"><a href="/">홈</a> › <a href="/curriculum/">교과 개념</a></nav>
     <h1>{info.fullName} 수학 개념</h1>
-    <p>2022 개정 교과서 단원 순서대로 읽으면 돼요. 지금 {n}편, 계속 채우고 있어요.</p>
+    <p>2022 개정 교과서 단원 순서대로 읽으면 돼요. 지금 {n}편이에요.</p>
     {tree.map((u) => (
       <section class="unit-block">
         <h2>{u.unit}</h2>
-        {u.posts.length > 0
-          ? <ol>{u.posts.map((p) => <li><a href={`/${p.id}/`} set:html={rad(p.data.title)} /></li>)}</ol>
-          : <p class="soon">준비 중이에요.</p>}
+        <ol>{u.posts.map((p) => <li><a href={`/${p.id}/`} set:html={rad(p.data.title)} /></li>)}</ol>
       </section>
     ))}
   </div>

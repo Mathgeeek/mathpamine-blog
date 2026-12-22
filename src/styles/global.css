@@ -355,3 +355,21 @@ h1 .rad, h2 .rad, h3 .rad, .card .rad, strong .rad, b .rad { --rad-w: .095em; }
 @media (min-width: 1024px) { main .wrap { padding-left: 48px; padding-right: 48px; } }
 
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* 교과 글 제목 아래 교육과정 표시(2026-12-22) */
+.course-meta { margin: .5rem 0 0; font-size: .9rem; color: var(--muted); }
+
+/* 인쇄: 본문만 깔끔하게, 끝에 출처 주소 */
+.print-source { display: none; }
+@media print {
+  @page { margin: 16mm 14mm; }
+  body { background: #fff; color: #000; font-size: 11pt; }
+  .site-header, .site-footer, .sidebar, .side-open, .side-scrim, .side-toggle, .skip, .toc, .crumbs, .ad-slot, .adsbygoogle, .google-auto-placed,
+  .concept-nav, .links-box, .tags, .related { display: none !important; }
+  main, .wrap, .wrap-narrow { margin: 0 !important; padding: 0 !important; max-width: none !important; }
+  .prose h2, .prose h3 { break-after: avoid; }
+  .prose img, .prose figure, .prose table, .prose tr, .prose .katex-display, .prose details { break-inside: avoid; }
+  .hero img, .prose img { max-height: 90mm; width: auto; margin-inline: auto; }
+  .prose a { color: inherit; text-decoration: none; }
+  .print-source { display: block; margin-top: 10mm; padding-top: 3mm; border-top: 1px solid #999; font-size: 9pt; color: #444; }
+}

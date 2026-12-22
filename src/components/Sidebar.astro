@@ -19,14 +19,14 @@ const topics = storyTopics(all);
   </div>
   <section class="side-sec">
     <h2 class="side-h"><a href="/curriculum/">교과 개념</a></h2>
-    {levels.map((lv) => (
+    {levels.filter((lv) => lv.courses.some((c) => coursePosts(all, c).length > 0)).map((lv) => (
       <div class="side-level">
         <p class="side-level-name">{lv.name}</p>
         <ul class="side-courses">
           {lv.courses.map((c) => {
             const n = coursePosts(all, c).length;
             const info = courses[c];
-            if (n === 0) return <li class="side-course soon">{info.name} <small>준비 중</small></li>;
+            if (n === 0) return null; // 글이 없는 과정은 숨긴다(2026-12-22)
             return (
               <li class="side-course">
                 <details open={c === currentCourse}>
