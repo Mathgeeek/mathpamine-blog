@@ -8,6 +8,7 @@ import remarkCjkFriendly from 'remark-cjk-friendly';
 import rehypeKatex from 'rehype-katex';
 import { rehypeAdSlots } from './src/lib/rehype-ad-slots.mjs';
 import { rehypeTables } from './src/lib/rehype-tables.mjs';
+import { rehypeExampleBadge } from './src/lib/rehype-example-badge.mjs';
 import { rehypeExternalLinks } from './src/lib/rehype-external-links.mjs';
 import { rehypeRadicals } from './src/lib/radical.mjs';
 import { remarkInlineDisplay } from './src/lib/remark-inline-display.mjs';
@@ -26,7 +27,7 @@ export default defineConfig({
       gfm: false,
       // remarkCjkFriendly: '**약 5.9%**로'처럼 굵은 글씨 바로 뒤에 한글이 붙어도 굵게 처리
       remarkPlugins: [[remarkGfm, { singleTilde: false }], remarkCjkFriendly, remarkMath, remarkMathRowGap, remarkInlineDisplay],
-      rehypePlugins: [[rehypeKatex, { output: 'htmlAndMathml', strict: false }], rehypeRadicals, rehypeTables, rehypeExternalLinks, rehypeAdSlots],
+      rehypePlugins: [[rehypeKatex, { output: 'htmlAndMathml', strict: false }], rehypeRadicals, rehypeTables, rehypeExampleBadge, rehypeExternalLinks, rehypeAdSlots],
     }),
   },
   image: {

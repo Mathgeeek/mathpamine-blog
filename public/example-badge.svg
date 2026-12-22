@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <filter id="e" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="18" xChannelSelector="R" yChannelSelector="G"/></filter>
+    <filter id="w" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".022" numOctaves="3" seed="3"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  2.6 0 0 0 -1.05" result="c"/><feComposite in="c" in2="SourceGraphic" operator="in"/><feDisplacementMap in2="c" scale="6"/></filter>
+  </defs>
+  <g filter="url(#e)"><circle cx="102" cy="102" r="86" fill="#c3d3f8"/><circle cx="102" cy="102" r="83" fill="none" stroke="#a9bff2" stroke-width="4" opacity=".35"/></g>
+  <circle cx="100" cy="100" r="80" fill="#fff" filter="url(#w)" opacity=".5"/>
+</svg>
