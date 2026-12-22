@@ -15,7 +15,9 @@ prerequisites:
     why: "제곱근의 뜻과 근호 안의 제곱수를 꺼내는 성질을 알아야 식을 간단히 고칠 수 있어요."
   - slug: irrational-and-real-numbers
     why: "무리수와 실수의 뜻을 알아야 근호가 들어간 식의 계산 결과를 이해할 수 있어요."
-related: []
+related:
+  - slug: multiplication-formulas
+    why: "(√2 + √3)²처럼 근호가 든 식을 제곱할 때 곱셈 공식을 그대로 써요."
 ---
 
 양수 $a, b$에 대해 제곱근의 곱셈과 나눗셈은 $\sqrt{a} \times \sqrt{b} = \sqrt{ab}$, $\frac{\sqrt{a}}{\sqrt{b}} = \sqrt{\frac{a}{b}}$로 근호 안끼리 계산해요. 반면 덧셈과 뺄셈은 근호 안의 수가 같을 때만 동류항처럼 계수끼리 더하거나 빼요.
