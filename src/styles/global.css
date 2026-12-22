@@ -100,7 +100,9 @@ a:hover { color: var(--accent); }
   .prose th { white-space: normal; } /* 휴대폰에서는 머리칸도 줄바꿈해 표가 화면 안에 들어오게 */
 }
 /* 예시 A 배지: src/lib/rehype-example-badge.mjs */
-.prose p.example-badge { display: flex; align-items: center; justify-content: center; width: 84px; height: 84px; margin: 32px 0 10px; background: url(/example-badge.svg) center / contain no-repeat; font-size: 1.1rem; font-weight: 800; letter-spacing: -.02em; line-height: 1; break-after: avoid; }
+.prose p.example-badge { display: flex; align-items: center; gap: 10px; margin: 32px 0 10px; line-height: 1.5; break-after: avoid; }
+.prose .example-mark { flex: none; display: flex; align-items: center; justify-content: center; width: 84px; height: 84px; background: url(/example-badge.svg) center / contain no-repeat; font-size: 1.1rem; font-weight: 800; letter-spacing: -.02em; line-height: 1; }
+.prose .example-label { min-width: 0; font-weight: 700; }
 .prose .katex-display { overflow-x: auto; overflow-y: hidden; padding: 8px 0; margin: 20px 0; }
 .prose .katex { font-size: 1.05em; }
 /* 문장 속 분수는 큰 크기(displaystyle)로 그려지고, 그 줄만 자동으로 높아진다.

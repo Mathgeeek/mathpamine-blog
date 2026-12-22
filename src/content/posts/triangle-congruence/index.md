@@ -40,10 +40,18 @@ related: []
 
 세 가지 예시로 합동 여부를 따져 볼게요.
 
-- 예시 A: $\triangle ABC$와 $\triangle DEF$에서 $\overline{AB} = \overline{DE} = 5\text{ cm}$, $\overline{BC} = \overline{EF} = 7\text{ cm}$, $\overline{CA} = \overline{FD} = 8\text{ cm}$예요. 대응하는 세 변의 길이가 모두 같으므로 SSS 합동이에요. 즉, $\triangle ABC$ ≡ $\triangle DEF$예요.
-- 예시 B: 두 삼각형에서 한 변이 $6\text{ cm}$이고 그 양 끝 각이 각각 $50^\circ$, $60^\circ$라면 한 변과 양 끝 각이 같으므로 ASA 합동이에요. 참고로 길이가 $6\text{ cm}$인 변의 한쪽 끝 각이 $50^\circ$, 그 변과 마주 보는 각이 $70^\circ$라면 다른 끝 각은 $60^\circ$예요.
-- 예시 C: 두 변이 $5\text{ cm}$, $6\text{ cm}$이고 끼인각이 아닌 한 각이 $40^\circ$인 경우는 어떨까요? 합동이 될지 먼저 짐작해 보세요.
-  이 조건만으로는 합동이라고 단정할 수 없어요. 길이가 $6\text{ cm}$인 선분 $\overline{AB}$의 한쪽 끝 $A$에서 $40^\circ$ 방향으로 반직선을 긋고, 반대쪽 끝 $B$에서 반지름 $5\text{ cm}$인 호를 그리면 반직선과 두 점 $C_1$, $C_2$에서 만나요. 둔각삼각형과 예각삼각형 두 종류가 생기므로 SSA는 합동 조건이 되지 않아요.
+예시 A
+
+$\triangle ABC$와 $\triangle DEF$에서 $\overline{AB} = \overline{DE} = 5\text{ cm}$, $\overline{BC} = \overline{EF} = 7\text{ cm}$, $\overline{CA} = \overline{FD} = 8\text{ cm}$예요. 대응하는 세 변의 길이가 모두 같으므로 SSS 합동이에요. 즉, $\triangle ABC$ ≡ $\triangle DEF$예요.
+
+예시 B
+
+두 삼각형에서 한 변이 $6\text{ cm}$이고 그 양 끝 각이 각각 $50^\circ$, $60^\circ$라면 한 변과 양 끝 각이 같으므로 ASA 합동이에요. 참고로 길이가 $6\text{ cm}$인 변의 한쪽 끝 각이 $50^\circ$, 그 변과 마주 보는 각이 $70^\circ$라면 다른 끝 각은 $60^\circ$예요.
+
+예시 C
+
+두 변이 $5\text{ cm}$, $6\text{ cm}$이고 끼인각이 아닌 한 각이 $40^\circ$인 경우는 어떨까요? 합동이 될지 먼저 짐작해 보세요.
+이 조건만으로는 합동이라고 단정할 수 없어요. 길이가 $6\text{ cm}$인 선분 $\overline{AB}$의 한쪽 끝 $A$에서 $40^\circ$ 방향으로 반직선을 긋고, 반대쪽 끝 $B$에서 반지름 $5\text{ cm}$인 호를 그리면 반직선과 두 점 $C_1$, $C_2$에서 만나요. 둔각삼각형과 예각삼각형 두 종류가 생기므로 SSA는 합동 조건이 되지 않아요.
 
 ![선분 AB의 길이가 6 cm이고 점 A에서 40° 방향으로 뻗은 반직선과, 점 B를 중심으로 반지름 5 cm인 점선 호가 두 점 C1, C2에서 만나 둔각삼각형과 예각삼각형 두 개가 만들어지는 SSA 반례 그림. 길이 6 cm, 5 cm, 각도 40°, 점 A, B, C1, C2와 문구 '둔각삼각형', '예각삼각형' 표기](./03-ssa-aaa-counterexample.jpg)
 

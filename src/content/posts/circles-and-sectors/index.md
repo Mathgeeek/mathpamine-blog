@@ -68,9 +68,17 @@ $$
 
 실제 수로 연습해 볼게요.
 
-- 예시 A: 반지름이 $6\text{ cm}$, 중심각이 $60^\circ$인 부채꼴이에요. 호의 길이는 $2\pi \times 6 \times \frac{60}{360} = 2\pi\text{ cm}$, 넓이는 $\pi \times 6^2 \times \frac{60}{360} = 6\pi\text{ cm}^2$예요. 공식 $\frac{1}{2}rl$에 넣어도 $\frac{1}{2} \times 6 \times 2\pi = 6\pi\text{ cm}^2$로 똑같아요.
-- 예시 B: 반지름이 $6\text{ cm}$, 중심각이 $120^\circ$인 부채꼴이에요. 중심각이 예시 A의 $2$배이니 호의 길이는 $4\pi\text{ cm}$, 넓이는 $12\pi\text{ cm}^2$가 돼요.
-- 예시 C: 반지름이 $8\text{ cm}$이고 호의 길이가 $5\pi\text{ cm}$인 부채꼴의 넓이를 구해 봐요. 중심각을 따로 찾지 않고 $S = \frac{1}{2} \times 8 \times 5\pi = 20\pi\text{ cm}^2$로 바로 계산해요.
+예시 A
+
+반지름이 $6\text{ cm}$, 중심각이 $60^\circ$인 부채꼴이에요. 호의 길이는 $2\pi \times 6 \times \frac{60}{360} = 2\pi\text{ cm}$, 넓이는 $\pi \times 6^2 \times \frac{60}{360} = 6\pi\text{ cm}^2$예요. 공식 $\frac{1}{2}rl$에 넣어도 $\frac{1}{2} \times 6 \times 2\pi = 6\pi\text{ cm}^2$로 똑같아요.
+
+예시 B
+
+반지름이 $6\text{ cm}$, 중심각이 $120^\circ$인 부채꼴이에요. 중심각이 예시 A의 $2$배이니 호의 길이는 $4\pi\text{ cm}$, 넓이는 $12\pi\text{ cm}^2$가 돼요.
+
+예시 C
+
+반지름이 $8\text{ cm}$이고 호의 길이가 $5\pi\text{ cm}$인 부채꼴의 넓이를 구해 봐요. 중심각을 따로 찾지 않고 $S = \frac{1}{2} \times 8 \times 5\pi = 20\pi\text{ cm}^2$로 바로 계산해요.
 
 ## 여기서 주의할 점은 세 가지예요
 

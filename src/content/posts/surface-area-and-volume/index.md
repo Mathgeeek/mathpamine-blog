@@ -60,9 +60,17 @@ $$
 
 실제 수로 연습해 볼게요.
 
-- 예시 A: 밑면 반지름 $3\text{ cm}$, 높이 $5\text{ cm}$인 원기둥이에요. 밑넓이는 $\pi \times 3^2 = 9\pi\text{ cm}^2$, 옆넓이는 $2\pi \times 3 \times 5 = 30\pi\text{ cm}^2$예요. 겉넓이는 $9\pi \times 2 + 30\pi = 48\pi\text{ cm}^2$, 부피는 $9\pi \times 5 = 45\pi\text{ cm}^3$예요.
-- 예시 B: 밑면 반지름 $3\text{ cm}$, 높이 $4\text{ cm}$, 모선 $5\text{ cm}$인 원뿔이에요. 밑넓이는 $9\pi\text{ cm}^2$, 옆넓이는 $\pi \times 3 \times 5 = 15\pi\text{ cm}^2$이므로 겉넓이는 $9\pi + 15\pi = 24\pi\text{ cm}^2$, 부피는 $\frac{1}{3} \times 9\pi \times 4 = 12\pi\text{ cm}^3$예요.
-- 예시 C: 반지름 $3\text{ cm}$인 구예요. 겉넓이는 $4\pi \times 3^2 = 36\pi\text{ cm}^2$, 부피는 $\frac{4}{3}\pi \times 3^3 = 36\pi\text{ cm}^3$예요. 같은 반지름에 높이 $6\text{ cm}$인 원기둥($54\pi\text{ cm}^3$)과 원뿔($18\pi\text{ cm}^3$)과 함께 보면 $54\pi : 36\pi : 18\pi = 3 : 2 : 1$이 딱 맞아요.
+예시 A
+
+밑면 반지름 $3\text{ cm}$, 높이 $5\text{ cm}$인 원기둥이에요. 밑넓이는 $\pi \times 3^2 = 9\pi\text{ cm}^2$, 옆넓이는 $2\pi \times 3 \times 5 = 30\pi\text{ cm}^2$예요. 겉넓이는 $9\pi \times 2 + 30\pi = 48\pi\text{ cm}^2$, 부피는 $9\pi \times 5 = 45\pi\text{ cm}^3$예요.
+
+예시 B
+
+밑면 반지름 $3\text{ cm}$, 높이 $4\text{ cm}$, 모선 $5\text{ cm}$인 원뿔이에요. 밑넓이는 $9\pi\text{ cm}^2$, 옆넓이는 $\pi \times 3 \times 5 = 15\pi\text{ cm}^2$이므로 겉넓이는 $9\pi + 15\pi = 24\pi\text{ cm}^2$, 부피는 $\frac{1}{3} \times 9\pi \times 4 = 12\pi\text{ cm}^3$예요.
+
+예시 C
+
+반지름 $3\text{ cm}$인 구예요. 겉넓이는 $4\pi \times 3^2 = 36\pi\text{ cm}^2$, 부피는 $\frac{4}{3}\pi \times 3^3 = 36\pi\text{ cm}^3$예요. 같은 반지름에 높이 $6\text{ cm}$인 원기둥($54\pi\text{ cm}^3$)과 원뿔($18\pi\text{ cm}^3$)과 함께 보면 $54\pi : 36\pi : 18\pi = 3 : 2 : 1$이 딱 맞아요.
 
 ## 여기서 주의할 점은 세 가지예요
 

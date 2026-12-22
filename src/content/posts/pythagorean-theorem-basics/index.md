@@ -40,13 +40,19 @@ $$
 
 ## 예시 A, B, C: 길이와 직각을 확인해요
 
-예시 A. 두 직각변이 $3$, $4$라면 빗변을 $c$로 놓아요. $c^2=3^2+4^2=9+16=25$이므로 $c=5$예요. 길이는 양수이므로 $-5$를 답으로 쓰지 않아요. 두 직각변이 $1$씩인 경우에는 $c^2=2$, 곧 $c=\sqrt{2}$예요. 제곱근이 낯설다면 제곱근의 뜻을 다룬 글에서 확인해 보세요.
+예시 A
 
-예시 B. 빗변이 $13$, 한 직각변이 $5$일 때 나머지 변을 $x$라고 해요. $5^2+x^2=13^2$이므로 $x^2=169-25=144$, 따라서 $x=12$예요. 두 길이를 알 때도 먼저 직각의 맞은편을 빗변으로 정해야 해요.
+두 직각변이 $3$, $4$라면 빗변을 $c$로 놓아요. $c^2=3^2+4^2=9+16=25$이므로 $c=5$예요. 길이는 양수이므로 $-5$를 답으로 쓰지 않아요. 두 직각변이 $1$씩인 경우에는 $c^2=2$, 곧 $c=\sqrt{2}$예요. 제곱근이 낯설다면 제곱근의 뜻을 다룬 글에서 확인해 보세요.
+
+예시 B
+
+빗변이 $13$, 한 직각변이 $5$일 때 나머지 변을 $x$라고 해요. $5^2+x^2=13^2$이므로 $x^2=169-25=144$, 따라서 $x=12$예요. 두 길이를 알 때도 먼저 직각의 맞은편을 빗변으로 정해야 해요.
 
 ![직각삼각형 A B C에서 A가 직각이고, AB는 5, AC는 12, 빗변 BC는 13인 그림](./03-right-triangle.jpg)
 
-예시 C. 세 변의 길이가 $6$, $8$, $10$이라면 가장 긴 $10$을 빗변 후보로 놓아요. $6^2+8^2=36+64=100=10^2$이므로 이 삼각형은 직각삼각형이에요. 이것은 정리의 **역**을 쓴 판별이에요. 반면 $7$, $8$, $11$은 $7^2+8^2=49+64=113$이고 $11^2=121$이라 직각삼각형이 아니에요. 세 변으로 직각을 판별하는 내용은 [2022 개정 수학과 교육과정](https://www.onlyt.co.kr/post_file_download.cm?c=YTo1OntzOjEwOiJib2FyZF9jb2RlIjtzOjIyOiJiMjAyNTAxMDkzYmQwYTZhZWRjMGM5IjtzOjk6InBvc3RfY29kZSI7czoyMjoicDIwMjUxMjA0NzA0ZDhhNWFlNzhjNiI7czo5OiJmaWxlX2NvZGUiO3M6MTk6InBvc3RfZG93bmxvYWRfdG9rZW4iO3M6MTE6Im1lbWJlcl9jb2RlIjtOO30%3D#page=45)에도 들어 있어요.
+예시 C
+
+세 변의 길이가 $6$, $8$, $10$이라면 가장 긴 $10$을 빗변 후보로 놓아요. $6^2+8^2=36+64=100=10^2$이므로 이 삼각형은 직각삼각형이에요. 이것은 정리의 **역**을 쓴 판별이에요. 반면 $7$, $8$, $11$은 $7^2+8^2=49+64=113$이고 $11^2=121$이라 직각삼각형이 아니에요. 세 변으로 직각을 판별하는 내용은 [2022 개정 수학과 교육과정](https://www.onlyt.co.kr/post_file_download.cm?c=YTo1OntzOjEwOiJib2FyZF9jb2RlIjtzOjIyOiJiMjAyNTAxMDkzYmQwYTZhZWRjMGM5IjtzOjk6InBvc3RfY29kZSI7czoyMjoicDIwMjUxMjA0NzA0ZDhhNWFlNzhjNiI7czo5OiJmaWxlX2NvZGUiO3M6MTk6InBvc3RfZG93bmxvYWRfdG9rZW4iO3M6MTE6Im1lbWJlcl9jb2RlIjtOO30%3D#page=45)에도 들어 있어요.
 
 ## 주의할 점: 빗변부터 정해요
 

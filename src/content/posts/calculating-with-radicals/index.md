@@ -79,9 +79,17 @@ $$
 
 자주 나오는 계산 세 가지를 차례로 풀어 볼게요.
 
-- 예시 A: $\sqrt{6} \times \sqrt{15}$를 계산해 봐요. 근호 안을 곱하면 $\sqrt{90} = \sqrt{3^2 \times 10} = 3\sqrt{10}$이에요. 처음부터 $\sqrt{2 \times 3} \times \sqrt{3 \times 5}$로 쪼개면 $3$이 바로 밖으로 나와 계산이 더 빨라요.
-- 예시 B: $\frac{10}{\sqrt{5}}$의 분모를 유리화해 봐요. 분모와 분자에 $\sqrt{5}$를 곱하면 $\frac{10\sqrt{5}}{5} = 2\sqrt{5}$예요.
-- 예시 C: $\sqrt{50} - \frac{4}{\sqrt{2}} + \sqrt{8}$을 정리해 봐요. 각 항을 고치면 $\sqrt{50} = 5\sqrt{2}$, $\frac{4}{\sqrt{2}} = \frac{4\sqrt{2}}{2} = 2\sqrt{2}$, $\sqrt{8} = 2\sqrt{2}$예요. 따라서 $5\sqrt{2} - 2\sqrt{2} + 2\sqrt{2} = 5\sqrt{2}$가 돼요.
+예시 A
+
+$\sqrt{6} \times \sqrt{15}$를 계산해 봐요. 근호 안을 곱하면 $\sqrt{90} = \sqrt{3^2 \times 10} = 3\sqrt{10}$이에요. 처음부터 $\sqrt{2 \times 3} \times \sqrt{3 \times 5}$로 쪼개면 $3$이 바로 밖으로 나와 계산이 더 빨라요.
+
+예시 B
+
+$\frac{10}{\sqrt{5}}$의 분모를 유리화해 봐요. 분모와 분자에 $\sqrt{5}$를 곱하면 $\frac{10\sqrt{5}}{5} = 2\sqrt{5}$예요.
+
+예시 C
+
+$\sqrt{50} - \frac{4}{\sqrt{2}} + \sqrt{8}$을 정리해 봐요. 각 항을 고치면 $\sqrt{50} = 5\sqrt{2}$, $\frac{4}{\sqrt{2}} = \frac{4\sqrt{2}}{2} = 2\sqrt{2}$, $\sqrt{8} = 2\sqrt{2}$예요. 따라서 $5\sqrt{2} - 2\sqrt{2} + 2\sqrt{2} = 5\sqrt{2}$가 돼요.
 
 ## 여기서 주의할 점 두 가지
 
