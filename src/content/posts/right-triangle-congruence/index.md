@@ -148,10 +148,10 @@ $\angle\text{C} = \angle\text{F} = 90^\circ$인 두 직각삼각형 $\text{ABC}$
 <details class="answer">
 <summary>정답 보기</summary>
 
-정답은 C예요. 직각의 대변인 빗변 $\overline{\text{AB}} = \overline{\text{DE}}$(H)와 다른 한 변 $\overline{\text{AC}} = \overline{\text{DF}}$(S)가 같으므로 RHS 합동이에요.
+정답은 **C**예요. 직각의 대변인 빗변 $\overline{\text{AB}} = \overline{\text{DE}}$(H)와 다른 한 변 $\overline{\text{AC}} = \overline{\text{DF}}$(S)가 같으므로 RHS 합동이에요.
 
-- A: 직각을 낀 두 변이 같으므로 빗변(H)이 빠져 있어요. 이것은 SAS 합동이에요.
-- B: 빗변과 한 예각이 같으므로 RHS가 아니라 RHA 합동이에요.
-- D: 세 각만 같고 변의 길이 조건이 없으므로 합동이 보장되지 않아요.
+- A를 고르기 쉬운 이유: 직각을 낀 두 변이 같으므로 빗변(H)이 빠져 있어요. 이것은 SAS 합동이에요.
+- B를 고르기 쉬운 이유: 빗변과 한 예각이 같으므로 RHS가 아니라 RHA 합동이에요.
+- D를 고르기 쉬운 이유: 세 각만 같고 변의 길이 조건이 없으므로 합동이 보장되지 않아요.
 
 </details>

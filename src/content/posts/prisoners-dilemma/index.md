@@ -17,6 +17,8 @@ related:
     why: "서로 의논할 수 없는 죄수들이 전략으로 결과를 바꾸는 또 다른 문제예요."
   - slug: green-eyed-logic-puzzle
     why: "다른 사람의 판단을 예상하며 추론하는 이야기예요."
+  - slug: pirate-gold-puzzle
+    why: "마지막 상황부터 거꾸로 따져 첫 선택을 정하는 퍼즐이에요."
 ---
 
 ## 서로 약속할 수 없는 두 사람

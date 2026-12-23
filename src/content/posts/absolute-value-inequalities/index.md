@@ -18,6 +18,8 @@ prerequisites:
 related:
   - slug: inequalities-and-properties
     why: "부등식의 기본 성질을 바탕으로 두 개 이상의 조건을 동시에 다루는 단계로 이어져요."
+  - slug: quadratic-inequalities
+    why: "수직선에서 해의 범위를 읽는 방법이 이차부등식으로 이어져요."
 ---
 
 연립일차부등식은 미지수가 $1$개인 일차부등식 두 개 이상을 묶어 모든 식을 동시에 만족하는 공통부분을 찾는 문제예요. 절댓값 부등식은 $a > 0$일 때 $|x| < a$이면 $-a < x < a$, $|x| > a$이면 $x < -a$ 또는 $x > a$로 풀어요.
