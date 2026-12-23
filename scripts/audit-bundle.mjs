@@ -103,7 +103,8 @@ const W = 390, H = 780, OVERLAP = 40; // 한 장 = 휴대폰 화면 한 장 정�
 const shots = []; // {n, title, imgs:[base64]}
 for (const [i, s] of slugs.entries()) {
   const page = await browser.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: 2 });
-  await page.goto(`${base}/${s}/`, { waitUntil: 'networkidle' });
+  await page.goto(`${base}/${s}/`, { waitUntil: 'load' });
+  await page.waitForLoadState('networkidle', { timeout: 5000 }).catch(() => 0); // 바깥 통신이 늦어도 멈추지 않게(2026-12-23). 글꼴·그림은 아래에서 따로 기다림
   const box = await page.evaluate(async () => {
     document.querySelectorAll('img[loading="lazy"]').forEach((im) => { im.loading = 'eager'; });
     document.querySelectorAll('details').forEach((d) => { d.open = true; }); // 정답 칸도 펼쳐서 보이기
