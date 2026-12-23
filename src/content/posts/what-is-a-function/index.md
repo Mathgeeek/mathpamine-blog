@@ -6,7 +6,7 @@ pubDate: 2026-12-18
 category: "교과 개념"
 tags: ["중2", "함수의 뜻", "함숫값", "f(x)", "함수 대응", "중학교 수학"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "입력 x 하나에 출력 y 하나가 대응하는 함수"
+heroAlt: "중2 수학 변화와 관계 단원의 글 표지. 제목 '함수의 뜻과 함숫값', 부제 'f(x)는 무엇을 뜻할까'"
 course: middle-2
 unit: "변화와 관계"
 order: 12

@@ -9,7 +9,7 @@ pubDate: 2026-12-22
 category: "교과 개념"
 tags: ["중3 수학", "이차함수 일반형", "꼭짓점 구하기", "완전제곱식", "x절편 y절편", "이차함수 그래프"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "좌표평면 위에 이차함수 y = x² − 4x + 3의 포물선이 그려져 있고, 꼭짓점 (2, −1), y절편 (0, 3), x절편 (1, 0)과 (3, 0)이 표시된 그래프"
+heroAlt: "중3 수학 변화와 관계 단원의 글 표지. 제목 '이차함수의 일반형', 부제 '꼭짓점과 절편 찾기'"
 prerequisites:
   - slug: quadratic-function-vertex-form
     why: "표준형 y = a(x − p)² + q에서 꼭짓점과 축을 읽는 법을 알아야 일반형을 고친 뒤 그래프를 그릴 수 있어요."

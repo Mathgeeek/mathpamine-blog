@@ -9,7 +9,7 @@ course: middle-1
 unit: "수와 연산"
 order: 5
 heroImage: ./01-thumbnail.jpg
-heroAlt: "수직선 위의 0에서 왼쪽 -3과 오른쪽 +3까지의 거리가 모두 3으로 같음을 보여 주는 대표 이미지"
+heroAlt: "중1 수학 수와 연산 단원의 글 표지. 제목 '절댓값과 대소 비교', 부제 '음수끼리는 왜 거꾸로일까'"
 prerequisites:
   - slug: integers-and-rational-numbers
     why: "정수와 유리수를 수직선 위에 나타내는 방법"

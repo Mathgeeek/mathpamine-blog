@@ -9,7 +9,7 @@ course: middle-3
 unit: "변화와 관계"
 order: 8
 heroImage: ./01-thumbnail.jpg
-heroAlt: "이차방정식의 근의 공식, x는 음의 b 더하기 또는 빼기 루트 b제곱 빼기 4ac를 2a로 나눈 값"
+heroAlt: "중3 수학 변화와 관계 단원의 글 표지. 제목 '근의 공식', 부제 '유도와 사용법'"
 prerequisites:
   - slug: quadratic-equations-factoring
     why: "인수분해로 푸는 식과 공식이 필요한 식을 비교해요."

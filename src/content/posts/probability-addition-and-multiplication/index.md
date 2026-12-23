@@ -9,7 +9,7 @@ pubDate: 2026-12-22
 category: "교과 개념"
 tags: ["중2 수학", "확률의 계산", "확률의 덧셈", "확률의 곱셈", "연속해서 뽑는 확률", "자료와 가능성"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "언제 더하고 언제 곱할까? 확률의 덧셈·곱셈과 연속 뽑기를 주제로, 겹침 없는 '또는' p + q와 영향 없는 '그리고' p × q 공식을 나란히 정리한 대표 카드"
+heroAlt: "중2 수학 자료와 가능성 단원의 글 표지. 제목 '확률의 계산', 부제 '덧셈, 곱셈과 연속해서 뽑기'"
 prerequisites:
   - slug: probability-definition-and-properties
     why: "확률의 뜻과 0 이상 1 이하라는 기본 성질, 반대 사건의 확률을 알아야 계산을 이어 갈 수 있어요."

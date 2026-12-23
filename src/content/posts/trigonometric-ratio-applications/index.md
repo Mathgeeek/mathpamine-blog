@@ -9,7 +9,7 @@ pubDate: 2026-12-23
 category: "교과 개념"
 tags: ["중3 수학", "삼각비의 활용", "삼각형 넓이", "둔각삼각형 넓이", "평행사변형 넓이", "높이 구하기"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "삼각비의 활용 핵심 공식 요약 카드. 삼각형 넓이 1/2 × a × c × sin B와 둔각일 때 sin(180° − B)가 적혀 있음"
+heroAlt: "중3 수학 도형과 측정 단원의 글 표지. 제목 '삼각비의 활용', 부제 '높이와 넓이 구하기'"
 prerequisites:
   - slug: trigonometric-ratios
     why: "주어진 변과 구할 변에 맞는 sin, cos, tan를 고르려면 정의가 필요해요."

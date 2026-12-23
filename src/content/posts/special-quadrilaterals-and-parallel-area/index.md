@@ -9,7 +9,7 @@ pubDate: 2026-12-23
 category: "교과 개념"
 tags: ["중2 수학", "여러 가지 사각형", "사각형의 포함 관계", "평행선과 넓이", "등적변형"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "직사각형은 두 대각선의 길이가 같고 마름모는 두 대각선이 수직이라고 적은 대표 카드"
+heroAlt: "중2 수학 도형과 측정 단원의 글 표지. 제목 '여러 가지 사각형', 부제 '평행선 사이의 넓이까지'"
 prerequisites:
   - slug: parallelogram-properties-and-conditions
     why: "직사각형, 마름모, 정사각형은 모두 평행사변형에 조건을 더해 만들어요."

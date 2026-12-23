@@ -9,7 +9,7 @@ pubDate: 2026-12-18
 category: "교과 개념"
 tags: ["중1", "원과 부채꼴", "호의 길이", "부채꼴의 넓이", "중심각", "원주율"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "원의 반지름 r과 중심각 x도에 따른 부채꼴 호의 길이와 넓이 공식을 정리한 대표 이미지"
+heroAlt: "중1 수학 도형과 측정 단원의 글 표지. 제목 '원과 부채꼴', 부제 '호의 길이와 넓이'"
 prerequisites:
   - slug: polygon-angles
     why: "평면도형의 각과 성질을 먼저 알아야 원과 부채꼴의 중심각을 자연스럽게 이어서 볼 수 있어요."

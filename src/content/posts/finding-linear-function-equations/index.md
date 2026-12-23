@@ -9,7 +9,7 @@ pubDate: 2026-12-22
 category: "교과 개념"
 tags: ["중2 수학", "일차함수", "일차함수 식 구하기", "기울기", "일차함수 활용", "변화와 관계"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "좌표평면 위에 두 점 (1, 2)와 (3, 8), y절편 (0, −1)을 지나는 직선 y = 3x − 1이 그려진 그래프"
+heroAlt: "중2 수학 변화와 관계 단원의 글 표지. 제목 '일차함수의 식 구하기', 부제 '구하는 법과 활용'"
 prerequisites:
   - slug: linear-function-intercepts-and-slope
     why: "일차함수의 식을 세우려면 기울기와 x절편, y절편의 뜻을 먼저 알아야 해요."

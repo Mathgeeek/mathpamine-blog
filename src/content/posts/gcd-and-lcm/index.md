@@ -9,7 +9,7 @@ course: middle-1
 unit: "수와 연산"
 order: 3
 heroImage: ./01-thumbnail.jpg
-heroAlt: "72와 60을 소인수분해한 블록에서 공통 소인수의 작은 지수로 최대공약수 12를, 모든 소인수의 큰 지수로 최소공배수 360을 구하는 도표"
+heroAlt: "중1 수학 수와 연산 단원의 글 표지. 제목 '최대공약수, 최소공배수', 부제 '소인수분해로 한 번에'"
 prerequisites:
   - slug: prime-factorization
     why: "자연수를 소수의 곱으로 분해하는 소인수분해 방법"

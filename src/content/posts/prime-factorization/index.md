@@ -9,7 +9,7 @@ unit: "수와 연산"
 order: 2
 tags: ["중1", "소인수분해", "거꾸로 나눗셈", "가지치기", "약수의 개수", "중1 수학"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "72가 가지치기와 거꾸로 나눗셈을 거쳐 소인수분해 결과 2³×3²로 정리되고 4×3 약수 표로 이어지는 개념 도표"
+heroAlt: "중1 수학 수와 연산 단원의 글 표지. 제목 '소인수분해 하는 법', 부제 '거꾸로 나눗셈과 가지치기'"
 prerequisites:
   - slug: prime-and-composite-numbers
     why: "소수가 무엇인지 먼저 알아야 소인수를 고를 수 있어요"

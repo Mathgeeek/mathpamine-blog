@@ -9,7 +9,7 @@ pubDate: 2026-12-17
 category: "교과 개념"
 tags: ["중1 수학", "일차방정식", "이항", "일차방정식 풀이", "등식의 성질", "방정식 검산"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "x + 3 = 5에서 양변에서 3을 빼어 x = 5 − 3으로 정리되는 이항의 원리를 보여 주는 대표 그림"
+heroAlt: "중1 수학 변화와 관계 단원의 글 표지. 제목 '일차방정식 푸는 법', 부제 '이항과 계수 정리'"
 prerequisites:
   - slug: equations-and-properties
     why: "이항과 양변 나누기가 모두 등식의 성질에서 나오기 때문이에요."

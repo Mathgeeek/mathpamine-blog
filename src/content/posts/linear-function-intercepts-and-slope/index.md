@@ -6,7 +6,7 @@ pubDate: 2026-12-18
 category: "교과 개념"
 tags: ["중2", "일차함수", "기울기", "x절편", "y절편", "두 점의 기울기"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "일차함수 y=2x−4의 기울기 2와 x절편 2, y절편 −4"
+heroAlt: "중2 수학 변화와 관계 단원의 글 표지. 제목 '일차함수의 기울기', 부제 'x절편, y절편 구하는 법'"
 course: middle-2
 unit: "변화와 관계"
 order: 14

@@ -9,7 +9,7 @@ pubDate: 2026-12-18
 category: "교과 개념"
 tags: ["중2 수학", "단항식의 곱셈", "단항식의 나눗셈", "단항식 계산", "식의 계산"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "단항식 곱셈 3x² × 4x³ = 12x⁵와 나눗셈 4x² ÷ (2/3)x = 6x 핵심 공식을 담은 대표 카드"
+heroAlt: "중2 수학 변화와 관계 단원의 글 표지. 제목 '단항식의 곱셈과 나눗셈', 부제 '계산하는 방법'"
 prerequisites:
   - slug: exponent-laws
     why: "같은 문자끼리 곱하고 나눌 때 지수법칙을 바로 써야 식을 줄일 수 있어요."

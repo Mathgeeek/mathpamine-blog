@@ -9,7 +9,7 @@ pubDate: 2026-12-18
 category: "교과 개념"
 tags: ["중2 수학", "지수법칙", "거듭제곱", "지수법칙 공식", "식의 계산"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "중2 지수법칙 핵심 공식 a의 m제곱 곱하기 a의 n제곱과 거듭제곱의 거듭제곱을 요약한 대표 카드"
+heroAlt: "중2 수학 변화와 관계 단원의 글 표지. 제목 '지수법칙', 부제 '곱셈, 거듭제곱, 나눗셈, 분배'"
 prerequisites: []
 related:
   - slug: exponents-and-powers

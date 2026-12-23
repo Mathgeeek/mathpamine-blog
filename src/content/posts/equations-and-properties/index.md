@@ -9,7 +9,7 @@ pubDate: 2026-12-17
 category: "교과 개념"
 tags: ["중1", "방정식", "등식의 성질", "항등식", "해", "변화와 관계"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "양팔저울과 등식의 성질을 보여 주는 대표 카드. 2x + 1 = 7에서 x = 3으로 풀리는 과정이 적혀 있다."
+heroAlt: "중1 수학 변화와 관계 단원의 글 표지. 제목 '방정식과 등식의 성질', 부제 '양쪽에 같은 일을 하면?'"
 prerequisites:
   - slug: linear-expressions
     why: "일차식의 괄호를 풀고 동류항을 정리할 줄 알아야 방정식과 항등식을 구별하고 풀 수 있어요."

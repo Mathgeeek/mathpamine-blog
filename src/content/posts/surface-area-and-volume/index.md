@@ -9,7 +9,7 @@ pubDate: 2026-12-18
 category: "교과 개념"
 tags: ["중1", "겉넓이", "부피", "원기둥", "원뿔", "구"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "밑면 반지름과 높이가 같은 원기둥, 구, 원뿔의 부피비가 3 대 2 대 1임을 정리한 대표 이미지"
+heroAlt: "중1 수학 도형과 측정 단원의 글 표지. 제목 '겉넓이와 부피', 부제 '기둥, 뿔, 구'"
 prerequisites:
   - slug: polyhedra-and-solids-of-revolution
     why: "기둥, 뿔, 구의 구조와 단면, 전개도를 이해해야 겉넓이와 부피 공식을 원리로 연결할 수 있어요."

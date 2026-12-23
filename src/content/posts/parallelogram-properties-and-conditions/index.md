@@ -9,7 +9,7 @@ pubDate: 2026-12-23
 category: "교과 개념"
 tags: ["중2 수학", "평행사변형", "평행사변형 성질", "평행사변형 조건", "도형과 측정"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "평행사변형의 세 가지 성질과 평행사변형이 되는 조건 5가지를 요약한 대표 이미지"
+heroAlt: "중2 수학 도형과 측정 단원의 글 표지. 제목 '평행사변형', 부제 '성질과 조건 5가지'"
 prerequisites:
   - slug: triangle-congruence
     why: "평행사변형을 대각선으로 나눈 두 삼각형의 합동을 확인하는 데 필요해요."

@@ -9,7 +9,7 @@ pubDate: 2026-12-18
 category: "교과 개념"
 tags: ["중1", "일차방정식의 활용", "일차방정식", "문장제", "거리 속력 시간"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "출발점 0 km에서 정상 12 km까지 갈 때 시속 4 km로 3시간, 올 때 시속 6 km로 2시간이 걸려 편도 거리 x = 12 km임을 나타낸 수직선 그림"
+heroAlt: "중1 수학 변화와 관계 단원의 글 표지. 제목 '일차방정식의 활용', 부제 '문장을 식으로 바꾸는 네 단계'"
 prerequisites:
   - slug: solving-linear-equations
     why: "세운 일차방정식을 이항과 등식의 성질로 풀어 해를 구하는 데 필요해요."

@@ -6,7 +6,7 @@ pubDate: 2026-12-18
 category: "교과 개념"
 tags: ["중3 수학", "곱셈 공식", "완전제곱식", "합차 공식", "다항식의 곱셈"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "곱셈 공식에서 가운데 항이 생기는 이유를 보여 주는 글의 대표 그림"
+heroAlt: "중3 수학 변화와 관계 단원의 글 표지. 제목 '곱셈 공식', 부제 '외우지 않고 이해하기'"
 course: middle-3
 unit: "변화와 관계"
 order: 4

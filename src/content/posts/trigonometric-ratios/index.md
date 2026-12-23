@@ -9,7 +9,7 @@ unit: "도형과 측정"
 order: 13
 tags: ["중3", "삼각비 뜻", "사인 코사인 탄젠트", "sin cos tan", "직각삼각형", "삼각비 공식"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "직각삼각형 ABC에서 각 C는 90°, 각 A를 기준으로 BC는 대변, CA는 이웃변, AB는 빗변이에요"
+heroAlt: "중3 수학 도형과 측정 단원의 글 표지. 제목 '삼각비의 뜻', 부제 'sin, cos, tan 쉽게 이해하기'"
 prerequisites:
   - slug: pythagorean-theorem-basics
     why: "두 변을 알 때 피타고라스 정리로 남은 변을 구할 수 있어요."

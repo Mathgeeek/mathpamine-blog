@@ -9,7 +9,7 @@ course: middle-3
 unit: "변화와 관계"
 order: 7
 heroImage: ./01-thumbnail.jpg
-heroAlt: "두 인수의 곱이 0이면 적어도 하나의 인수가 0이라는 이차방정식 풀이의 핵심"
+heroAlt: "중3 수학 변화와 관계 단원의 글 표지. 제목 '이차방정식', 부제 '인수분해로 푸는 법'"
 prerequisites:
   - slug: factoring
     why: "식을 두 인수의 곱으로 바꾸는 방법을 여기서 바로 써요."

@@ -6,7 +6,7 @@ pubDate: 2026-12-18
 category: "교과 개념"
 tags: ["중2", "일차함수", "일차함수 그래프", "평행이동", "y=ax+b", "중학교 수학"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "일차함수 y=2x와 y=2x+3의 평행한 그래프"
+heroAlt: "중2 수학 변화와 관계 단원의 글 표지. 제목 '일차함수와 그래프', 부제 '뜻과 평행이동'"
 course: middle-2
 unit: "변화와 관계"
 order: 13

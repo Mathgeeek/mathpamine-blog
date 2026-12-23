@@ -9,7 +9,7 @@ pubDate: 2026-12-22
 category: "교과 개념"
 tags: ["중3 수학", "이차함수", "이차함수 그래프", "평행이동", "꼭짓점", "축의 방정식"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "이차함수 y = 2x²의 그래프를 x축으로 +3, y축으로 +1 평행이동한 y = 2(x − 3)² + 1의 포물선과 꼭짓점 (3, 1)"
+heroAlt: "중3 수학 변화와 관계 단원의 글 표지. 제목 '이차함수의 꼭짓점', 부제 '그래프의 평행이동'"
 prerequisites:
   - slug: quadratic-function-graph
     why: "기본형 y = ax²의 그래프 모양과 폭의 성질을 알아야 평행이동한 그래프를 그릴 수 있어요."

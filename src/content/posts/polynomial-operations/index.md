@@ -9,7 +9,7 @@ pubDate: 2026-12-18
 category: "교과 개념"
 tags: ["중2 수학", "다항식의 계산", "이차식", "분배법칙", "전개", "동류항"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "세로 2x, 가로 3x와 4로 나뉜 직사각형 넓이로 분배법칙 2x(3x + 4) = 6x² + 8x를 보여 주는 대표 카드"
+heroAlt: "중2 수학 변화와 관계 단원의 글 표지. 제목 '다항식의 계산', 부제 '덧셈, 뺄셈과 단항식 곱하기'"
 prerequisites:
   - slug: monomial-multiplication-division
     why: "단항식을 다항식의 각 항에 곱하고 나눌 때 단항식 계산법이 그대로 쓰여요."

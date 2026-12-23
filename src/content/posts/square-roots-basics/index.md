@@ -9,7 +9,7 @@ course: middle-3
 unit: "수와 연산"
 order: 1
 heroImage: ./01-thumbnail.jpg
-heroAlt: "제곱하면 9가 되는 두 수와 양의 값을 가리키는 근호를 대비한 그림"
+heroAlt: "중3 수학 수와 연산 단원의 글 표지. 제목 '제곱근이 무엇일까?', 부제 '제곱근의 뜻과 성질'"
 prerequisites: []
 related:
   - slug: square-root

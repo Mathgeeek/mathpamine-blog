@@ -9,7 +9,7 @@ pubDate: 2026-12-23
 category: "교과 개념"
 tags: ["중2 수학", "이등변삼각형", "이등변삼각형의 성질", "꼭지각", "밑각", "삼각형 합동"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "이등변삼각형의 성질: AB = AC이면 ∠B = ∠C, 꼭지각의 이등분선은 밑변을 수직이등분함"
+heroAlt: "중2 수학 도형과 측정 단원의 글 표지. 제목 '이등변삼각형의 성질', 부제 '두 밑각이 같은 이유'"
 prerequisites:
   - slug: triangle-congruence
     why: "이등변삼각형의 성질과 역을 SAS·ASA 합동으로 증명해요."

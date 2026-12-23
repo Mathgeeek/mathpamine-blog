@@ -6,7 +6,7 @@ pubDate: 2026-12-18
 category: "교과 개념"
 tags: ["중2", "경우의 수", "합의 법칙", "곱의 법칙", "수형도", "사건"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "티셔츠 A, B, C와 바지 1, 2를 짝지어 옷차림을 세는 수형도"
+heroAlt: "중2 수학 자료와 가능성 단원의 글 표지. 제목 '경우의 수', 부제 '합의 법칙과 곱의 법칙'"
 course: middle-2
 unit: "자료와 가능성"
 order: 26

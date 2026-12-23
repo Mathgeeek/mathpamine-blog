@@ -9,7 +9,7 @@ pubDate: 2026-12-17
 category: "교과 개념"
 tags: ["중1", "문자의 사용", "식의 값", "곱셈 기호 생략", "대입", "변화와 관계"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "곱셈 기호 생략과 대입을 보여 주는 대표 카드. 3a와 a = −2일 때 3a² − a = 14가 적혀 있다."
+heroAlt: "중1 수학 변화와 관계 단원의 글 표지. 제목 '문자를 사용한 식', 부제 '곱셈 기호를 생략하는 약속'"
 prerequisites:
   - slug: dividing-integers
     why: "정수와 유리수의 곱셈·나눗셈 부호 규칙을 알아야 문자에 음수를 대입해 계산할 수 있어요."

@@ -9,7 +9,7 @@ pubDate: 2026-12-18
 category: "교과 개념"
 tags: ["중1", "순서쌍", "좌표평면", "사분면", "좌표"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "가로 x축과 세로 y축이 원점 O(0, 0)에서 수직으로 만나고, 제1사분면 A(2, 3), 제2사분면 B(-3, 2), 제3사분면 C(-2, -3), 제4사분면 D(3, -2)가 표시된 좌표평면"
+heroAlt: "중1 수학 변화와 관계 단원의 글 표지. 제목 '순서쌍과 좌표평면', 부제 '점의 위치를 두 수로'"
 prerequisites:
   - slug: linear-equation-word-problems
     why: "문장 속 조건을 수와 문자로 옮겨 다루는 감각이 좌표를 읽을 때도 이어져요."

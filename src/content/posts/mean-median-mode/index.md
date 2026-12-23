@@ -9,7 +9,7 @@ pubDate: 2026-12-18
 category: "교과 개념"
 tags: ["중1", "대푯값", "평균", "중앙값", "최빈값", "자료와 가능성"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "다섯 명의 일주일 용돈 1만 원, 1만 원, 1.2만 원, 1.3만 원, 10.5만 원을 막대그래프로 나타내고 평균 3만 원과 중앙값 1.2만 원을 비교한 그림"
+heroAlt: "중1 수학 자료와 가능성 단원의 글 표지. 제목 '평균, 중앙값, 최빈값', 부제 '언제 무엇을 쓸까'"
 prerequisites: []
 related:
   - slug: weighted-average

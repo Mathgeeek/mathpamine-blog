@@ -9,7 +9,7 @@ pubDate: 2026-12-18
 category: "교과 개념"
 tags: ["중2 수학", "연립방정식", "연립일차방정식", "미지수가 2개인 일차방정식", "순서쌍", "연립방정식의 해"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "두 식 x+y=5와 2x+y=7의 직선이 좌표평면 위의 한 점 (2, 3)에서 만나는 그래프"
+heroAlt: "중2 수학 변화와 관계 단원의 글 표지. 제목 '연립방정식과 해', 부제 '미지수가 2개인 일차방정식'"
 prerequisites:
   - slug: solving-linear-equations
     why: "미지수가 1개인 일차방정식을 정리하고 해를 검산하는 감각이 연립방정식의 바탕이 돼요."

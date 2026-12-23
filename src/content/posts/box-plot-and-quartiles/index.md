@@ -9,7 +9,7 @@ unit: "자료와 가능성"
 order: 19
 tags: ["중3", "상자그림", "사분위수", "다섯 수 요약", "사분위범위", "통계"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "상자그림에서 제1사분위수 Q1, 중앙값 Q2, 제3사분위수 Q3을 찾고 두 집단의 상자 길이를 비교하는 그림"
+heroAlt: "중3 수학 자료와 가능성 단원의 글 표지. 제목 '상자그림과 사분위수', 부제 '다섯 수 요약 읽는 법'"
 prerequisites: []
 related:
   - slug: mean-median-mode

@@ -9,7 +9,7 @@ pubDate: 2026-12-18
 category: "교과 개념"
 tags: ["중2 수학", "연립방정식 활용", "거속시", "소금물 농도", "개수 문제", "연립일차방정식"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "8% 소금물 200g 속 소금 16g과 3% 소금물 300g 속 소금 9g을 합쳐 5% 소금물 500g 속 소금 25g이 되는 막대그래프"
+heroAlt: "중2 수학 변화와 관계 단원의 글 표지. 제목 '연립방정식의 활용', 부제 '거리, 농도, 개수 문제'"
 prerequisites:
   - slug: solving-systems-substitution-elimination
     why: "세운 연립방정식을 대입법이나 가감법으로 정확히 풀 수 있어야 활용 문제를 마무리할 수 있어요."

@@ -9,7 +9,7 @@ pubDate: 2026-12-18
 category: "교과 개념"
 tags: ["중3", "이차함수", "포물선", "이차함수 그래프", "꼭짓점", "변화와 관계"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "좌표평면에 세 포물선 y = 2x², y = x², y = 1/2 x²이 함께 그려져 있고 x = 2에서 y값이 각각 8, 4, 2로 갈리며 |a|가 클수록 폭이 좁아지는 대표 그림"
+heroAlt: "중3 수학 변화와 관계 단원의 글 표지. 제목 '이차함수의 그래프', 부제 '포물선의 모양과 폭'"
 prerequisites:
   - slug: linear-function-and-graph
     why: "일차함수의 직선 그래프와 비교해야 포물선의 휘어지는 성질이 또렷해져요."

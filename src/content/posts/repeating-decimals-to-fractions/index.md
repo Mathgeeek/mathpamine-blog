@@ -9,7 +9,7 @@ pubDate: 2026-12-18
 category: "교과 개념"
 tags: ["중2 수학", "순환소수", "분수 변환", "유리수", "순환마디", "0.999"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "순환소수 1.2333…에 100과 10을 곱해 소수 부분을 없애고 기약분수 37/30으로 바꾸는 과정 요약 카드"
+heroAlt: "중2 수학 수와 연산 단원의 글 표지. 제목 '순환소수를 분수로', 부제 '분수로 바꾸는 방법'"
 prerequisites:
   - slug: rational-and-repeating-decimals
     why: "순환소수와 순환마디의 뜻을 알아야 소수점 자리를 옮겨 뺄 수 있어요."

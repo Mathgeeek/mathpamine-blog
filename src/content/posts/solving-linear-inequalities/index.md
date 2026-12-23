@@ -9,7 +9,7 @@ pubDate: 2026-12-18
 category: "교과 개념"
 tags: ["중2 수학", "일차부등식", "일차부등식 풀이", "수직선", "부등식의 해", "이항"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "수직선 위에서 x ≤ 4를 경계 4에 속이 찬 점으로, x < −3을 경계 −3에 속이 빈 점으로 각각 왼쪽 범위를 표시한 도표"
+heroAlt: "중2 수학 변화와 관계 단원의 글 표지. 제목 '일차부등식 푸는 법', 부제 '해를 수직선에 나타내기'"
 prerequisites:
   - slug: inequalities-and-properties
     why: "부등식의 양변에 음수를 곱하거나 나눌 때 부등호 방향이 바뀌는 성질을 바로 사용해요."

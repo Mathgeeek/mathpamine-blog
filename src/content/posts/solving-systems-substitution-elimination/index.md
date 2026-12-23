@@ -9,7 +9,7 @@ pubDate: 2026-12-18
 category: "교과 개념"
 tags: ["중2 수학", "연립방정식 푸는 법", "대입법", "가감법", "소거", "연립일차방정식"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "대입법으로 y=2x-1을 대입하는 과정과 가감법으로 두 식을 빼서 소거하는 핵심 원리를 정리한 대표 이미지"
+heroAlt: "중2 수학 변화와 관계 단원의 글 표지. 제목 '연립방정식 푸는 법', 부제 '대입법과 가감법'"
 prerequisites:
   - slug: systems-of-linear-equations
     why: "연립방정식의 해가 두 식을 동시에 만족하는 순서쌍임을 알아야 풀이 결과를 검산할 수 있어요."

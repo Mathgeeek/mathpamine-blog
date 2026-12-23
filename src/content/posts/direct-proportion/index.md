@@ -9,7 +9,7 @@ pubDate: 2026-12-18
 category: "교과 개념"
 tags: ["중1", "정비례", "비례상수", "정비례 그래프", "변화와 관계", "중학 수학"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "좌표평면 위에 y = 2x, y = (1/2)x, y = −2x 직선이 원점 (0, 0)을 지나며 그려진 그래프"
+heroAlt: "중1 수학 변화와 관계 단원의 글 표지. 제목 '정비례와 그래프', 부제 '왜 원점을 지날까'"
 prerequisites:
   - slug: reading-graphs
     why: "좌표평면에서 순서쌍을 점으로 찍고 그래프의 흐름을 읽는 법을 먼저 알아야 해요."

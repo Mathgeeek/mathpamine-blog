@@ -9,7 +9,7 @@ pubDate: 2026-12-23
 category: "교과 개념"
 tags: ["중2 수학", "직각삼각형 합동", "RHA 합동", "RHS 합동", "각의 이등분선", "빗변"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "직각삼각형의 합동 조건: RHA(직각·빗변·예각)와 RHS(직각·빗변·다른 한 변)"
+heroAlt: "중2 수학 도형과 측정 단원의 글 표지. 제목 '직각삼각형의 합동', 부제 'RHA, RHS와 각의 이등분선'"
 prerequisites:
   - slug: triangle-congruence
     why: "RHA 합동을 중1 때 배운 ASA 합동으로 연결해 증명해요."

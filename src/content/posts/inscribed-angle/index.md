@@ -9,7 +9,7 @@ pubDate: 2026-12-23
 category: "교과 개념"
 tags: ["중3 수학", "원주각", "중심각", "원에 내접하는 사각형", "원의 성질"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "원주각은 중심각의 절반이고 원에 내접하는 사각형의 마주 보는 두 각의 합은 180°임을 보여 주는 대표 카드"
+heroAlt: "중3 수학 도형과 측정 단원의 글 표지. 제목 '원주각의 성질', 부제 '왜 중심각의 절반일까'"
 prerequisites:
   - slug: circles-and-sectors
     why: "호와 중심각의 뜻과 크기를 알아야 원주각과 비교할 수 있어요."

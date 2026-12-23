@@ -9,7 +9,7 @@ pubDate: 2026-12-23
 category: "교과 개념"
 tags: ["중3 수학", "특수각 삼각비", "삼각비의 값", "sin cos tan", "사분원", "직각삼각형"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "30°, 45°, 60° 특수각 삼각비 값을 삼각형 두 개로 구하는 요약 카드. 1:1:√2와 1:√3:2 비가 적혀 있음"
+heroAlt: "중3 수학 도형과 측정 단원의 글 표지. 제목 '특수각의 삼각비', 부제 '30도, 45도, 60도'"
 prerequisites:
   - slug: trigonometric-ratios
     why: "예각의 sin, cos, tan 정의를 알아야 특수각 값을 구해요."

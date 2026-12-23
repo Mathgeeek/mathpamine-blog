@@ -9,7 +9,7 @@ pubDate: 2026-12-17
 category: "교과 개념"
 tags: ["중1", "일차식", "동류항", "다항식", "분배법칙", "변화와 관계"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "일차식과 동류항 계산을 보여 주는 대표 카드. 2x + 3x = 5x와 3x + 2는 합칠 수 없음이 적혀 있다."
+heroAlt: "중1 수학 변화와 관계 단원의 글 표지. 제목 '일차식의 계산', 부제 '동류항끼리만 더하는 이유'"
 prerequisites:
   - slug: using-letters-in-expressions
     why: "곱셈 기호 생략과 거듭제곱 표기를 알아야 항과 차수를 구별하고 식을 정리할 수 있어요."

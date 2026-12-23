@@ -9,7 +9,7 @@ pubDate: 2026-12-22
 category: "교과 개념"
 tags: ["중2 수학", "일차함수", "일차방정식", "연립일차방정식", "교점", "변화와 관계"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "좌표평면 위에 두 직선 y = −x + 5와 y = 2x − 1이 교점 (2, 3)에서 만나는 그래프"
+heroAlt: "중2 수학 변화와 관계 단원의 글 표지. 제목 '일차함수와 일차방정식', 부제 '연립방정식의 해는 교점'"
 prerequisites:
   - slug: finding-linear-function-equations
     why: "기울기와 y절편으로 직선의 위치 관계를 판단하려면 일차함수 식을 다룰 줄 알아야 해요."

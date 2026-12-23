@@ -9,7 +9,7 @@ pubDate: 2026-12-22
 category: "교과 개념"
 tags: ["중3 수학", "이차방정식의 활용", "이차방정식", "식 세우기", "해 확인", "문장제"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "쏘아 올린 물체의 높이 h = −5t² + 20t가 15 m가 되는 두 시각 1초와 3초를 나타낸 그래프"
+heroAlt: "중3 수학 변화와 관계 단원의 글 표지. 제목 '이차방정식의 활용', 부제 '식 세우기와 답 고르기'"
 prerequisites:
   - slug: quadratic-equations-factoring
     why: "세운 이차방정식을 인수분해로 풀어 두 해를 구하는 과정이 바로 이어져요."

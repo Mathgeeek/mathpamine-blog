@@ -9,7 +9,7 @@ pubDate: 2026-12-18
 category: "교과 개념"
 tags: ["중1", "삼각형의 합동", "SSS 합동", "SAS 합동", "ASA 합동", "도형과 측정"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "삼각형의 세 가지 합동 조건 SSS, SAS, ASA와 대응 순서 규칙을 요약한 카드"
+heroAlt: "중1 수학 도형과 측정 단원의 글 표지. 제목 '삼각형의 합동 조건', 부제 'SSS, SAS, ASA'"
 prerequisites:
   - slug: geometric-construction
     why: "삼각형이 하나로 작도되는 세 조건을 알고 있어야 합동 조건 세 가지가 자연스럽게 연결돼요."

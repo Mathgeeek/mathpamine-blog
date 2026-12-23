@@ -9,7 +9,7 @@ pubDate: 2026-12-23
 category: "교과 개념"
 tags: ["중2 수학", "닮음비", "넓이의 비", "부피의 비", "도형의 닮음", "축척"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "닮음비가 1 : 2일 때 넓이는 2² = 4배, 부피는 2³ = 8배가 되는 관계를 보여 주는 대표 이미지"
+heroAlt: "중2 수학 도형과 측정 단원의 글 표지. 제목 '닮음비와 넓이, 부피', 부제 '2배로 키우면 4배, 8배'"
 prerequisites:
   - slug: surface-area-and-volume
     why: "평면의 넓이와 입체의 겉넓이·부피 개념을 알아야 제곱과 세제곱 관계를 이해해요."

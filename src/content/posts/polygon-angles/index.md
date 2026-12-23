@@ -9,7 +9,7 @@ pubDate: 2026-12-18
 category: "교과 개념"
 tags: ["중1", "다각형", "대각선 개수", "내각의 합", "외각의 합", "도형과 측정"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "다각형의 내각의 합 180° × (n − 2)와 외각의 합 360°를 요약한 카드"
+heroAlt: "중1 수학 도형과 측정 단원의 글 표지. 제목 '다각형의 내각의 합', 부제 '대각선의 개수까지'"
 prerequisites:
   - slug: triangle-congruence
     why: "삼각형의 기본 성질과 평행선의 엇각을 알고 있어야 다각형을 삼각형으로 나누어 각을 구할 수 있어요."

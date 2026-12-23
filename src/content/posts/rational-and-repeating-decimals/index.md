@@ -9,7 +9,7 @@ pubDate: 2026-12-18
 category: "교과 개념"
 tags: ["중2 수학", "유한소수", "순환소수", "순환마디", "기약분수", "소인수분해"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "분수 3/8은 유한소수 0.375, 1/3은 순환소수 0.333…으로 갈라지는 유리수의 소수 표현 요약 카드"
+heroAlt: "중2 수학 수와 연산 단원의 글 표지. 제목 '유한소수, 순환소수', 부제 '나누지 않고 유한소수 바로 알기'"
 prerequisites:
   - slug: integers-and-rational-numbers
     why: "분수 꼴로 나타낼 수 있는 유리수의 뜻을 알아야 소수로 바꿀 때의 성질을 이해할 수 있어요."

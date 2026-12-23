@@ -9,7 +9,7 @@ pubDate: 2026-12-23
 category: "교과 개념"
 tags: ["중3 수학", "원의 현", "원의 접선", "접선의 길이", "수직이등분선", "RHS 합동"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "원의 현과 접선의 성질 요약 카드. 중심에서 현에 내린 수선은 이등분, 원 밖 한 점에서 두 접선의 길이 PA = PB가 적혀 있음"
+heroAlt: "중3 수학 도형과 측정 단원의 글 표지. 제목 '원과 현, 접선', 부제 '중심에서 내린 수선'"
 prerequisites:
   - slug: circles-and-sectors
     why: "원의 중심, 반지름, 현, 접선의 뜻을 알아야 성질을 이해해요."

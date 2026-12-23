@@ -9,7 +9,7 @@ pubDate: 2026-12-18
 category: "교과 개념"
 tags: ["중1", "작도", "눈금 없는 자", "컴퍼스", "삼각형의 작도", "도형과 측정"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "눈금 없는 자와 컴퍼스로 도형을 그리는 작도와 삼각형의 세 변 조건을 요약한 카드"
+heroAlt: "중1 수학 도형과 측정 단원의 글 표지. 제목 '작도란 무엇일까?', 부제 '눈금 없는 자와 컴퍼스'"
 prerequisites:
   - slug: points-lines-angles
     why: "선분, 반직선, 각의 뜻과 기본 도형 기호를 알고 있어야 작도 순서를 따라갈 수 있어요."

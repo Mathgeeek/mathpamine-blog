@@ -9,7 +9,7 @@ course: middle-2
 unit: "도형과 측정"
 order: 25
 heroImage: ./01-thumbnail.jpg
-heroAlt: "직각삼각형의 두 직각변 a, b와 빗변 c에 대해 a²+b²=c²를 보여 주는 썸네일"
+heroAlt: "중2 수학 도형과 측정 단원의 글 표지. 제목 '피타고라스 정리', 부제 '증명과 활용'"
 prerequisites:
   - slug: square-roots-basics
     why: "변의 제곱에서 길이를 찾을 때 제곱근을 써요."

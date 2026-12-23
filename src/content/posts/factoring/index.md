@@ -6,7 +6,7 @@ pubDate: 2026-12-18
 category: "교과 개념"
 tags: ["중3 수학", "인수분해", "인수분해 공식", "공통인수", "완전제곱식", "합차 공식"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "여러 항의 다항식을 두 인수의 곱으로 바꾸는 인수분해 글의 대표 그림"
+heroAlt: "중3 수학 변화와 관계 단원의 글 표지. 제목 '인수분해', 부제 '곱셈 공식을 거꾸로'"
 course: middle-3
 unit: "변화와 관계"
 order: 5

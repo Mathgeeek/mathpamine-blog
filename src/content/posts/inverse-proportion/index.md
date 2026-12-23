@@ -9,7 +9,7 @@ pubDate: 2026-12-18
 category: "교과 개념"
 tags: ["중1", "반비례", "반비례 그래프", "비례상수", "변화와 관계", "중학 수학"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "좌표평면 위에 y = 6/x와 y = −6/x가 각각 좌표축에 닿지 않는 두 갈래 곡선으로 그려진 그림"
+heroAlt: "중1 수학 변화와 관계 단원의 글 표지. 제목 '반비례와 그래프', 부제 '곱이 일정한 관계'"
 prerequisites:
   - slug: direct-proportion
     why: "비가 일정한 정비례를 먼저 익혀 두면 곱이 일정한 반비례와의 차이를 분명하게 구별할 수 있어요."

@@ -9,7 +9,7 @@ pubDate: 2026-12-18
 category: "교과 개념"
 tags: ["중1", "평행선", "동위각", "엇각", "평행선 성질", "중1 수학"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "평행한 두 직선과 한 직선이 만나 이루는 동위각과 엇각을 나타낸 대표 그림"
+heroAlt: "중1 수학 도형과 측정 단원의 글 표지. 제목 '동위각과 엇각', 부제 '평행하면 왜 같을까'"
 prerequisites:
   - slug: positional-relationships
     why: "한 평면 위에서 두 직선이 평행하다는 뜻과 위치 관계를 먼저 알아야 평행선의 각 성질을 이해할 수 있어요."
