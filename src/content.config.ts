@@ -17,7 +17,7 @@ const posts = defineCollection({
       heroImage: image(),
       heroAlt: z.string(),
       mpId: z.string().optional(),
-      // 교과 개념 글(12묶음부터): 과정 id(src/data/curriculum.json), 대단원 이름, 과정 안 순서
+      // 교과 개념 글(12묶음부터, 초등·선택 과목 포함): 과정 id(src/data/curriculum.json), 대단원 이름, 과정 안 순서
       course: z.string().optional(),
       unit: z.string().optional(),
       order: z.number().optional(),

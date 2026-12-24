@@ -1,10 +1,13 @@
 {
-  "_note": "교과 개념 글 과정과 대단원 순서 (2022 개정). 글 머리말의 course는 id, unit은 units 안의 이름과 똑같이 쓴다. 중학교는 교육과정 영역 이름을 대단원으로 쓴다(교과글_대기열.md).",
+  "_note": "교과 개념 글 과정과 대단원 순서 (2022 개정). 글 머리말의 course는 id, unit은 units 안의 이름과 똑같이 쓴다. 초등·중학교는 교육과정 영역 이름을 대단원으로 쓴다(교과글_대기열.md). 과정은 글이 1편 이상 발행되어야 목차·허브·사이트맵에 나온다. subject는 화면 제목에 쓸 이름(없으면 fullName + 수학).",
   "levels": [
+    { "name": "초등학교", "courses": ["elementary-3-4", "elementary-5-6"] },
     { "name": "중학교", "courses": ["middle-1", "middle-2", "middle-3"] },
-    { "name": "고등학교", "courses": ["common-1", "common-2", "algebra", "calculus-1", "prob-stat", "calculus-2", "geometry"] }
+    { "name": "고등학교", "courses": ["common-1", "common-2", "algebra", "calculus-1", "prob-stat", "calculus-2", "geometry", "economics-math", "ai-math", "vocational-math", "practical-statistics", "math-inquiry"] }
   ],
   "courses": {
+    "elementary-3-4": { "name": "초등 3~4학년", "fullName": "초등학교 3~4학년", "units": ["수와 연산", "변화와 관계", "도형과 측정", "자료와 가능성"] },
+    "elementary-5-6": { "name": "초등 5~6학년", "fullName": "초등학교 5~6학년", "units": ["수와 연산", "변화와 관계", "도형과 측정", "자료와 가능성"] },
     "middle-1": { "name": "중1", "fullName": "중학교 1학년", "units": ["수와 연산", "변화와 관계", "도형과 측정", "자료와 가능성"] },
     "middle-2": { "name": "중2", "fullName": "중학교 2학년", "units": ["수와 연산", "변화와 관계", "도형과 측정", "자료와 가능성"] },
     "middle-3": { "name": "중3", "fullName": "중학교 3학년", "units": ["수와 연산", "변화와 관계", "도형과 측정", "자료와 가능성"] },
@@ -14,6 +17,11 @@
     "calculus-1": { "name": "미적분Ⅰ", "fullName": "미적분Ⅰ", "old": "수학Ⅱ", "units": ["함수의 극한과 연속", "미분", "적분"] },
     "prob-stat": { "name": "확률과 통계", "fullName": "확률과 통계", "units": ["경우의 수", "확률", "통계"] },
     "calculus-2": { "name": "미적분Ⅱ", "fullName": "미적분Ⅱ", "old": "미적분", "units": ["수열의 극한", "미분법", "적분법"] },
-    "geometry": { "name": "기하", "fullName": "기하", "units": ["이차곡선", "공간도형과 공간좌표", "벡터"] }
+    "geometry": { "name": "기하", "fullName": "기하", "units": ["이차곡선", "공간도형과 공간좌표", "벡터"] },
+    "economics-math": { "name": "경제 수학", "fullName": "경제 수학", "subject": "경제 수학", "units": ["수와 경제", "함수와 경제", "행렬과 경제", "미분과 경제"] },
+    "ai-math": { "name": "인공지능 수학", "fullName": "인공지능 수학", "subject": "인공지능 수학", "units": ["인공지능과 빅데이터", "텍스트 데이터 처리", "이미지 데이터 처리", "예측과 최적화", "인공지능과 수학 탐구"] },
+    "vocational-math": { "name": "직무 수학", "fullName": "직무 수학", "subject": "직무 수학", "units": ["수와 연산", "변화와 관계", "도형과 측정", "자료와 가능성"] },
+    "practical-statistics": { "name": "실용 통계", "fullName": "실용 통계", "subject": "실용 통계", "units": ["통계와 통계적 문제", "자료의 수집과 정리", "자료의 분석", "통계적 탐구"] },
+    "math-inquiry": { "name": "수학과제 탐구", "fullName": "수학과제 탐구", "subject": "수학과제 탐구", "units": ["과제 탐구의 이해", "과제 탐구의 방법과 절차", "과제 탐구의 실행 및 평가"] }
   }
 }

@@ -3,13 +3,14 @@ import Base from '../../layouts/Base.astro';
 import { getPosts } from '../../lib/posts';
 import { levels, courses, coursePosts } from '../../lib/curriculum';
 const all = await getPosts();
+const activeLevels = levels.filter((lv) => lv.courses.some((c) => coursePosts(all, c).length > 0)); // 글이 있는 학교급만
 const total = all.filter((p) => p.data.course).length;
 ---
-<Base title="교과 개념" description="중학교 수학부터 고등학교 공통수학까지, 2022 개정 교과서 단원 순서대로 수학 개념을 하나씩 설명해요.">
+<Base title="교과 개념" description={`${activeLevels[0].name} 수학부터 고등학교 공통수학까지, 2022 개정 교과서 단원 순서대로 수학 개념을 하나씩 설명해요.`}>
   <div class="wrap-narrow page curriculum-page">
     <h1>교과 개념</h1>
     <p>2022 개정 교과서의 단원 순서를 따라 개념을 하나씩 풀어 써요. 지금 {total}편이에요.</p>
-    {levels.filter((lv) => lv.courses.some((c) => coursePosts(all, c).length > 0)).map((lv) => (
+    {activeLevels.map((lv) => (
       <section>
         <h2>{lv.name}</h2>
         <ul class="course-grid">

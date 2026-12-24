@@ -79,7 +79,7 @@ const jsonLd: object[] = [
     <header class="post-head wrap-narrow">
       <nav class="crumbs" aria-label="현재 위치"><a href="/">홈</a> › <a href={crumb.href}>{crumb.name}</a></nav>
       <h1 set:html={rad(d.title)} />
-      {courseInfo && <p class="course-meta">2022 개정 · {d.course!.startsWith('middle') ? `${courseInfo.name} 수학` : `${courseInfo.name}${courseInfo.old ? `(구 ${courseInfo.old})` : ''}`}</p>}
+      {courseInfo && <p class="course-meta">2022 개정 · {/^(elementary|middle)-/.test(d.course!) ? `${courseInfo.name} 수학` : `${courseInfo.name}${courseInfo.old ? `(구 ${courseInfo.old})` : ''}`}</p>}
     </header>
     <figure class="hero wrap-narrow">
       <Image src={d.heroImage} alt={d.heroAlt} widths={[480, 800, 1200]} sizes="(max-width: 760px) 100vw, 720px" loading="eager" fetchpriority="high" />

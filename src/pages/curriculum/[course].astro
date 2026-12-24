@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import { getPosts } from '../../lib/posts';
 import { rad } from '../../lib/radical.mjs';
-import { courses, coursePosts, courseTree } from '../../lib/curriculum';
+import { courses, coursePosts, courseTree, subjectName } from '../../lib/curriculum';
 
 export async function getStaticPaths() {
   const all = await getPosts();
@@ -11,6 +11,10 @@ export async function getStaticPaths() {
 }
 const { course, all } = Astro.props;
 const info = courses[course];
+const subject = subjectName(course);
+const description = info.subject
+  ? `고등학교 선택 과목 ${subject}의 개념을 2022 개정 교육과정 단원 순서대로 정리했어요. 대단원별로 개념 글을 차례대로 읽을 수 있어요.`
+  : `${info.fullName}${info.old ? `(구 ${info.old})` : ''} 수학을 2022 개정 교과서 단원 순서대로 정리했어요. 대단원별로 개념 글을 차례대로 읽을 수 있어요.`;
 const tree = courseTree(all, course).filter((u) => u.posts.length > 0); // 글이 없는 대단원은 숨긴다
 const n = coursePosts(all, course).length;
 const jsonLd = [{
@@ -22,10 +26,10 @@ const jsonLd = [{
   ],
 }];
 ---
-<Base title={`${info.fullName} 수학 개념 정리`} description={`${info.fullName}${info.old ? `(구 ${info.old})` : ''} 수학을 2022 개정 교과서 단원 순서대로 정리했어요. 대단원별로 개념 글을 차례대로 읽을 수 있어요.`} jsonLd={jsonLd} side={{ currentCourse: course }}>
+<Base title={`${subject} 개념 정리`} description={description} jsonLd={jsonLd} side={{ currentCourse: course }}>
   <div class="wrap-narrow page curriculum-page">
     <nav class="crumbs" aria-label="현재 위치"><a href="/">홈</a> › <a href="/curriculum/">교과 개념</a></nav>
-    <h1>{info.fullName} 수학 개념</h1>
+    <h1>{subject} 개념</h1>
     <p>2022 개정 교과서 단원 순서대로 읽으면 돼요. 지금 {n}편이에요.</p>
     {tree.map((u) => (
       <section class="unit-block">

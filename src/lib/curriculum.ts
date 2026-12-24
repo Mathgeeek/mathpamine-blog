@@ -4,9 +4,12 @@ import type { CollectionEntry } from 'astro:content';
 type Post = CollectionEntry<'posts'>;
 export const CURRICULUM_CATEGORY = '교과 개념';
 export const levels = data.levels as { name: string; courses: string[] }[];
-export const courses = data.courses as Record<string, { name: string; fullName: string; old?: string; units: string[] }>;
+export const courses = data.courses as Record<string, { name: string; fullName: string; subject?: string; old?: string; units: string[] }>;
 
 export const isCurriculum = (p: Post) => !!p.data.course;
+
+/** 화면 제목에 쓰는 과목 이름. '경제 수학 수학'처럼 겹치지 않게 subject가 있으면 그대로 쓴다 */
+export const subjectName = (course: string) => courses[course].subject ?? `${courses[course].fullName} 수학`;
 
 /** 과정 하나의 글을 order 순으로 */
 export function coursePosts(all: Post[], course: string) {
