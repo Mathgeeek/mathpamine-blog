@@ -73,7 +73,7 @@ for (let m = 175; m <= total; m += 25) units.push([m - 24, m]);
 for (const [s0, m] of units) {
   if (existsSync(join(ROOT, '90_운영자료/품질감사', `묶음_${s0}-${m}`))) continue;
   run(`node scripts/audit-bundle.mjs ${m} ${m - s0 + 1}`);
-  console.log(`★ 감사 묶음 ${s0}-${m} 생성 → 보고 때 글모음 md와 화면 PDF를 첨부할 것`);
+  console.log(`★ 감사 묶음 ${s0}-${m} 생성 → 글모음 md와 화면 PDF를 드라이브 요청 폴더에 올릴 것`);
 }
 
 if (push) {
