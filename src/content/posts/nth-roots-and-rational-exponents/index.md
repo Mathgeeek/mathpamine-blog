@@ -18,6 +18,8 @@ prerequisites:
 related:
   - slug: exponents-and-powers
     why: "거듭제곱 표기와 밑·지수 개념을 처음 다룬 기초 글이에요."
+  - slug: exponential-equations-inequalities
+    why: "실수까지 넓힌 지수로 방정식과 부등식을 풀어요."
 ---
 
 $2$ 이상의 자연수 $n$에 대해 $n$제곱하여 실수 $a$가 되는 수, 곧 방정식 $x^n = a$의 근을 $a$의 **거듭제곱근**($n$제곱근)이라고 해요. 양수 $a$와 정수 $m$, $2$ 이상의 정수 $n$에 대해 유리수 지수는 $a^{\frac{m}{n}} = \sqrt[n]{a^m}$으로 정의해요.

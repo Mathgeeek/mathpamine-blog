@@ -20,6 +20,8 @@ related:
     why: "밑이 10인 상용로그와 로그 눈금의 활용을 다룬 글이에요."
   - slug: linear-function-and-graph
     why: "그래프의 평행이동과 절편을 읽는 기본 감각을 이어 가요."
+  - slug: logarithmic-equations-inequalities
+    why: "로그함수의 증가와 감소로 부등호 방향을 정해요."
 ---
 
 $a > 0$, $a \neq 1$일 때 양의 실수 $x$에 $\log_a x$를 대응시키는 함수 $y = \log_a x$를 **로그함수**라고 해요. 로그함수는 지수함수 $y = a^x$의 역함수이므로 그래프가 직선 $y = x$에 대칭이고, 정의역은 양의 실수 전체($x > 0$), 점근선은 $y$축($x = 0$)이에요.

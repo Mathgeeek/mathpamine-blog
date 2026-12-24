@@ -18,6 +18,8 @@ prerequisites:
 related:
   - slug: special-angle-trig-values
     why: "특수각 값을 알면 각 변환 뒤에 실제 숫자로 바로 바꿀 수 있어요."
+  - slug: trigonometric-equations
+    why: "단위원에서 읽은 부호와 관계로 방정식과 부등식을 풀어요."
 ---
 
 삼각함수의 성질은 **단위원 좌표** $(\cos\theta, \sin\theta)$에서 바로 나오는 사분면 부호, 기본 관계, 각 변환 규칙을 묶어 부르는 말이에요. 모든 각 $\theta$에서 $\sin^2\theta + \cos^2\theta = 1$이 성립하고, $\cos\theta \neq 0$일 때 $\tan\theta = \frac{\sin\theta}{\cos\theta}$예요.

@@ -30,6 +30,14 @@ for (const f of files) {
     if (m) problems.push(`${f}: ${name} → "…${text.slice(Math.max(0, m.index - 20), m.index + 20).replace(/\s+/g, ' ')}…"`);
   }
 }
+// 수식 속 줄바꿈이 글자 \n으로 남은 것(2026-12-25: 화면에 n이 찍히고 줄이 안 나뉜 글 2편). 수식 오류로 잡히지 않아 원고에서 찾는다
+const N_CMD = /^(eq|e|ot|otin|abla|u|i|mid|geq|leq|eg|exists|parallel|cong|sim|less|gtr|earrow|warrow|atural|subseteq|supseteq|olimits|onumber)$/;
+for (const d of readdirSync('src/content/posts')) {
+  let md; try { md = readFileSync(join('src/content/posts', d, 'index.md'), 'utf8'); } catch { continue; }
+  for (const m of md.matchAll(/(\\+)n([a-zA-Z]*)/g)) {
+    if (m[1].length % 2 === 0 || !N_CMD.test(m[2])) problems.push(`${d}: 줄바꿈이 글자 \\n으로 남음 → "${md.slice(Math.max(0, m.index - 20), m.index + 20).replace(/\s+/g, ' ')}"`);
+  }
+}
 if (problems.length) {
   console.error('\n[점검 실패] 화면에 그대로 보이는 기호가 있습니다:\n' + problems.join('\n'));
   process.exit(1);

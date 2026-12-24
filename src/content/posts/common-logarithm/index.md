@@ -18,6 +18,8 @@ prerequisites:
 related:
   - slug: exponents-and-powers
     why: "10의 거듭제곱과 큰 수 표현의 기초가 되는 글이에요."
+  - slug: logarithmic-functions
+    why: "로그의 값을 하나씩 구하는 데서 나아가 그래프로 살펴봐요."
 ---
 
 $10$을 밑으로 하는 로그 $\log_{10} N$($N > 0$)을 **상용로그**라고 하고, 밑 $10$을 생략해 $\log N$으로 써요. 양수 $N$을 $a \times 10^n$($1 \le a < 10$, $n$은 정수)으로 고치면 $\log N = n + \log a$가 되어, $n$이 자릿수를, $\log a$가 숫자 배열을 결정해요.
