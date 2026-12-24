@@ -12,7 +12,7 @@ import { join, extname } from 'node:path';
 import { chromium } from 'playwright-core';
 
 const DIST = 'dist';
-const OUT = 'render-check';
+const OUT = process.env.RENDER_OUT || 'render-check'; // 동시에 두 번 돌릴 때는 RENDER_OUT으로 폴더를 나눈다
 const VIEWS = [{ name: '휴대폰', w: 390, h: 844 }, { name: 'PC', w: 1280, h: 900 }];
 const only = process.argv.slice(2).filter((a) => !a.startsWith('--'));
 
@@ -51,7 +51,9 @@ const browser = await chromium.launch({ executablePath: browserPath, headless: t
 const errors = [], warnings = [];
 const links = new Map(); // href -> 처음 나온 글
 
-for (const slug of slugs) {
+// 글을 4개씩 동시에 연다(2026-12-24). 검사 항목은 한 편씩 볼 때와 같다
+const queue = [...slugs];
+const checkOne = async (slug) => {
   for (const v of VIEWS) {
     const page = await browser.newPage({ viewport: { width: v.w, height: v.h }, deviceScaleFactor: 2 });
     // 광고(애드센스) 등 외부 요청은 막는다: 계속 통신해서 networkidle이 오지 않음(2026-12-17)
@@ -134,7 +136,8 @@ for (const slug of slugs) {
     }
     await page.close();
   }
-}
+};
+await Promise.all(Array.from({ length: 4 }, async () => { while (queue.length) await checkOne(queue.shift()); }));
 await browser.close();
 server.close();
 
