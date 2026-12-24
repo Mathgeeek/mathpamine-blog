@@ -6,7 +6,7 @@ pubDate: 2026-12-22
 category: "수와 연산"
 tags: ["0.999…", "0.999는 1", "무한소수", "순환소수", "극한", "등비급수"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "0.999…와 1이 같은 자리를 가리키는 숫자 그림"
+heroAlt: "토끼가 작아지는 징검다리를 지나 어느새 결승선 위에 선 그림. 제목은 ‘0.999…는 정말 1일까?’"
 mpId: "MP-0015"
 prerequisites:
   - slug: repeating-decimals-to-fractions

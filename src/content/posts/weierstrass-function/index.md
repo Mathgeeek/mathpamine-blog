@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "함수"
 tags: ["바이어슈트라스 함수", "연속함수", "미분 불가능", "코사인 급수", "하디 정리", "접선"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "매끈한 파동 위에 작은 굴곡이 더해지는 바이어슈트라스 함수의 부분합 곡선"
+heroAlt: "스키를 탄 사람이 크고 작은 돌기가 끝없이 이어진 눈산 위에 선 그림. 제목은 ‘끝없이 뾰족한 곡선이 있다’"
 mpId: "MP-0069"
 prerequisites:
   - slug: derivative-basics

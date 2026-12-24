@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "도형"
 tags: ["털 난 공 정리", "털공 정리", "벡터장", "구면", "위상수학", "도넛"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "공을 끝까지 빗을까?, 어딘가 멈추는 화살표, 구면: 영벡터 존재와 도넛: 영 없이 가능이라는 글자"
+heroAlt: "미용사가 털이 북슬북슬한 공 모양 동물을 빗다가 꼭대기에 솟은 털 한 가닥을 보며 난감해하는 그림. 제목은 ‘털 난 공은 왜 끝까지 빗을 수 없을까?’"
 mpId: "MP-0072"
 prerequisites:
   - slug: vector-basics

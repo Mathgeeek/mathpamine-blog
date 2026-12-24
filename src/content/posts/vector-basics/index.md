@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "행렬"
 tags: ["벡터", "스칼라", "벡터 덧셈", "벡터 크기", "속도와 속력", "기초 수학"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "격자 평면 위에서 오른쪽으로 3칸, 위로 4칸 뻗은 길이 5짜리 화살표가 크기와 방향을 함께 보여 주는 대표 이미지"
+heroAlt: "나침반을 든 생쥐 탐험가가 커다란 노란 화살표를 따라가는 그림. 제목은 ‘크기와 방향을 한 번에 담는 화살표’"
 prerequisites:
   - slug: pythagorean-theorem
     why: "직각삼각형의 빗변으로 벡터의 크기를 구해요"

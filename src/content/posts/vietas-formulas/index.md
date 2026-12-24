@@ -6,7 +6,7 @@ pubDate: 2026-12-23
 category: "함수"
 tags: ["비에트 정리", "비에타 정리", "근과 계수의 관계", "삼차방정식", "사차방정식", "대칭식"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "삼차와 사차방정식의 근과 계수 관계에서 마이너스와 플러스가 번갈아 놓인 그림"
+heroAlt: "탐정 강아지가 돋보기로 리본에 묶인 나무뿌리를 살피는 그림. 제목은 ‘근을 몰라도 합과 곱은 알 수 있다’"
 prerequisites:
   - slug: roots-and-coefficients
     why: "이차방정식에서 두 근의 합과 곱을 계수로 읽는 방법을 이어 가요."

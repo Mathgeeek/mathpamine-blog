@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "통계"
 tags: ["분산", "표준편차", "편차", "산포도", "평균", "통계"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "평균이 70점으로 같은 A반과 B반의 점수 분포를 나란히 비교하며 분산과 표준편차의 차이를 보여 주는 대표 이미지"
+heroAlt: "화살이 가운데 모인 과녁과 넓게 흩어진 과녁 사이에 궁수 다람쥐가 선 그림. 제목은 ‘얼마나 흩어졌을까? 분산과 표준편차’"
 prerequisites:
   - slug: weighted-average
     why: "평균이 자료의 중심을 어떻게 대표하는지"
