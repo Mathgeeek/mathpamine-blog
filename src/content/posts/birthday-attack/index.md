@@ -6,7 +6,7 @@ pubDate: 2026-12-15
 category: "확률"
 tags: ["생일 공격", "해시 함수", "해시 충돌", "암호", "보안", "생일 문제", "SHA-256"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "100만 원 계약서와 1억 원 계약서에서 나온 화살표가 같은 디지털 지문 하나로 모이는 그림"
+heroAlt: "너구리 해커가 노트북 앞에서 똑같은 생일 케이크 두 개를 비교하고 뒤에 열린 자물쇠가 있는 그림. 제목은 ‘생일 문제가 암호를 위협한다’"
 prerequisites:
   - slug: birthday-problem-probability
     why: "23명 중 생일이 같은 사람이 있을 확률이 절반을 넘는 이유"

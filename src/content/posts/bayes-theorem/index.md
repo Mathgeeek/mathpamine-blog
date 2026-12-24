@@ -6,7 +6,7 @@ pubDate: 2026-12-17
 category: "확률"
 tags: ["베이즈 정리", "조건부확률", "사전확률", "사후확률", "확률", "베이즈"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "검사 전 1%였던 확률이 첫 번째 양성 결과로 9.2%, 두 번째 양성 결과로 50.3%로 올라가는 베이즈 정리의 확률 갱신 과정을 보여 주는 대표 이미지"
+heroAlt: "꼬마 탐정이 저울에 새 단서를 올리자 저울이 기울어지는 그림. 제목은 ‘새 증거를 만나면 확률이 바뀐다’"
 prerequisites:
   - slug: conditional-probability
     why: "어떤 사건이 일어났을 때 다른 사건의 확률을 구하는 법"

@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "수와 연산"
 tags: ["복소수", "허수단위", "허수부", "복소수 연산", "복소평면", "i의 거듭제곱"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "i² = −1에서 시작해 a + bi로 넓어지는 수를 보여 주는 복소수 그림"
+heroAlt: "길을 걷던 아이가 문을 열자 별과 행성이 가득한 새로운 세상이 펼쳐지는 그림. 제목은 ‘제곱하면 음수가 되는 수’"
 prerequisites:
   - slug: square-root
     why: "제곱근이 어떤 수인지 알면 허수단위가 필요한 까닭이 보여요."

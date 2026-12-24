@@ -6,7 +6,7 @@ pubDate: 2026-12-17
 category: "경우의 수"
 tags: ["100명의 죄수 문제", "순열", "고리 전략", "경우의 수", "확률 역설", "조화수열"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "1부터 100까지 번호가 적힌 닫힌 상자들이 줄지어 놓여 있고, 그중 몇 개가 화살표 고리로 연결된 장면"
+heroAlt: "줄무늬 옷을 입은 죄수가 나무 상자를 열어 보고 다른 죄수들이 문가에서 기다리는 그림. 제목은 ‘100명의 죄수, 함께 살아남는 법’"
 mpId: "MP-0840"
 prerequisites:
   - slug: permutations-and-combinations

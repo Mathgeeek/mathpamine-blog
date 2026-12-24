@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "경우의 수"
 tags: ["원 분할", "원 위의 점", "1 2 4 8 16 31", "패턴과 일반화", "조합 활용"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "원 위에 점 6개를 찍고 모든 점을 현으로 이어 31개의 조각으로 나눈 그림, 옆에 1, 2, 4, 8, 16, 31이라는 수열"
+heroAlt: "생쥐 요리사가 여러 번 자른 둥근 피자를 보며 조각을 세는 그림. 제목은 ‘1, 2, 4, 8, 16… 다음은 32가 아니다?’"
 mpId: "MP-0059"
 prerequisites:
   - slug: permutations-and-combinations

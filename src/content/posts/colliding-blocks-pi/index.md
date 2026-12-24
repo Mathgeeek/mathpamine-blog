@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "도형"
 tags: ["원주율", "파이", "블록 충돌", "갈페린", "3Blue1Brown", "탄성 충돌"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "왼쪽 벽 앞에 놓인 1kg 작은 블록과 오른쪽에서 다가오는 큰 블록이 직선 바닥 위에서 부딪히며 3, 31, 314, 3,141 숫자가 떠오르는 장면"
+heroAlt: "커다란 블록이 벽 앞의 작은 블록에 부딪혀 불꽃이 튀는 그림. 제목은 ‘블록 충돌 횟수가 원주율 π?’"
 mpId: "MP-0030"
 prerequisites:
   - slug: pythagorean-theorem

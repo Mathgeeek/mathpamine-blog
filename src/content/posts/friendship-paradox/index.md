@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "통계"
 tags: ["친구의 역설", "스콧 펠드", "가중평균", "친구 수 평균", "통계 역설", "네트워크"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "다섯 사람 중 친구가 가장 많은 한 명이 네 명의 친구 목록에 모두 들어가 평균을 끌어올리는 친구의 역설 개념 그림"
+heroAlt: "풍선 하나를 든 고슴도치가 친구들에게 둘러싸인 기린을 바라보는 그림. 제목은 ‘왜 친구는 나보다 친구가 많을까?’"
 mpId: "MP-0064"
 prerequisites:
   - slug: weighted-average

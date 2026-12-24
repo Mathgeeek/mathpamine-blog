@@ -6,7 +6,7 @@ pubDate: 2026-12-15
 category: "통계"
 tags: ["벤포드 법칙", "첫째 자리 법칙", "첫 자리 숫자 분포", "로그 눈금", "2의 거듭제곱", "회계 감사"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "1부터 9까지 첫 자리 숫자별 막대가 1에서 가장 높고 9로 갈수록 낮아지는 벤포드 법칙 그래프"
+heroAlt: "큰 동그라미부터 작은 동그라미까지 아홉 친구가 크기 순서로 서 있는 그림. 제목은 ‘세상의 숫자는 왜 1로 시작할까?’"
 mpId: "MP-0066"
 prerequisites:
   - slug: exponents-and-powers

@@ -6,7 +6,7 @@ pubDate: 2026-12-17
 category: "행렬"
 tags: ["행렬식", "ad-bc", "행렬", "선형변환", "역행렬", "넓이 배율"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "넓이 1인 단위 정사각형이 2×2 행렬 변환을 거쳐 넓이 5인 평행사변형으로 늘어나는 모습을 좌표 격자 위에 나타낸 그림"
+heroAlt: "두 아이가 네모난 천을 양쪽에서 당기고 가운데 고양이가 놀란 그림. 제목은 ‘행렬식은 왜 ad−bc일까?’"
 prerequisites:
   - slug: matrix-multiplication
     why: "행렬이 벡터를 옮기는 계산을 곱셈으로 적는 법"

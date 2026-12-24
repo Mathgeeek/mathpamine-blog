@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "확률"
 tags: ["기댓값", "확률", "가중평균", "큰수의 법칙", "이산확률변수", "확률과 통계"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "공정한 주사위의 눈 1부터 6의 확률 1/6과 기댓값 3.5를 보여 주는 대표 그림"
+heroAlt: "아이가 동전을 쥐고 여우가 연 돌림판 앞에서 고민하는 그림. 제목은 ‘이 게임, 하면 이득일까?’"
 prerequisites:
   - slug: probability-basics
     why: "각 결과가 일어날 확률을 구할 줄 알아야 기댓값을 계산해요."

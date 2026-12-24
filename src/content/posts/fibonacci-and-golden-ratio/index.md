@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "수열"
 tags: ["피보나치 수열", "황금비", "피보나치 수", "토끼 문제", "산반서", "황금비 1.618"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "1, 1, 2, 3, 5, 8, 13 숫자가 적힌 정사각형 타일이 점점 커지며 나선 모양으로 이어지는 대표 이미지"
+heroAlt: "해바라기 씨앗의 나선에서 토끼 가족이 줄지어 뛰어나오는 그림. 제목은 ‘두 수를 더했더니 황금비가 나온다’"
 mpId: "MP-0029"
 related:
   - slug: circle-division-by-chords

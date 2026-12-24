@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "수열"
 tags: ["등비수열", "등비수열 일반항", "등비수열 합", "공비", "수열 공식", "수학 대수"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "3에서 시작해 두 배씩 늘어나는 수열 3, 6, 12, 24"
+heroAlt: "개구리 네 마리가 왼쪽에서 오른쪽으로 갈수록 두 배씩 커지는 그림. 제목은 ‘두 배씩 커지는 등비수열’"
 prerequisites:
   - slug: arithmetic-sequence
     why: "같은 수를 더하는 수열과 비교하면 공비의 뜻이 선명해져요."

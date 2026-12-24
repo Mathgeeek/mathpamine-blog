@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "경우의 수"
 tags: ["15 퍼즐", "14와 15", "순열의 짝홀", "역전 수", "불가능한 퍼즐", "수학 퍼즐"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "15 퍼즐의 뒤바뀐 쌍 1과 짝홀 판정값 2를 보여 주는 썸네일"
+heroAlt: "아이가 빨간 조각 두 개가 있는 밀기 퍼즐을 들고 찡그린 그림. 제목은 ‘두 조각만 바꿨는데 왜 못 풀까?’"
 mpId: "MP-0845"
 prerequisites:
   - slug: permutations-and-combinations

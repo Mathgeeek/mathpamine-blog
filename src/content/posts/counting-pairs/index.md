@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "경우의 수"
 tags: ["짝의 수", "악수 문제", "조합", "경우의 수", "n(n-1)/2", "리그전 경기 수"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "다섯 사람이 서로 한 번씩 악수하면 선이 10개 생긴다는 것을 오각형 그림으로 보여 주는 대표 이미지"
+heroAlt: "여러 동물 친구가 한꺼번에 서로 손을 잡고 악수하는 그림. 제목은 ‘30명이 악수하면 모두 몇 번?’"
 related:
   - slug: birthday-problem-probability
     why: "23명이면 짝이 253개, 그래서 생일이 겹치기 쉽다"

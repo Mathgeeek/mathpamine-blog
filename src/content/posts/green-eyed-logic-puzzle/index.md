@@ -6,7 +6,7 @@ pubDate: 2026-12-22
 category: "논리"
 tags: ["초록 눈 섬", "눈 색깔 퍼즐", "공통 지식", "수학적 귀납법", "논리 퍼즐", "100번째 밤"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "‘뻔한 말 한마디에?’ 문구와 초록 눈 100명, 100번째 밤을 적은 대표 그림"
+heroAlt: "밤의 작은 섬에서 초록 눈 주민들이 모닥불에 둘러앉은 그림. 제목은 ‘모두 아는 말을 했을 뿐인데’"
 mpId: "MP-0884"
 prerequisites:
   - slug: mathematical-induction

@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "함수"
 tags: ["푸리에 급수", "에피사이클", "구형파", "깁스 현상", "삼각함수", "푸리에 변환"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "크고 작은 원 여러 개가 화살표 끝점끼리 이어져 돌면서 맨 끝 펜으로 닫힌 그림을 그리는 모습"
+heroAlt: "옛 과학자가 쇠막대를 불에 달구고 그 위로 빛나는 원들이 이어져 도는 삽화. 제목은 ‘빙글빙글 도는 원으로 그림 그리기’"
 mpId: "MP-0023"
 prerequisites:
   - slug: complex-multiplication-rotation

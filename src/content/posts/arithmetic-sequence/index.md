@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "수열"
 tags: ["등차수열", "등차수열 일반항", "등차수열 합", "공차", "등차중항", "수열 공식"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "3, 7, 11, 15, 19로 일정하게 높아지는 다섯 막대"
+heroAlt: "아이가 일정한 높이로 올라가는 블록 계단을 뛰어오르는 그림. 제목은 ‘똑같이 커지는 등차수열’"
 prerequisites: []
 related:
   - slug: gauss-sum

@@ -6,7 +6,7 @@ pubDate: 2026-12-23
 category: "도형"
 tags: ["동전 회전 역설", "SAT 수학 문제", "원주율", "원 굴리기", "자전과 공전"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "반지름이 3배인 고정 원 바깥을 작은 원이 한 바퀴 구르면 스스로는 4바퀴 돌아요"
+heroAlt: "작은 동전이 큰 동전의 바깥 둘레를 굴러가는 그림. 제목은 ‘보기에 답이 없던 SAT 문제’"
 prerequisites:
   - slug: circles-and-sectors
     why: "원의 둘레와 중심이 그리는 원의 길이를 비교해요."

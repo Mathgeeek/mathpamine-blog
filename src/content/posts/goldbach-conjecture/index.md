@@ -6,7 +6,7 @@ pubDate: 2026-12-23
 category: "수와 연산"
 tags: ["골드바흐 추측", "소수", "짝수", "미해결 문제", "수학적 증명", "헬프고트"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "짝수 10을 소수 3과 7 또는 5와 5의 합으로 만드는 그림"
+heroAlt: "눈 내리는 밤 촛불 아래에서 옛 학자가 깃펜으로 편지를 쓰는 삽화. 제목은 ‘쉬워 보이는데 아무도 못 푼 문제’"
 prerequisites:
   - slug: prime-and-composite-numbers
     why: "두 수가 소수인지 판별해야 추측을 직접 확인할 수 있어요."

@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "수와 연산"
 tags: ["거듭제곱", "지수", "밑과 지수", "종이 접기 달", "2의 거듭제곱", "체스판 쌀알"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "종이가 반으로 접힐 때마다 두께가 두 배로 쌓여 달까지 닿는 계단 모양 그림"
+heroAlt: "차곡차곡 높아진 종이 탑이 달에 닿은 그림. 제목은 ‘종이를 42번 접으면 달까지 닿을까?’"
 related:
   - slug: multiplication-rule
     why: "같은 확률을 거듭 곱하면 얼마나 빨리 작아지는지"

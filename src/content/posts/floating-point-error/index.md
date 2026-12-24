@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "수와 연산"
 tags: ["부동소수점", "부동소수점 오차", "0.1 + 0.2", "이진법", "IEEE 754", "컴퓨터 수학"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "컴퓨터 화면에 0.1 + 0.2 = 0.30000000000000004라고 적혀 있고, 그 아래로 이진수 0과 1이 끝없이 이어지는 모습"
+heroAlt: "컴퓨터가 두 컵의 주스를 한 잔에 붓다가 한 방울을 흘리고 당황한 그림. 제목은 ‘0.1 + 0.2가 0.3이 아니라고?’"
 mpId: "MP-0157"
 prerequisites:
   - slug: exponents-and-powers

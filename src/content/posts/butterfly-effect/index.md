@@ -7,7 +7,7 @@ updatedDate: 2026-12-25
 category: "함수"
 tags: ["나비 효과", "카오스", "로렌츠", "날씨 예측", "이차함수", "로지스틱 사상"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "처음값 0.2와 0.201에서 출발한 두 꺾은선이 10번 반복하며 크게 벌어지는 그래프"
+heroAlt: "꽃 위 나비의 날갯짓이 바람이 되어 커다란 폭풍 구름으로 이어지는 그림. 제목은 ‘나비 날갯짓이 태풍을 만든다?’"
 mpId: "MP-0502"
 prerequisites:
   - slug: quadratic-function-graph

@@ -6,7 +6,7 @@ pubDate: 2026-12-23
 category: "경우의 수"
 tags: ["다리 건너기 퍼즐", "17분 퍼즐", "손전등 퍼즐", "최소 시간", "경우의 수"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "네 사람이 손전등 하나로 다리를 건널 때 19분과 17분을 비교하는 그림"
+heroAlt: "밤에 동물 둘이 손전등 하나로 흔들다리를 건너고 둘은 절벽에서 기다리는 그림. 제목은 ‘네 사람이 17분 안에 다리를 건너는 법’"
 mpId: "MP-0055"
 prerequisites:
   - slug: events-and-counting-principles

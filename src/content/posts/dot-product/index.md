@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "행렬"
 tags: ["벡터의 내적", "내적", "스칼라곱", "코사인 유사도", "벡터", "투영"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "원점에서 뻗은 두 화살표와 한 화살표가 다른 화살표 위에 떨어뜨린 그림자 길이를 보여 주는 대표 이미지"
+heroAlt: "여행 가방을 비스듬히 끄는 아이의 그림자가 바닥에 길게 누운 그림. 제목은 ‘벡터의 내적은 왜 이렇게 계산할까?’"
 prerequisites:
   - slug: vector-basics
     why: "화살표로 크기와 방향을 나타내고 좌표로 적는 법"

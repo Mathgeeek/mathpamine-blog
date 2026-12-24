@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "확률"
 tags: ["여사건", "여사건 확률", "적어도 한 번", "확률 계산", "드 메레", "주사위 확률"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "적어도 한 번 일어날 확률을 1에서 한 번도 일어나지 않을 확률을 빼서 구하는 여사건 공식을 보여 주는 그림"
+heroAlt: "아이가 든 액자 속에서 주사위와 물건들이 거꾸로 매달려 있는 그림. 제목은 ‘아닐 확률로 거꾸로 구하기’"
 prerequisites:
   - slug: probability-basics
     why: "확률을 '원하는 경우 ÷ 모든 경우'로 구하는 법"

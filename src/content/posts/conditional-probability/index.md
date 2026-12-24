@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "확률"
 tags: ["조건부확률", "확률", "조건부확률 공식", "검사 양성", "확률의 곱셈정리", "확률 계산"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "주사위 눈 여섯 개 중 짝수 2, 4, 6만 남기고 그중 6을 강조해 1/6이 1/3로 바뀌는 과정을 보여 주는 그림"
+heroAlt: "점술사 고양이가 천을 살짝 들어 주사위의 일부만 보여 주고 두 아이가 놀라는 그림. 제목은 ‘단서 하나에 확률이 바뀐다’"
 prerequisites:
   - slug: probability-basics
     why: "똑같이 잘 일어나는 경우를 세서 확률을 구하는 법"

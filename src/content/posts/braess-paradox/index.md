@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "함수"
 tags: ["브라에스의 역설", "브라에스 역설", "내시 균형", "교통 체증", "함수", "게임 이론"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "출발에서 도착으로 가는 두 갈래 도로 사이에 새 지름길이 뚫렸는데, 오히려 모든 차가 한길로 몰려 더 막히는 모습을 나타낸 그림"
+heroAlt: "새 지름길 다리에 차가 꽉 막히고 옛길은 텅 빈 그림. 제목은 ‘길을 뚫었더니 더 늦어진다?’"
 mpId: "MP-0063"
 prerequisites:
   - slug: function-basics

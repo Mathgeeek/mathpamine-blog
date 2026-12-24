@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "수와 연산"
 tags: ["가우스", "1부터 100까지의 합", "5050", "등차수열의 합", "삼각수", "수학 일화"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "1부터 100까지 쓴 줄과 100부터 1까지 거꾸로 쓴 줄을 위아래로 맞대어 모든 세로 합이 101이 되는 모습"
+heroAlt: "옛 독일 교실에서 아이들이 계산하는 동안 한 소년이 먼저 끝내고 서 있는 삽화. 제목은 ‘1부터 100까지 한 번에 더하기’"
 mpId: "MP-0900"
 related:
   - slug: counting-pairs

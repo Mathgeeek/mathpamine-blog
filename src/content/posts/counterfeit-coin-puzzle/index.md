@@ -6,7 +6,7 @@ pubDate: 2026-12-24
 category: "논리"
 tags: ["가짜 동전", "12개 동전 퍼즐", "양팔저울", "세 번 측정", "경우의 수", "논리 퍼즐"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "12개 동전의 24가지 상태가 첫 양팔저울 측정에서 8가지씩 세 갈래로 나뉘는 갈림길"
+heroAlt: "금화를 올린 양팔저울이 기울고 탐정 햄스터가 가짜 동전을 가리키는 그림. 제목은 ‘저울 세 번으로 가짜 동전 찾기’"
 mpId: "MP-0837"
 prerequisites:
   - slug: events-and-counting-principles

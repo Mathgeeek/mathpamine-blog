@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "수와 연산"
 tags: ["0으로 나누기", "0으로 나눌 수 없는 이유", "6÷0", "0÷0", "나눗셈과 곱셈의 관계", "정의되지 않음"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "계산기 화면에 6÷0을 입력하자 오류 표시가 뜨고, 옆에서 곱셈 0×□=6의 빈칸이 비어 있는 모습을 보여 주는 대표 이미지"
+heroAlt: "계산기가 어지러워 연기를 내뿜고 과자를 든 아이가 당황한 그림. 제목은 ‘왜 0으로 나누면 안 될까?’"
 mpId: "MP-0011"
 related:
   - slug: conditional-probability

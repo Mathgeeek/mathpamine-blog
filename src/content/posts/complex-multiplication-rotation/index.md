@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "수와 연산"
 tags: ["복소수 곱셈", "허수 i", "복소평면", "복소수 회전", "허수란", "i의 거듭제곱"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "복소평면에서 1, i, -1, -i 네 점을 반시계 방향 화살표가 90°씩 이어 주는 대표 이미지"
+heroAlt: "노란 화살표가 회전 놀이기구 위에서 빙글 도는 그림. 제목은 ‘i를 곱하면 90도 돈다’"
 mpId: "MP-0021"
 prerequisites:
   - slug: negative-times-negative

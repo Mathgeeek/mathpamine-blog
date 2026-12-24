@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "통계"
 tags: ["상관관계", "인과관계", "상관계수", "교란변수", "산점도", "통계 오해"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "더운 날씨에서 아이스크림 판매와 물놀이 사고로 각각 뻗어 나가는 두 화살표"
+heroAlt: "더운 해변에서 탐정 펭귄이 아이스크림 줄과 구조견 사이에 서서 고민하는 그림. 제목은 ‘아이스크림 때문에 사고가 늘었을까?’"
 prerequisites: []
 related:
   - slug: simpsons-paradox

@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "도형"
 tags: ["원주율", "파이", "아르키메데스", "원둘레", "정다각형", "무리수"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "지름 1인 원 안쪽과 바깥쪽에 정육각형이 맞물려 원주율 π가 3과 3.4641 사이에 갇힌 모습을 나타낸 대표 이미지"
+heroAlt: "고대 그리스 학자가 바닷가 모래 위의 원을 끈으로 재는 삽화. 제목은 ‘원주율 π는 왜 3.14159…일까?’"
 prerequisites:
   - slug: irrational-numbers
     why: "분수로 딱 떨어지지 않는 무리수가 무엇인지"

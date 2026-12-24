@@ -6,7 +6,7 @@ pubDate: 2026-12-23
 category: "수와 연산"
 tags: ["사물함 100개", "사물함 퍼즐", "약수의 개수", "제곱수", "소인수분해"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "1, 4, 9로 시작해 100까지 이어지는 제곱수 번호의 사물함 10개가 열려 있는 그림"
+heroAlt: "긴 복도의 색색 사물함 앞을 아이들이 달리며 문을 열고 닫는 그림. 제목은 ‘마지막에 열려 있는 사물함은 몇 개?’"
 prerequisites:
   - slug: prime-factorization
     why: "약수의 개수를 세는 다른 방법을 이해할 수 있어요."

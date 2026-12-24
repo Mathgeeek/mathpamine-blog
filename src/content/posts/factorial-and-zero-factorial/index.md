@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "경우의 수"
 tags: ["팩토리얼", "계승", "0!", "0팩토리얼", "경우의 수", "52!"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "세 사람 A, B, C가 일렬로 서는 6가지 순서와 3! = 6, 그리고 0! = 1이 함께 표시된 대표 이미지"
+heroAlt: "동물 친구들이 자리를 계속 바꾸고 사진사 곰이 쌓인 사진에 놀란 그림. 제목은 ‘줄 서는 방법은 모두 몇 가지?’"
 related:
   - slug: permutations-and-combinations
     why: "팩토리얼을 써서 순열과 조합 공식을 만드는 법"

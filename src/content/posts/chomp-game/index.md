@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "경우의 수"
 tags: ["촘프", "Chomp", "독 초콜릿 게임", "필승 전략", "전략 훔치기", "조합 게임"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "이길 수 있는데? 첫 칸을 알려 주지 않는 증명. 2×3은 오른쪽 위, 3×3은 대각선 옆"
+heroAlt: "두 아이가 한 칸만 초록빛 독이 든 초콜릿을 사이에 두고 고민하는 그림. 제목은 ‘독 초콜릿, 먼저 두면 이긴다’"
 mpId: "MP-0858"
 prerequisites: []
 related:

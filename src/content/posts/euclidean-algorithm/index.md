@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "수와 연산"
 tags: ["유클리드 호제법", "최대공약수", "최소공배수", "나머지", "나눗셈", "공약수"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "1071과 462를 나누어 마지막에 최대공약수 21을 찾는 그림"
+heroAlt: "아이가 긴 색종이를 점점 작은 정사각형으로 잘라 늘어놓은 그림. 제목은 ‘나눗셈 몇 번으로 최대공약수 찾기’"
 prerequisites:
   - slug: gcd-and-lcm
     why: "최대공약수와 최소공배수의 뜻을 알면 계산의 목표가 분명해져요."

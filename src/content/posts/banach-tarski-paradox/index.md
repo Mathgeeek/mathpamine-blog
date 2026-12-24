@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "수와 연산"
 tags: ["바나흐 타르스키 역설", "무한 집합", "선택공리", "비가측 집합", "부피", "수학적 공"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "공 하나가 둘이 될까?, 점 집합의 낯선 재배열, 공 1개와 같은 공 2개라는 글자"
+heroAlt: "꼬마 마법사가 주황색 공 하나를 조각내어 같은 크기의 공 두 개로 만드는 그림. 제목은 ‘공 하나로 똑같은 공 두 개를’"
 mpId: "MP-0070"
 prerequisites:
   - slug: hilberts-hotel

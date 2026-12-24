@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "통계"
 tags: ["정확도의 역설", "정확도", "재현율", "정밀도", "혼동행렬", "불균형 데이터"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "10,000명 중 환자 100명과 건강한 사람 9,900명이 그려진 격자 앞에서 '모두 건강'이라고 답해 정확도 99%를 받은 AI와, 실제 환자를 한 명도 찾지 못한 결과를 대비해 보여 주는 대표 이미지"
+heroAlt: "로봇 의사가 모두 건강하다고 엄지를 들고, 그 옆에서 아픈 환자가 걱정하는 그림. 제목은 ‘정확도 99%인데 쓸모없는 AI’"
 mpId: "MP-0665"
 prerequisites:
   - slug: conditional-probability

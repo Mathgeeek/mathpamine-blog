@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "수열"
 tags: ["콜라츠 추측", "3n+1 문제", "우박수", "미해결 수학 문제", "수열", "테렌스 타오"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "짝수면 2로 나누고 홀수면 3을 곱해 1을 더하는 규칙을 따라 숫자들이 우박처럼 오르내리다 1로 떨어지는 모습"
+heroAlt: "눈덩이 친구들이 여러 갈래 눈길을 따라 오두막 하나로 모여드는 그림. 제목은 ‘모든 수는 결국 1이 될까?’"
 mpId: "MP-0213"
 prerequisites:
   - slug: exponents-and-powers

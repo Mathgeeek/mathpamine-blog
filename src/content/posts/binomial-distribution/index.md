@@ -6,7 +6,7 @@ pubDate: 2026-12-18
 category: "확률"
 tags: ["이항분포", "이항분포 공식", "동전 확률", "이항계수", "확률분포", "기댓값"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "공정한 동전 10번에서 앞면 수 0부터 10까지의 경우의 수를 나타낸 막대"
+heroAlt: "아이가 동전 여러 개를 공중에 던지고 고양이가 바라보는 그림. 제목은 ‘동전 10번 중 앞면이 딱 5번?’"
 prerequisites:
   - slug: permutations-and-combinations
     why: "앞면이 나올 자리를 고르는 경우의 수를 계산할 때 필요해요."

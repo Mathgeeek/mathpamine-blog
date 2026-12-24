@@ -6,7 +6,7 @@ pubDate: 2026-12-24
 category: "암호"
 tags: ["에니그마", "Enigma", "암호 해독", "반사판", "앨런 튜링", "마리안 레예프스키"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "A가 A로 바뀌는 일은 불가능하다고 적은 대표 카드"
+heroAlt: "전쟁 때 어두운 방에서 두 사람이 등불 아래 암호 기계를 들여다보는 삽화. 제목은 ‘자기 자신으로는 바뀌지 않는 암호’"
 prerequisites:
   - slug: events-and-counting-principles
     why: "로터의 선택과 순서, 시작 위치를 곱해 설정 수를 세어요."

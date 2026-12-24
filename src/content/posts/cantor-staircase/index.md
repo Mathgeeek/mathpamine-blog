@@ -6,7 +6,7 @@ pubDate: 2026-12-18
 category: "함수"
 tags: ["칸토어 함수", "악마의 계단", "칸토어 집합", "삼진법", "연속함수", "기울기 0"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "평평한데 올라요?, 거의 모든 곳의 기울기가 0이라는 글과 x축과 y축의 0, 1 사이에서 오르는 두 단계 뒤의 근사 계단 그래프"
+heroAlt: "배낭을 멘 여행자가 층마다 길이가 다른 계단을 오르는 그림. 제목은 ‘평평한데 끝까지 오르는 계단’"
 mpId: "MP-0518"
 prerequisites:
   - slug: geometric-series

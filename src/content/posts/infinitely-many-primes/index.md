@@ -6,7 +6,7 @@ pubDate: 2026-12-22
 category: "수와 연산"
 tags: ["소수", "소수의 무한성", "유클리드 증명", "소인수분해", "유클리드 수"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "‘마지막 소수는?’ 문구 아래 30,031이 새 소수 59와 509로 나뉘는 인수나무와 처음 목록 2, 3, 5, 7, 11, 13"
+heroAlt: "고대 그리스 사람이 등불을 들고 별하늘로 끝없이 이어지는 계단을 오르는 삽화. 제목은 ‘소수는 왜 끝없이 많을까?’"
 mpId: "MP-0188"
 prerequisites:
   - slug: prime-and-composite-numbers

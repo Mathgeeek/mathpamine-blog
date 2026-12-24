@@ -6,7 +6,7 @@ pubDate: 2026-12-22
 category: "수학사"
 tags: ["유클리드", "원론", "기하학", "정삼각형 작도", "공준", "수학사"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "‘선분에서 시작한 책’과 ‘13권의 《원론》’ 문구로 유클리드의 《원론》을 소개하는 대표 그림"
+heroAlt: "고대 그리스 학자가 뜰의 모래 위에 컴퍼스로 원을 그리고 두 아이가 지켜보는 삽화. 제목은 ‘2천 년 넘게 읽힌 수학책을 쓴 사람’"
 mpId: "MP-0046"
 prerequisites:
   - slug: points-lines-angles
