@@ -6,7 +6,7 @@ pubDate: 2026-12-23
 category: "논리"
 tags: ["해적 금화 퍼즐", "해적 게임", "역진 귀납법", "게임 이론", "투표 퍼즐"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "해적 A가 금화 98개, C와 E가 각각 1개, B와 D가 0개를 받는 제안"
+heroAlt: "해적 선장이 금화 더미를 껴안고 있고, 옆의 해적 네 명 가운데 둘만 금화를 한 개씩 든 그림. 제목은 ‘금화 100개 중 98개를 챙긴 선장’"
 prerequisites:
   - slug: mathematical-induction
     why: "작은 경우에서 다음 경우로 생각을 넓히는 흐름을 볼 수 있어요."

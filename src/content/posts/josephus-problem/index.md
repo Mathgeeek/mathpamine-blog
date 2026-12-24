@@ -6,7 +6,7 @@ pubDate: 2026-12-24
 category: "수열"
 tags: ["요세푸스 문제", "Josephus problem", "41명", "이진수", "수열", "원형 탈락 게임"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "41명 중 한 명 건너 뺄 때 마지막에 남는 자리가 19번이라고 적은 대표 카드"
+heroAlt: "횃불을 켠 동굴 바닥에 옛 병사들이 둥글게 앉아 있고 한 사람만 서 있는 삽화. 제목은 ‘41명 중 살아남는 자리는?’"
 prerequisites:
   - slug: exponents-and-powers
     why: "인원을 2의 거듭제곱과 남는 수로 나눌 때 필요해요."
