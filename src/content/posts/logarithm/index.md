@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "수와 연산"
 tags: ["로그", "로그란", "로그 뜻", "로그 계산", "상용로그", "로그의 성질"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "2를 세 번 곱하면 8이라는 식 2³=8을 거꾸로 읽어 log₂8=3으로 쓰는 모습을 보여 주는 대표 이미지"
+heroAlt: "탐정 고양이가 두 배씩 높아지는 계단을 거꾸로 내려오는 그림. 제목은 ‘거듭제곱을 거꾸로 묻는 수, 로그’"
 prerequisites:
   - slug: exponents-and-powers
     why: "2를 세 번 곱한 2³ 같은 거듭제곱이 무슨 뜻인지"

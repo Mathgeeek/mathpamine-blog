@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "확률"
 tags: ["확률의 곱셈", "곱셈법칙", "독립사건", "연속 확률", "확률 계산", "조건부확률"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "OX 문제 5개를 모두 찍어 맞힐 확률 1/2을 다섯 번 곱해 1/32이 되는 과정을 보여 주는 그림"
+heroAlt: "졸린 학생이 연필을 쥐고 답을 고르고 그 위로 갈림길이 여러 갈래로 뻗는 그림. 제목은 ‘연달아 일어날 확률은 왜 곱할까?’"
 prerequisites:
   - slug: probability-basics
     why: "똑같이 잘 일어나는 경우를 세서 확률을 구하는 법"

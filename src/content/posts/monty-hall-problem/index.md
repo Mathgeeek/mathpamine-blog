@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "확률"
 tags: ["몬티 홀 문제", "몬티홀", "확률", "조건부확률", "확률 역설", "마릴린 보스 사반트"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "닫힌 문 세 개 중 하나가 열려 염소가 보이고, 남은 두 문 앞에서 바꿀지 고민하는 장면"
+heroAlt: "문 세 개 가운데 하나가 열려 염소가 보이고 참가자가 고민하는 그림. 제목은 ‘문을 바꾸면 정말 유리할까?’"
 mpId: "MP-0002"
 prerequisites:
   - slug: probability-basics

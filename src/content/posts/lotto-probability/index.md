@@ -6,7 +6,7 @@ pubDate: 2026-12-22
 category: "확률"
 tags: ["로또 확률", "로또 1등 확률", "로또 명당", "조합", "독립시행", "기댓값"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "판매량이 10배인 판매점의 기대 1등 건수도 10배임을 보여 주는 막대그래프"
+heroAlt: "한 아이가 복권 한 장을 들고 산더미 같은 복권 앞에 선 그림. 제목은 ‘로또 1등, 814만 분의 1의 진짜 크기’"
 prerequisites:
   - slug: permutations-and-combinations
     why: "번호를 뽑는 순서를 구별하지 않는 조합이 전체 경우의 수를 정해요."

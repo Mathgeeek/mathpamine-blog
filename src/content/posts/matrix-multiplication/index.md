@@ -6,7 +6,7 @@ pubDate: 2026-12-16
 category: "행렬"
 tags: ["행렬 곱셈", "행렬", "선형변환", "변환의 합성", "행렬 순서", "하다마르 곱"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "2×2 행렬의 가로 행과 세로 열이 짝지어 곱해지고, 좌표평면의 도형이 90° 회전하고 가로로 2배 늘어나는 모습을 함께 보여 주는 대표 이미지"
+heroAlt: "분식집 곰 요리사가 주문표와 음식을 짝지어 맞추는 그림. 제목은 ‘행렬은 왜 이상하게 곱할까?’"
 mpId: "MP-0020"
 related:
   - slug: complex-multiplication-rotation

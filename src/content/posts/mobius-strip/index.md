@@ -6,7 +6,7 @@ pubDate: 2026-12-16
 category: "도형"
 tags: ["뫼비우스의 띠", "위상수학", "클라인 병", "도형", "에스허르", "재활용 마크"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "반 바퀴 비틀어 붙인 뫼비우스의 띠 한가운데를 가위로 자르려는 장면"
+heroAlt: "개미가 한 번 비튼 종이띠 위를 걸으며 발자국을 남기는 그림. 제목은 ‘한 번 비틀면 안과 밖이 사라진다’"
 mpId: "MP-0073"
 related:
   - slug: hilberts-hotel

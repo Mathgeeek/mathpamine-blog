@@ -6,7 +6,7 @@ pubDate: 2026-12-18
 category: "도형"
 tags: ["소파 옮기기 문제", "움직이는 소파", "거버 소파", "해머슬리 소파", "도형의 넓이", "수학 난제"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "반원, 해머슬리 소파, 거버 소파의 넓이 비교 막대그래프"
+heroAlt: "두 사람이 복도 모퉁이에서 커다란 소파를 옮기다 낀 그림. 제목은 ‘모퉁이를 도는 가장 큰 소파는?’"
 mpId: "MP-0438"
 prerequisites:
   - slug: what-is-pi

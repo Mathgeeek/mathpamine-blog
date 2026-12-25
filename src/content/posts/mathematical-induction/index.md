@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "수열"
 tags: ["수학적 귀납법", "귀납법 증명", "도미노 비유", "자연수의 합", "수열 증명", "대수"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "첫 번째 도미노에서 k번째 도미노를 거쳐 k+1번째 도미노로 이어지는 모습"
+heroAlt: "아이가 첫 도미노를 밀자 끝없는 도미노 줄이 차례로 쓰러지기 시작하는 그림. 제목은 ‘도미노로 이해하는 수학적 귀납법’"
 prerequisites:
   - slug: arithmetic-sequence
     why: "자연수의 합을 수열의 합으로 보면 증명할 식을 읽기 쉬워요."

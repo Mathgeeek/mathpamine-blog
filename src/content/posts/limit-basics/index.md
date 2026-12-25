@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "함수"
 tags: ["극한", "극한값", "수렴과 발산", "함수의 극한", "무한대", "0.999"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "구멍이 뚫린 직선 그래프에서 양옆 화살표가 빈 점 (1, 2)를 향해 다가가는 극한 개념 대표 이미지"
+heroAlt: "달팽이가 점점 좁아지는 걸음으로 꽃에 다가가는 그림. 제목은 ‘한없이 다가가는 목표값, 극한’"
 prerequisites:
   - slug: function-basics
     why: "입력을 넣으면 결과가 나오는 함수의 기본 규칙"

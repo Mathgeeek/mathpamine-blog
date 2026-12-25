@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "수와 연산"
 tags: ["나머지 연산", "mod", "합동식", "시계 산술", "RSA 암호", "정수론"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "12시 시계에서 10시에 5시간을 더하면 3시가 되는 나머지 연산 mod의 원리를 보여 주는 대표 그림"
+heroAlt: "작은 동물들이 숫자 없는 둥근 시계 둘레를 달리는 그림. 제목은 ‘시계로 이해하는 나머지 연산’"
 prerequisites: []
 related:
   - slug: collatz-conjecture

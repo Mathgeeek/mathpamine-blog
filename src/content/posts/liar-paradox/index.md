@@ -6,7 +6,7 @@ pubDate: 2026-12-24
 category: "논리"
 tags: ["거짓말쟁이 역설", "자기지시", "참과 거짓", "논리 역설", "명제", "타르스키"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "참이면 거짓이 되고 거짓이면 참이 된다고 적은 대표 카드"
+heroAlt: "코가 긴 인형이 자기를 가리키고 부엉이 판사가 머리를 감싸 쥔 그림. 제목은 ‘“이 문장은 거짓이다”는 참일까?’"
 mpId: "MP-0885"
 prerequisites: []
 related:

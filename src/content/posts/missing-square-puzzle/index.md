@@ -6,7 +6,7 @@ pubDate: 2026-12-24
 category: "도형"
 tags: ["사라진 사각형", "빠진 사각형 퍼즐", "커리의 역설", "기울기", "도형의 넓이", "재배열 퍼즐"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "조각 넓이 32칸과 빈칸 1칸을 나란히 적은 대표 카드"
+heroAlt: "아이가 맞춘 큰 삼각형 퍼즐에 네모난 빈칸 하나가 생긴 그림. 제목은 ‘조각은 그대로인데 한 칸이 사라졌다’"
 prerequisites:
   - slug: linear-function-intercepts-and-slope
     why: "직선의 가로 변화와 세로 변화를 기울기로 비교해요."
