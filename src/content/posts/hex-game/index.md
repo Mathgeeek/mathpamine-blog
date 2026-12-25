@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "경우의 수"
 tags: ["헥스 게임", "선수 필승", "전략 훔치기", "무승부 없는 게임", "육각형 보드", "파이 규칙"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "육각형 칸을 잇는 헥스 판과 첫 수에서 갈라지는 세 가지 응수"
+heroAlt: "두 아이가 벌집 모양 판에서 게임을 하고 꿀벌 심판이 깃발을 든 그림. 제목은 ‘무승부가 없는 보드게임, 헥스’"
 mpId: "MP-0862"
 prerequisites:
   - slug: chomp-game

@@ -6,7 +6,7 @@ pubDate: 2026-12-22
 category: "교육과정"
 tags: ["2015 개정 교육과정", "2022 개정 교육과정", "고등 수학 과목", "공통수학", "대수", "미적분Ⅰ"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "2015 개정과 2022 개정 고등 수학의 과목명을 나란히 비교한 그림"
+heroAlt: "학생이 옛 책장에서 새 책장으로 책을 옮기는 그림. 제목은 ‘고등 수학, 2015와 2022 무엇이 바뀌었나’"
 prerequisites: []
 related:
   - slug: matrix-basics

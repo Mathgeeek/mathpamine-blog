@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "함수"
 tags: ["적분", "정적분", "부정적분", "구분구적법", "미적분 기본정리", "곡선 넓이"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "곡선 y = x² 아래 구간 0에서 1까지를 가느다란 직사각형 여러 개로 채워 넓이 1/3에 가까워지는 모습을 보여 주는 대표 이미지"
+heroAlt: "아이가 얇은 나무 블록을 나란히 세워 둥근 언덕 모양을 만드는 그림. 제목은 ‘잘게 쪼개 더하면 넓이가 된다, 적분’"
 prerequisites:
   - slug: derivative-basics
     why: "순간 변화율을 구하는 미분의 뜻, 적분과 반대 방향의 연산"

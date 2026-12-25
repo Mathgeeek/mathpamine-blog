@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "행렬과 벡터"
 tags: ["역행렬", "단위행렬", "행렬식", "연립방정식", "선형변환", "행렬"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "2×2 행렬 A와 역행렬 A⁻¹을 곱해 단위행렬 E가 되는 관계를 보여 주는 대표 그림"
+heroAlt: "아이가 기계의 손잡이를 당기자 곰 인형이 원래 모습으로 튀어나오는 그림. 제목은 ‘행렬을 되돌리는 법, 역행렬’"
 prerequisites:
   - slug: matrix-multiplication
     why: "행렬 곱셈과 교환법칙이 성립하지 않는 성질을 알아야 역행렬을 다뤄요."

@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "통계"
 tags: ["검사의 역설", "버스 대기 시간", "가중 평균", "표본 편향", "친구의 역설"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "운영자 기준 평균과 이용자 체감 평균을 비교한 막대그래프: 버스 인원은 회사 평균 30명 대 승객 체감 43.3명, 수업 인원은 학교 평균 30명 대 학생 체감 70명"
+heroAlt: "꽉 찬 버스 뒤로 텅 빈 버스가 따라오고 정류장의 토끼가 지쳐 있는 그림. 제목은 ‘내가 타는 버스는 왜 늘 붐빌까?’"
 mpId: "MP-0320"
 prerequisites:
   - slug: weighted-average

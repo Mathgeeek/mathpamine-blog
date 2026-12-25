@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "수열"
 tags: ["조화급수", "책 쌓기 문제", "무한급수", "수열", "니콜 오렘", "발산"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "탁자 끝에서 책 4권이 계단처럼 조금씩 앞으로 뻗어 나가 맨 위 책 전체가 허공에 떠 있는 장면"
+heroAlt: "탁자 끝에 쌓은 책이 바깥으로 조금씩 나가고 아이가 조마조마해하는 그림. 제목은 ‘책을 쌓으면 탁자 밖으로 끝없이 뻗을까?’"
 mpId: "MP-0891"
 prerequisites:
   - slug: sigma-notation
