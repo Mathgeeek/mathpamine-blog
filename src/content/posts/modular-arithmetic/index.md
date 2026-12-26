@@ -34,7 +34,7 @@ $$
 a \equiv b \pmod n
 $$
 
-예를 들어 $15 \equiv 3 \pmod{12}$예요. 1801년 카를 프리드리히 가우스가 《산술 연구(Disquisitiones Arithmeticae)》에서 합동 개념과 기호 $\equiv$를 체계화해 도입하면서 정수론의 핵심 언어가 됐어요.
+예를 들어 $15 \equiv 3 \pmod{12}$예요. [1801년 카를 프리드리히 가우스가](https://mathshistory.st-andrews.ac.uk/Biographies/Gauss/) 《산술 연구(Disquisitiones Arithmeticae)》에서 합동 개념과 기호 $\equiv$를 체계화해 도입하면서 정수론의 핵심 언어가 됐어요.
 
 일상에서 가장 자주 쓰는 나머지 연산은 법 2예요. 어떤 정수든 2로 나눈 나머지가 $0$이면 짝수, $1$이면 홀수로 깔끔하게 갈려요.
 

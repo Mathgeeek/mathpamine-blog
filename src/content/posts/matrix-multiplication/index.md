@@ -165,6 +165,6 @@ $$
 
 ## 행렬이라는 이름이 생긴 해
 
-1850년 수학자 실베스터는 수를 직사각형으로 늘어놓은 배열을 'matrix'라고 불렀어요. 케일리는 1858년 논문 「A Memoir on the Theory of Matrices」에서 행렬의 곱과 성질을 체계적으로 다뤘어요.
+1850년 수학자 실베스터는 수를 직사각형으로 늘어놓은 배열을 'matrix'라고 불렀어요. 케일리는 [1858년 논문](https://mathshistory.st-andrews.ac.uk/HistTopics/Matrices_and_determinants/) 「A Memoir on the Theory of Matrices」에서 행렬의 곱과 성질을 체계적으로 다뤘어요.
 
 점을 세로로 적고, 두 변환을 차례로 한 결과를 행렬 하나로 나타내려면 행과 열을 짝지어 곱해야 해요. 영수증에서 김밥 개수에 김밥 값을 곱한 것과 같은 이유예요.

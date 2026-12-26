@@ -25,7 +25,7 @@ related:
 
 ## 뒤앞앞이 앞앞앞을 7 대 1로 이기는 이유
 
-이 게임은 수학자 월터 페니가 1969년 *Journal of Recreational Mathematics*에 제안했고, 1974년 마틴 가드너가 존 콘웨이의 계산법과 함께 소개하면서 널리 알려졌어요.
+이 게임은 수학자 월터 페니가 1969년 *Journal of Recreational Mathematics*에 제안했고, [1974년 마틴 가드너가](https://plus.maths.org/content/os/issue55/features/nishiyama/index) 존 콘웨이의 계산법과 함께 소개하면서 널리 알려졌어요.
 
 흔한 오해부터 짚어 봐요. 동전을 딱 세 번만 던진다면 `앞앞앞`부터 `뒤뒤뒤`까지 여덟 가지 패턴이 나올 확률은 모두 $\frac{1}{8}$로 같아요. 하지만 페니의 게임은 승부가 날 때까지 동전을 **연속해서** 던져요. 연속 시행에서는 패턴끼리 앞뒤가 겹쳐요.
 
