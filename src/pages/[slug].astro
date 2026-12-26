@@ -71,6 +71,9 @@ const jsonLd: object[] = [
     ],
   },
 ];
+// 글 머리의 처음 올린 날·고친 날(2026-12-26 사용자 결정). updatedDate는 본문을 실제로 고쳤을 때만 바꾼다.
+const ymd = (x: Date) => x.toISOString().slice(0, 10);
+const kdate = (x: Date) => `${x.getUTCFullYear()}년 ${x.getUTCMonth() + 1}월 ${x.getUTCDate()}일`;
 ---
 <Base title={d.seoTitle ?? d.title} description={d.description} image={og.src} type="article" jsonLd={jsonLd}
   publishedTime={d.pubDate.toISOString()} modifiedTime={(d.updatedDate ?? d.pubDate).toISOString()}
@@ -80,6 +83,7 @@ const jsonLd: object[] = [
       <nav class="crumbs" aria-label="현재 위치"><a href="/">홈</a> › <a href={crumb.href}>{crumb.name}</a></nav>
       <h1 set:html={rad(d.title)} />
       {courseInfo && <p class="course-meta">2022 개정 · {/^(elementary|middle)-/.test(d.course!) ? `${courseInfo.name} 수학` : `${courseInfo.name}${courseInfo.old ? `(구 ${courseInfo.old})` : ''}`}</p>}
+      <p class="post-dates"><time datetime={ymd(d.pubDate)}>{kdate(d.pubDate)}</time> 올림{d.updatedDate && d.updatedDate > d.pubDate && (<> · <time datetime={ymd(d.updatedDate)}>{kdate(d.updatedDate)}</time> 고침</>)}</p>
     </header>
     <figure class="hero wrap-narrow">
       <Image src={d.heroImage} alt={d.heroAlt} widths={[480, 800, 1200]} sizes="(max-width: 760px) 100vw, 720px" loading="eager" fetchpriority="high" />
