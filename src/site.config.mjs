@@ -3,7 +3,7 @@ export const SITE_URL = 'https://mathpamine.com';
 export const SITE_NAME = 'Mathpamine';
 export const SITE_TAGLINE = '수학이 재밌어지는 순간';
 export const SITE_DESCRIPTION =
-  '초등학생부터 어른까지, 수학 이야기를 쉽고 재미있게 풀어 주는 블로그. 생일 문제, 몬티 홀, 콜라츠 추측처럼 신기한 수학을 계산까지 따라가 봅니다.';
+  '초등학생부터 어른까지, 중·고등학교 교과 개념과 신기한 수학 이야기를 쉽게 풀어 주는 블로그. 생일 문제, 몬티 홀, 콜라츠 추측처럼 신기한 수학을 계산까지 따라가 봅니다.';
 export const SITE_LANG = 'ko';
 export const AUTHOR_NAME = 'Mathpamine';
 
