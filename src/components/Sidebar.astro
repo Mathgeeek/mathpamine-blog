@@ -1,16 +1,20 @@
 ---
 // 왼쪽 목차: PC(1024px 이상)는 고정 사이드바, 휴대폰은 '목차' 버튼으로 여는 서랍. JS 없이 체크박스 + <details>.
+// part="button"은 본문 앞에, part="panel"(목차 전체)은 HTML에서 본문 뒤에 둔다. 긴 링크 목록이 본문보다 먼저 읽히지 않게(2026-12-26).
 import { getPosts } from '../lib/posts';
 import { rad } from '../lib/radical.mjs';
 import { levels, courses, courseTree, coursePosts, storyTopics } from '../lib/curriculum';
-const { currentSlug = '', currentCourse = '', currentCategory = '' } = Astro.props;
-const all = await getPosts();
+const { part, currentSlug = '', currentCourse = '', currentCategory = '' } = Astro.props;
+const all = part === 'panel' ? await getPosts() : [];
 const topics = storyTopics(all);
 ---
+{part === 'button' && (<>
 <input type="checkbox" id="side-toggle" class="side-toggle" aria-hidden="true" tabindex="-1" />
 <label for="side-toggle" class="side-open" aria-label="목차 열기">
   <span aria-hidden="true">☰</span> 목차
 </label>
+</>)}
+{part === 'panel' && (<>
 <label for="side-toggle" class="side-scrim" aria-hidden="true"></label>
 <aside class="sidebar" aria-label="사이트 목차">
   <div class="side-top">
@@ -67,3 +71,4 @@ const topics = storyTopics(all);
     </ul>
   </section>
 </aside>
+</>)}
