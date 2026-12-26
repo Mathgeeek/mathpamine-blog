@@ -6,7 +6,7 @@ pubDate: 2026-12-24
 category: "논리"
 tags: ["님 게임", "Nim", "필승 전략", "이진수", "배타적 논리합", "돌무더기 게임"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "돌무더기 5·7·12개와 님합 14를 적은 대표 카드"
+heroAlt: "여우와 토끼가 조약돌 세 무더기를 사이에 두고 마주 앉은 그림. 제목은 ‘마지막 돌을 가져가면 이긴다’"
 mpId: "MP-0855"
 prerequisites:
   - slug: exponents-and-powers

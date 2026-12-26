@@ -6,7 +6,7 @@ pubDate: 2026-12-17
 category: "통계"
 tags: ["정규분포", "표준정규분포", "68-95-99.7 규칙", "표준화", "중심극한정리", "통계"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "못이 박힌 판 아래에 구슬들이 종 모양으로 쌓이고, 그 위에 매끈한 정규분포 곡선이 겹쳐진 그림"
+heroAlt: "구슬이 못 사이로 떨어져 가운데가 볼록하게 쌓이는 그림. 제목은 ‘왜 가운데로 모일까? 정규분포’"
 prerequisites:
   - slug: variance-and-standard-deviation
     why: "자료가 평균에서 얼마나 흩어져 있는지 표준편차로 재는 법"

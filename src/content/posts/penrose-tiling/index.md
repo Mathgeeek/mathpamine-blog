@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "도형"
 tags: ["펜로즈 타일링", "비주기 타일링", "마름모 타일", "연과 화살", "오각형 대칭", "황금비"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "끝없이 깔아도?, 전체 무늬는 다시 겹치지 않아요, 타일 2종, 평행이동 주기 없음이라는 글자가 적힌 펜로즈 타일링 카드"
+heroAlt: "고슴도치 장인이 두 가지 마름모 타일로 바닥을 까는 그림. 제목은 ‘절대 반복되지 않는 바닥무늬’"
 mpId: "MP-0937"
 prerequisites:
   - slug: polygon-angles

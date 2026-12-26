@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "도형"
 tags: ["잘린 체스판", "도미노 덮기", "불변량", "고모리 정리", "비둘기집 원리", "수학 퍼즐"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "8×8 체스판에서 대각선으로 마주 보는 흰색 두 모서리 칸이 잘려 나가고 옆에 1×2 도미노가 놓여 있는 장면"
+heroAlt: "두 모서리가 잘린 체스판 앞에서 기사가 도미노를 들고 고민하는 그림. 제목은 ‘모서리 둘을 자른 체스판을 덮을 수 있을까?’"
 mpId: "MP-0051"
 prerequisites:
   - slug: pigeonhole-principle

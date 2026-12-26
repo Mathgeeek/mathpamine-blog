@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "확률"
 tags: ["파론도의 역설", "확률", "기댓값", "마르코프 연쇄", "동전 게임", "브라운 래칫"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "게임 A 기댓값 −0.0100, 게임 B 기댓값 −0.0087이지만 둘을 무작위로 섞으면 기댓값이 +0.0157로 바뀌는 파론도의 역설 개념 카드"
+heroAlt: "토끼가 내려가는 에스컬레이터 둘을 번갈아 밟으며 위로 올라가는 그림. 제목은 ‘지는 게임 둘을 섞었더니 이긴다?’"
 mpId: "MP-0062"
 prerequisites:
   - slug: probability-basics

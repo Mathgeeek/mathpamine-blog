@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "통계"
 tags: ["과적합", "오버피팅", "학습 오차", "검증 자료", "모형 복잡도", "다항식 회귀"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "다 맞혔는데 왜? 새 점에서 드러난 과적합. 새 점 20개의 평균제곱오차는 1차 0.0181, 3차 0.00535, 9차 0.155인 막대그래프"
+heroAlt: "재단사 생쥐가 곰에게 꼭 맞춘 울퉁불퉁한 옷을 토끼도 입었는데 맞지 않는 그림. 제목은 ‘너무 딱 맞으면 오히려 틀린다, 과적합’"
 mpId: "MP-0672"
 prerequisites:
   - slug: function-basics

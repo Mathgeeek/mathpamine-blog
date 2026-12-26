@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "수열"
 tags: ["자연수의 합", "리만 제타 함수", "발산 급수", "체사로 합", "그란디 급수", "라마누잔"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "끝없이 위로 쌓이는 자연수 합 1+2+3+…와 아래에 적힌 -1/12 사이에 물음표가 놓인 대표 이미지"
+heroAlt: "마술사가 점점 커지는 구슬을 모자에 쏟는데 작은 구슬 하나가 떨어지는 그림. 제목은 ‘1+2+3+…가 정말 −1⁄12일까?’"
 mpId: "MP-0061"
 prerequisites:
   - slug: sigma-notation

@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "확률"
 tags: ["비추이적 주사위", "확률", "에프론 주사위", "그라임 주사위", "기댓값", "가위바위보 확률"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "세 주사위 A, B, C가 평균 5로 같으면서도 A > B > C > A 순서로 각 대결 승률 5/9로 서로를 이기는 비추이적 주사위 개념 카드"
+heroAlt: "빨강, 파랑, 초록 주사위가 서로 쫓고 쫓기며 도는 그림. 제목은 ‘가위바위보처럼 물고 물리는 주사위’"
 mpId: "MP-0009"
 prerequisites:
   - slug: probability-basics

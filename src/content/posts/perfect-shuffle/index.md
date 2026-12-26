@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "수와 연산"
 tags: ["완벽한 셔플", "파로 셔플", "나머지 연산", "카드 마술 수학", "리플 셔플", "이진법"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "아웃 셔플을 0회부터 8회까지 반복할 때 1번 카드의 위치가 1, 2, 4, 8, 16, 32, 13, 26을 거쳐 8회째 1로 돌아오는 막대그래프"
+heroAlt: "마술사 토끼가 카드 두 묶음을 한 장씩 엇갈려 섞는 그림. 제목은 ‘여덟 번 섞으면 원래대로 돌아온다’"
 mpId: "MP-0866"
 prerequisites:
   - slug: modular-arithmetic

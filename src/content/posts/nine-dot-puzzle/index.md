@@ -6,7 +6,7 @@ pubDate: 2026-12-18
 category: "도형"
 tags: ["아홉 점 퍼즐", "9점 문제", "네 직선", "상자 밖 생각", "수학 퍼즐", "문제 해결"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "점 밖으로 나가도 될까?, 아홉 점을 잇는 네 직선, 9점과 4직선이라는 글자"
+heroAlt: "아이가 커다란 크레용으로 점 밖까지 나가는 긴 선을 긋는 그림. 제목은 ‘점 아홉 개를 직선 네 개로 잇기’"
 mpId: "MP-0832"
 prerequisites: []
 related:

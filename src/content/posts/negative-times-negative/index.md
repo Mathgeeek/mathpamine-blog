@@ -6,7 +6,7 @@ pubDate: 2026-12-16
 category: "수와 연산"
 tags: ["음수 곱하기 음수", "마이너스 곱하기 마이너스", "음수의 곱셈", "분배법칙", "정수의 곱셈", "중1 수학"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "음수 두 개를 곱하면 양수가 되는 대표 이미지"
+heroAlt: "거울 방에서 아이가 두 번 돌아 다시 앞을 보는 그림. 제목은 ‘음수×음수는 왜 양수일까?’"
 mpId: "MP-0014"
 related:
   - slug: square-root

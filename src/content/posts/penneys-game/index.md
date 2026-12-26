@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "확률"
 tags: ["페니의 게임", "동전 확률", "비추이적 게임", "조건부 확률", "확률 역설"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "선공 패턴별 후공 최적 대응 승률이 앞앞앞에 뒤앞앞 87.5%, 앞앞뒤에 뒤앞앞 75%, 앞뒤앞과 앞뒤뒤에 앞앞뒤 66.7%로 항상 절반을 넘음을 보여 주는 막대그래프"
+heroAlt: "여우가 곰에게 먼저 고르라고 하고 동전 하나가 공중에서 도는 그림. 제목은 ‘동전 게임, 나중에 고르면 유리하다’"
 mpId: "MP-0316"
 prerequisites:
   - slug: probability-basics

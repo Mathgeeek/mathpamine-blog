@@ -6,7 +6,7 @@ pubDate: 2026-12-23
 category: "도형"
 tags: ["비유클리드 기하학", "구면 기하학", "쌍곡 기하학", "평행선 공준", "삼각형 내각의 합"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "구면삼각형의 세 각 90도, 90도, 90도를 더해 270도를 얻는 그림"
+heroAlt: "펭귄 탐험가가 지구본 위에 커다란 삼각형을 그리는 그림. 제목은 ‘세 각의 합이 180도가 아닌 삼각형’"
 mpId: "MP-0045"
 prerequisites:
   - slug: parallel-lines-angles
