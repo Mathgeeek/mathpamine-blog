@@ -6,7 +6,7 @@ pubDate: 2026-12-17
 category: "확률"
 tags: ["비서 문제", "37% 법칙", "최적 정지 문제", "자연상수 e", "조화급수", "조건부 확률"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "후보가 아주 많을 때의 성공 확률 곡선 y = −x ln x가 보내는 비율 1/e(약 36.8%)에서 최댓값 1/e(약 36.8%)을 찍는 그래프"
+heroAlt: "부엉이 면접관이 줄 선 지원자들을 차례로 보는 그림. 제목은 ‘37%까지는 보기만 하라’"
 mpId: "MP-0881"
 prerequisites:
   - slug: probability-basics

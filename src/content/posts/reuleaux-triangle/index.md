@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "도형"
 tags: ["뢸로 삼각형", "정폭도형", "바르비에 정리", "블라슈케 르베그 정리", "50펜스 동전", "기하학"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "지름 10 cm 원의 넓이 78.54 cm²와 폭 10 cm 뢸로 삼각형의 넓이 70.48 cm²를 비교한 막대그래프"
+heroAlt: "거북이가 둥근 삼각형 바퀴 수레를 타고 찻잔을 흔들림 없이 든 그림. 제목은 ‘둥글지 않아도 굴러가는 바퀴’"
 mpId: "MP-0383"
 prerequisites:
   - slug: what-is-pi

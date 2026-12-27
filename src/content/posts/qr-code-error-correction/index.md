@@ -7,7 +7,7 @@ updatedDate: 2026-12-20
 category: "암호"
 tags: ["QR코드", "오류 정정", "리드 솔로몬 부호", "코드워드", "유한체", "QR코드 인식 원리"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "직선 y = 2x + 1에서 양끝 점으로 가운데 값을 복원하는 그래프"
+heroAlt: "찢어진 점무늬 종이를 휴대폰이 들고 작은 로봇들이 빈 곳을 고치는 그림. 제목은 ‘QR코드는 찢어져도 왜 읽힐까?’"
 mpId: "MP-0119"
 prerequisites: []
 related:

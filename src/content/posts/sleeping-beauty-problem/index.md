@@ -6,7 +6,7 @@ pubDate: 2026-12-24
 category: "확률"
 tags: ["잠자는 미녀 문제", "확률의 해석", "조건부확률", "표본공간", "자기 위치 믿음", "동전 확률"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "앞면 1/2과 앞면 1/3 두 답을 나란히 적은 대표 카드"
+heroAlt: "잠옷 차림의 공주가 침대에서 깨어 손바닥의 동전을 바라보는 그림. 제목은 ‘잠에서 깬 미녀에게 확률을 묻다’"
 mpId: "MP-0310"
 prerequisites:
   - slug: conditional-probability

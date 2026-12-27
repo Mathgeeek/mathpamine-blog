@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "확률"
 tags: ["두 봉투 역설", "확률 역설", "기댓값", "조건부 확률", "몬티 홀 문제"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "봉투를 열어 본 금액별로 바꿀 때의 기댓값이 10만 원과 20만 원에서는 이득이지만 40만 원에서는 손해가 되어 전체 평균이 유지와 교환 모두 22.5만 원으로 같음을 보여 주는 막대그래프"
+heroAlt: "여우가 똑같은 봉투 두 개를 들고 번갈아 보며 헷갈려하는 그림. 제목은 ‘봉투를 바꾸면 항상 이득일까?’"
 mpId: "MP-0308"
 prerequisites:
   - slug: expected-value

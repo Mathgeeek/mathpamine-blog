@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "확률"
 tags: ["확률", "확률이란", "경우의 수", "확률 구하는 법", "수학적 확률", "주사위 확률"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "주사위 두 개와 확률 공식을 보여 주는 그림"
+heroAlt: "아이가 주사위 두 개를 공중에 던지고 고양이가 바라보는 그림. 제목은 ‘경우의 수로 확률 구하기’"
 related:
   - slug: birthday-problem-probability
     why: "이 방법으로 '23명 중 생일이 겹칠 확률'을 구해 봐요"

@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "수와 연산"
 tags: ["제곱근", "루트", "양의 제곱근", "음의 제곱근", "무리수 √2", "A4 용지 비율"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "넓이가 2인 정사각형의 한 변이 루트 2, 약 1.414로 표시된 그림"
+heroAlt: "정원사가 정사각형 밭의 땅속에서 빛나는 뿌리를 찾은 그림. 제목은 ‘제곱을 거꾸로 되돌리는 수’"
 prerequisites:
   - slug: exponents-and-powers
     why: "제곱이 같은 수를 두 번 곱한 거듭제곱이라는 것"

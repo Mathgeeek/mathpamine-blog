@@ -6,7 +6,7 @@ pubDate: 2026-12-23
 category: "확률"
 tags: ["6단계 분리", "여섯 다리", "작은 세상", "사회 연결망", "거듭제곱", "밀그램 실험"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "사람 사이의 연결을 따라 여섯 번 건너면 누구에게나 닿을 수 있을지 묻는 그림"
+heroAlt: "여러 나라 사람들이 지구본 둘레로 손을 잡고 이어진 그림. 제목은 ‘여섯 다리만 건너면 모두 아는 사이?’"
 prerequisites:
   - slug: exponents-and-powers
     why: "단계마다 지인 수가 몇 배로 늘어나는지 계산할 때 거듭제곱을 써요."

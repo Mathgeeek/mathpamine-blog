@@ -7,7 +7,7 @@ updatedDate: 2026-12-25
 category: "확률"
 tags: ["상트페테르부르크 역설", "기댓값", "무한급수", "동전 게임", "기대효용", "확률과 상금"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "기댓값은 무한대이지만 상금은 유한하다고 적은 대표 카드"
+heroAlt: "촛불 켜진 옛 도박장에서 신사가 동전을 던지고 금화 더미가 두 배씩 높아지는 삽화. 제목은 ‘상금이 무한대인 게임, 얼마에 할까?’"
 prerequisites:
   - slug: expected-value
     why: "상금에 확률을 곱해 평균을 구하는 방법이 필요해요."

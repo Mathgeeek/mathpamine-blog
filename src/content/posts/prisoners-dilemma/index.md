@@ -6,7 +6,7 @@ pubDate: 2026-12-23
 category: "확률"
 tags: ["죄수의 딜레마", "게임 이론", "협력과 배신", "팃포탯", "반복 게임"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "협력하면 각자 3점, 함께 배신하면 각자 1점을 받는 선택의 갈림길"
+heroAlt: "벽을 사이에 둔 두 방에서 너구리 둘이 서로를 궁금해하는 그림. 제목은 ‘둘 다 똑똑했는데 둘 다 손해’"
 prerequisites:
   - slug: expected-value
     why: "선택에 따라 달라지는 점수를 비교하는 감각을 이어가요."

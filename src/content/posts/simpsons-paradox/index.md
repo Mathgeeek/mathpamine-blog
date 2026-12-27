@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "통계"
 tags: ["심프슨의 역설", "심프슨 패러독스", "통계의 함정", "가중평균", "교란 변수", "버클리 대학원 입학"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "작은 돌과 큰 돌 두 칸에서는 치료 A의 성공률이 높지만, 두 칸을 합친 전체 칸에서는 치료 B의 성공률이 높게 뒤집힌 막대그래프"
+heroAlt: "두 시상대에서는 파란 팀이 높지만 합친 시소에서는 빨간 팀이 높은 그림. 제목은 ‘둘 다 이겼는데 합치면 진다?’"
 mpId: "MP-0010"
 prerequisites:
   - slug: probability-basics

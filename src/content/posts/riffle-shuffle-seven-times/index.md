@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "경우의 수"
 tags: ["카드 섞기", "리플 셔플", "일곱 번 셔플", "총변동 거리", "파로 셔플", "무작위 순열"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "카드 더미와 일곱 번이라는 물음, 셔플 횟수에 따라 낮아지는 거리 막대"
+heroAlt: "고양이가 두 앞발 사이로 카드를 날리며 섞는 그림. 제목은 ‘카드는 몇 번 섞어야 충분할까?’"
 mpId: "MP-0867"
 prerequisites:
   - slug: perfect-shuffle

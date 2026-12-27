@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "함수"
 tags: ["삼각함수", "사인", "코사인", "삼각비", "단위원", "라디안"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "직각삼각형의 변의 비율이 반지름 1인 단위원 위의 회전과 사인 파동 그래프로 이어지는 모습을 한눈에 보여 주는 대표 이미지"
+heroAlt: "대관람차가 돌며 땅 위에 물결선을 그리는 그림. 제목은 ‘빙글 돌면 물결이 된다, 삼각함수’"
 prerequisites:
   - slug: pythagorean-theorem
     why: "직각삼각형 세 변의 관계로 sin²θ + cos²θ = 1이 나오는 이유"

@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "경우의 수"
 tags: ["비둘기집 원리", "서랍 원리", "디리클레", "증명", "생일 문제", "경우의 수"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "칸이 세 개인 비둘기집에 비둘기 네 마리가 들어가 한 칸에 두 마리가 함께 있는 그림"
+heroAlt: "비둘기집 칸마다 비둘기가 있고 한 칸에는 두 마리가 끼어 있는 그림. 제목은 ‘367명이면 반드시 생일이 겹친다’"
 mpId: "MP-0249"
 related:
   - slug: birthday-problem-probability

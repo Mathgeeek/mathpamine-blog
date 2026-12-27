@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "통계"
 tags: ["평균으로의 회귀", "통계", "2년차 징크스", "프랜시스 골턴", "대니얼 카너먼", "통계 착각"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "높았던 점수와 낮았던 점수가 다음 시험에서 가운데 평균선 쪽으로 모이는 그래프"
+heroAlt: "어제의 트로피를 떠올리는 토끼 야구 선수가 오늘은 공을 놓친 그림. 제목은 ‘어제 잘한 선수는 오늘 왜 못할까?’"
 mpId: "MP-0323"
 prerequisites:
   - slug: weighted-average

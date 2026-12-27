@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "도형"
 tags: ["라디안", "호도법", "각도", "파이", "삼각함수", "부채꼴"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "원의 반지름 r과 같은 길이의 호가 만드는 중심각 1 rad(약 57.3°)과 한 바퀴 2π rad = 360°를 보여 주는 대표 이미지"
+heroAlt: "아이가 커다란 바퀴 둘레에 끈을 감는 그림. 제목은 ‘왜 360도 대신 2π로 잴까?’"
 prerequisites:
   - slug: what-is-pi
     why: "원둘레가 지름의 π배라는 사실과 한 바퀴 2π의 연결"

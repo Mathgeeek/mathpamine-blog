@@ -6,7 +6,7 @@ pubDate: 2026-12-22
 category: "도형"
 tags: ["4색 정리", "지도 색칠", "컴퓨터 증명", "평면 그래프", "아펠 하켄", "수학사"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "‘지도는 4색이면?’ 문구와 평면 지도 최대 4색, 증명 발표 1976을 적은 대표 그림"
+heroAlt: "옛 영국 서재에서 청년이 네 가지 물감으로 지도를 칠하는 삽화. 제목은 ‘지도는 네 가지 색이면 충분할까?’"
 mpId: "MP-0031"
 prerequisites:
   - slug: events-and-counting-principles

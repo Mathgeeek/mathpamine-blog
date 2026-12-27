@@ -6,7 +6,7 @@ pubDate: 2026-12-23
 category: "논리"
 tags: ["러셀의 역설", "이발사의 역설", "집합", "자기 참조", "프레게", "분리 공리"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "자기 수염을 깎는다고 해도 깎지 않는다고 해도 모순에 빠지는 이발사 그림"
+heroAlt: "수염이 반만 깎인 이발사가 거울 앞에서 면도칼을 들고 멈춘 그림. 제목은 ‘깎아도 안 깎아도 모순인 이발사’"
 mpId: "MP-0886"
 prerequisites: []
 related:

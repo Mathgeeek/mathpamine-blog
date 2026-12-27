@@ -6,7 +6,7 @@ pubDate: 2026-12-16
 category: "도형"
 tags: ["제곱-세제곱 법칙", "도형의 닮음", "겉넓이와 부피", "갈릴레이", "홀데인", "수학 이야기"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "키 1.8m 사람 옆에 10배 큰 키 18m 거인의 그림자가 서 있고, 단면적 100배와 몸무게 1,000배를 비교하는 대표 이미지"
+heroAlt: "거인 소년이 지쳐 앉아 있고 작은 개미는 큰 잎을 가볍게 나르는 그림. 제목은 ‘거인은 왜 현실에 없을까?’"
 mpId: "MP-0065"
 prerequisites:
   - slug: exponents-and-powers

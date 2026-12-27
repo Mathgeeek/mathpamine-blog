@@ -7,7 +7,7 @@ updatedDate: 2026-12-25
 category: "수와 연산"
 tags: ["감자의 역설", "수분 비율", "퍼센트포인트", "백분율", "농도 문제", "비율의 분모"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "수분 99%인 감자 100kg이 수분 98%가 되자 50kg으로 줄어든 무게 비교"
+heroAlt: "저울 위 감자가 햇볕에 쪼그라들고 두더지 농부가 놀란 그림. 제목은 ‘1%포인트 말랐는데 무게가 절반?’"
 prerequisites:
   - slug: system-of-equations-word-problems
     why: "양과 비율의 관계를 식으로 옮기는 연습과 이어져요."

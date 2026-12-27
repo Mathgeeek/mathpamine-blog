@@ -6,7 +6,7 @@ pubDate: 2026-12-24
 category: "확률"
 tags: ["두 자녀 문제", "조건부확률", "딸이 적어도 한 명", "화요일생 딸", "표본공간", "확률 역설"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "딸 1명 이상 조건 33.3%와 화요일생 딸 1명 이상 조건 48.1%의 둘 다 딸일 확률을 비교한 막대그래프"
+heroAlt: "반쯤 열린 문에서 여자아이가 손을 흔들고 다른 아이는 그림자로만 보이는 그림. 제목은 ‘적어도 하나가 딸일 때, 둘 다 딸일 확률은?’"
 mpId: "MP-0309"
 prerequisites:
   - slug: conditional-probability

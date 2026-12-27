@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "암호"
 tags: ["소인수분해", "RSA 암호", "공개키 암호", "소수", "암호 원리", "쇼어 알고리즘"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "7과 13이 곱해져 91이 되는 쉬운 화살표와, 91에서 7과 13을 찾으려 여러 수를 시험해 보는 어려운 화살표를 나란히 그린 그림"
+heroAlt: "아이는 블록을 쉽게 끼우고 로봇은 큰 블록을 떼어 내려 끙끙대는 그림. 제목은 ‘곱하기는 쉬운데 거꾸로는 왜 어려울까?’"
 mpId: "MP-0040"
 prerequisites:
   - slug: exponents-and-powers

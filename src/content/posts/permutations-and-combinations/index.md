@@ -7,7 +7,7 @@ updatedDate: 2026-12-24
 category: "경우의 수"
 tags: ["순열과 조합", "순열", "조합", "nPr nCr", "팩토리얼", "로또 확률"]
 heroImage: ./01-thumbnail.jpg
-heroAlt: "다섯 명 중 반장·부반장을 뽑는 20가지와 대표 2명을 뽑는 10가지를 나란히 비교하는 대표 이미지"
+heroAlt: "띠를 두르고 줄을 선 아이들과 손을 맞잡은 두 아이의 그림. 제목은 ‘순서가 중요할까? 순열과 조합’"
 prerequisites:
   - slug: probability-basics
     why: "경우의 수를 세어 확률을 구하는 법"
