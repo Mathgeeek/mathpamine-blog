@@ -92,6 +92,28 @@ const side = props.side ?? {};
         })();
       </script>
     )}
+    {import.meta.env.PROD && path !== '/404/' && path !== '/404' && (
+      <script is:inline>
+        // 오늘 조회수: 페이지를 열 때 1회. ?me=1 브라우저와 자동화 브라우저는 읽기만 한다
+        (function () {
+          var me = false;
+          try { me = localStorage.getItem('mp_me') === '1' || /(?:^|; )mp_me=1/.test(document.cookie); } catch (e) {}
+          fetch('/api/view', { method: me || navigator.webdriver ? 'GET' : 'POST' })
+            .then(function (r) { return r.ok ? r.json() : null; })
+            .then(function (d) {
+              if (!d || d.count === null) return;
+              function show() {
+                var el = document.getElementById('today-views');
+                if (!el) return;
+                el.querySelector('b').textContent = d.count.toLocaleString('ko-KR');
+                el.hidden = false;
+              }
+              if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', show); else show();
+            })
+            .catch(function () {});
+        })();
+      </script>
+    )}
     {ADSENSE_CLIENT && <meta name="google-adsense-account" content={ADSENSE_CLIENT} />}
     {ADSENSE_CLIENT && (
       <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`} crossorigin="anonymous"></script>
