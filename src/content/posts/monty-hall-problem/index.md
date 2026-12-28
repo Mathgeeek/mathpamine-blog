@@ -3,12 +3,13 @@ title: "몬티 홀 문제: 문을 바꾸면 정말 유리할까"
 seoTitle: "몬티 홀 문제: 선택을 바꾸면 왜 2/3로 유리할까?"
 description: "문 세 개 중 하나를 골랐더니 사회자가 염소가 있는 문을 열어 줍니다. 남은 문은 둘인데 왜 반반이 아니라 바꾸는 쪽이 2/3일까요? 사회자가 실수로 열었다면 어떻게 되는지까지 따져 봅니다."
 pubDate: 2026-12-15
-updatedDate: 2026-12-27
+updatedDate: 2026-12-28
 category: "확률"
 tags: ["몬티 홀 문제", "몬티홀", "확률", "조건부확률", "확률 역설", "마릴린 보스 사반트"]
 heroImage: ./01-thumbnail.jpg
 heroAlt: "문 세 개 가운데 하나가 열려 염소가 보이고 참가자가 고민하는 그림. 제목은 ‘문을 바꾸면 정말 유리할까?’"
 mpId: "MP-0002"
+tool: monty-hall
 prerequisites:
   - slug: probability-basics
     why: "똑같이 잘 일어나는 경우를 세서 확률을 구하는 법"

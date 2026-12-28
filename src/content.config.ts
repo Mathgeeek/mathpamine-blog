@@ -25,6 +25,8 @@ const posts = defineCollection({
       // prerequisites: 이 글이 어렵다면 먼저 읽을 기초 개념 글 / related: 같이 보면 좋은 글
       prerequisites: z.array(z.object({ slug: z.string(), why: z.string().optional() })).default([]),
       related: z.array(z.object({ slug: z.string(), why: z.string().optional() })).default([]),
+      // 본문 첫 소제목 앞에 넣을 체험 도구 이름(src/lib/rehype-tools.mjs)
+      tool: z.string().optional(),
       draft: z.boolean().default(false),
     }),
 });

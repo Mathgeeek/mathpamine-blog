@@ -121,6 +121,24 @@ a:hover { color: var(--accent); }
 .related { margin-top: 64px; }
 .related h2 { font-size: 1.25rem; }
 
+/* 글 속 체험 도구: src/lib/rehype-tools.mjs */
+.mp-tool { margin: 32px 0; padding: 18px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); font-size: .95rem; }
+.mp-tool p { margin: 0 0 12px; }
+.mp-tool .tool-title { font-weight: 800; color: var(--accent-ink); }
+.mp-tool .tool-msg { min-height: 3.5em; }
+.mp-tool button { font: inherit; cursor: pointer; border: 1px solid var(--line); background: #fff; color: var(--text); border-radius: 12px; padding: 8px 14px; min-height: 44px; }
+.mp-tool button:disabled { cursor: default; color: var(--muted); background: #faf7f4; }
+.tool-doors { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 12px; }
+.mp-tool .tool-doors button { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 112px; background: var(--accent-soft); color: var(--text); }
+.tool-doors b { font-size: 1.6rem; }
+.tool-doors span { min-height: 1.5em; font-weight: 700; }
+.mp-tool .tool-doors button.is-open { background: #fff; }
+.mp-tool .tool-doors button.is-picked { border: 3px solid var(--accent); }
+.tool-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+.tool-check { display: flex; gap: 8px; align-items: center; margin-bottom: 12px; }
+.mp-tool .tool-help { margin: 0; color: var(--muted); font-size: .88rem; }
+@media print { .mp-tool { display: none; } }
+
 /* 광고 자리: 광고가 없으면 아무 공간도 차지하지 않음 */
 .ad-slot { margin: 40px 0; min-height: 0; }
 .ad-slot:empty { display: none; }

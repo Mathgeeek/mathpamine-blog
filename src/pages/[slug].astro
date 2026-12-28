@@ -122,6 +122,7 @@ const kdate = (x: Date) => `${x.getUTCFullYear()}년 ${x.getUTCMonth() + 1}월 $
       {d.tags.length > 0 && <ul class="tags" aria-label="태그">{d.tags.map((t) => <li>#{t}</li>)}</ul>}
     </div>
   </article>
+  {d.tool && <script is:inline src={`/tools/${d.tool}.js`} defer></script>}
   {moreCards.length > 0 && (
     <section class="wrap related">
       <h2>다른 이야기도 읽어 보세요</h2>
