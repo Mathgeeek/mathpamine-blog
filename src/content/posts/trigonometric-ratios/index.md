@@ -3,7 +3,7 @@ title: "삼각비 뜻: sin, cos, tan 쉽게 이해하기"
 seoTitle: "삼각비 뜻: sin, cos, tan 쉽게 이해하기 (중3 수학)"
 description: "경사가 같은 언덕이라면 크든 작든 똑같은 비가 숨어 있어요. sin, cos, tan이 무엇을 무엇으로 나눈 값인지, 왜 삼각형의 크기와 상관이 없는지 알아봅니다."
 pubDate: 2026-12-18
-updatedDate: 2026-12-26
+updatedDate: 2026-12-28
 category: "교과 개념"
 course: middle-3
 unit: "도형과 측정"
@@ -36,7 +36,7 @@ related:
 ![직각삼각형 ABC에서 C는 90°이고 A가 기준각이에요. BC는 대변 3, CA는 이웃변 4, AB는 빗변 5예요](./02-ratio-sides.jpg)
 
 직각삼각형에서 각 $A$를 기준으로 볼게요.\
-직각과 마주 보는 가장 긴 변이 **빗변**, $A$와 마주 보는 변이 대변(높이라고 불러도 돼요), $A$에 붙어 있는 나머지 한 변이 이웃변(밑변)입니다.
+직각과 마주 보는 가장 긴 변이 **빗변**, $A$와 마주 보는 변이 대변(높이라고 불러도 돼요), $A$에 붙어 있는 나머지 한 변이 이웃변(밑변)입니다. 교과서에서는 대변과 이웃변을 높이와 밑변이라고 불러요.
 
 [두 변을 골라 나누는 방법에 하나씩 이름](https://openstax.org/books/precalculus-2e/pages/5-4-right-triangle-trigonometry)이 있어요.
 
