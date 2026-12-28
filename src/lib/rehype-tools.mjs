@@ -62,6 +62,46 @@ const TOOLS = {
 </table>
 <p class="tool-help">길이의 단위는 cm, 넓이의 단위는 cm²이고 소수 둘째 자리까지 나타낸 값이에요. 중심각을 100°보다 크게 하면 현은 어떻게 될까요? 그림에서 주황색이 호, 초록색이 현이에요.</p>
 </section>`,
+  'birthday-room': `<section class="mp-tool" id="tool-birthday-room" aria-label="생일이 겹치는지 직접 해 보기">
+<p class="tool-title">직접 해 보기</p>
+<p class="tool-msg" data-msg aria-live="polite">사람들이 방에 들어왔어요. 같은 생일이 있으면 색이 칠해져요.</p>
+<label class="tool-range">모인 사람 <b data-count>23명</b><input type="range" min="2" max="60" step="1" value="23" data-size></label>
+<div class="tool-people" data-people></div>
+<div class="tool-row">
+<button type="button" data-act="one">새 방 만들기</button>
+<button type="button" data-act="many">1,000번 한꺼번에 해 보기</button>
+<button type="button" data-act="reset">기록 지우기</button>
+</div>
+<table class="tool-score">
+<thead><tr><th scope="col">찾는 것</th><th scope="col">있었던 방</th><th scope="col">비율</th><th scope="col">계산한 값</th></tr></thead>
+<tbody>
+<tr><th scope="row">누구든 두 사람</th><td data-n="any">0 / 0</td><td data-r="any">-</td><td data-t="any">50.7%</td></tr>
+<tr><th scope="row">첫 사람(나)과 같은 사람</th><td data-n="me">0 / 0</td><td data-r="me">-</td><td data-t="me">5.9%</td></tr>
+</tbody>
+</table>
+<p class="tool-help">첫 번째 칸이 '나'예요. 생일은 2월 29일을 뺀 365일 가운데 아무 날이나 같은 확률로 뽑아요. 사람 수를 바꾸면 기록은 새로 시작합니다.</p>
+</section>`,
+  'benford-count': `<section class="mp-tool" id="tool-benford-count" aria-label="맨 앞자리 직접 세어 보기">
+<p class="tool-title">직접 해 보기</p>
+<p class="tool-msg" data-msg aria-live="polite">수를 만드는 방법을 고르고, 맨 앞자리를 세어 보세요.</p>
+<div class="tool-row" data-modes>
+<button type="button" data-mode="2" aria-pressed="true">2씩 곱하기</button>
+<button type="button" data-mode="3" aria-pressed="false">3씩 곱하기</button>
+<button type="button" data-mode="1.1" aria-pressed="false">10%씩 늘리기</button>
+<button type="button" data-mode="flat" aria-pressed="false">1~999에서 아무거나</button>
+</div>
+<div class="tool-row">
+<button type="button" data-add="10">10개 더</button>
+<button type="button" data-add="100">100개 더</button>
+<button type="button" data-add="1000">1,000개 더</button>
+<button type="button" data-act="reset">지우기</button>
+</div>
+<table class="tool-score tool-digits">
+<thead><tr><th scope="col">맨 앞</th><th scope="col">센 비율</th><th scope="col"></th><th scope="col">벤포드</th></tr></thead>
+<tbody data-rows></tbody>
+</table>
+<p class="tool-help">주황 막대가 지금 센 비율이고, 검은 눈금이 벤포드 법칙의 값이에요. 곱해서 만든 수는 눈금 가까이 가지만, 1~999에서 아무거나 뽑으면 아홉 숫자가 모두 11% 근처에 머뭅니다.</p>
+</section>`,
 };
 // 도구를 몇 번째 h2 앞에 넣을지(0부터). 적지 않으면 첫 h2 앞
 const BEFORE = { 'prisoners-loop': 1, 'sector-double': 2 };

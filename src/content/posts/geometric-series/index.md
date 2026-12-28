@@ -99,7 +99,7 @@ $$
 1+\frac12+\frac13+\frac14+\frac15+\cdots
 $$
 
-이것도 갈수록 작은 수를 더하죠. 그런데 묶어 보면 $\frac13+\frac14$은 $\frac12$보다 크고, 그다음 네 개 $\frac15$부터 $\frac18$까지의 합도 $\frac12$보다 커요. 그다음은 여덟 개를 묶으면 됩니다. $\frac12$보다 큰 묶음이 끝없이 나오니 합도 끝없이 커져요.
+이것도 갈수록 작은 수를 더하죠. 그런데 묶어 보면 $\frac13+\frac14$은 $\frac12$보다 크고, 그다음 네 개 $\frac15$부터 $\frac18$까지의 합도 $\frac12$보다 커요. 그다음은 여덟 개를 묶으면 됩니다. [$\frac12$보다 큰 묶음이 끝없이 나오니](https://scipp-legacy.pbsci.ucsc.edu/~haber/ph116A/harmapa.pdf) 합도 끝없이 커져요.
 
 작아지기는 하는데 너무 천천히 작아지는 거예요. 처음 몇 개만 보고 넘겨짚으면 [원을 현으로 나누는 문제](/circle-division-by-chords/)에서처럼 뒤통수를 맞습니다. 이 합으로 [책을 탁자 밖으로 끝없이 내밀어 쌓을 수도 있습니다](/harmonic-series-book-stacking/).
 

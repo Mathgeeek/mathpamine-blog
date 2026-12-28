@@ -8,7 +8,8 @@ tags: ["생일 문제", "생일 역설", "생일이 같을 확률", "23명 생�
 heroImage: ./01-thumbnail.jpg
 heroAlt: "생일 파티에서 두 아이가 동시에 각자의 케이크 촛불을 부는 그림. 제목은 ‘23명 중 생일이 같을 확률은?’"
 mpId: "MP-0001"
-updatedDate: 2026-12-27
+updatedDate: 2026-12-29
+tool: birthday-room
 prerequisites:
   - slug: probability-basics
     why: "확률을 '원하는 경우 ÷ 전체 경우'로 구하는 법"
