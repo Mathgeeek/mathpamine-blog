@@ -6,7 +6,7 @@ title: "삼각형의 합동 조건: SSS, SAS, ASA"
 seoTitle: "삼각형의 합동 조건 SSS, SAS, ASA 정리 (중1 수학)"
 description: "유리창을 똑같이 주문하려면 세 가지만 알려 주면 돼요. SSS, SAS, ASA는 되고 SSA와 AAA는 왜 안 되는지 직접 그려서 확인합니다."
 pubDate: 2026-12-18
-updatedDate: 2026-12-25
+updatedDate: 2026-12-28
 category: "교과 개념"
 tags: ["중1", "삼각형의 합동", "SSS 합동", "SAS 합동", "ASA 합동", "도형과 측정"]
 heroImage: ./01-thumbnail.jpg
@@ -89,6 +89,8 @@ $C_1$을 고르면 둔각삼각형, $C_2$를 고르면 예각삼각형이에요.
 ASA가 아니라서 안 될 것 같지만, 삼각형의 세 각을 더하면 $180^\circ$잖아요.\
 나머지 한쪽 끝 각은 $180^\circ-50^\circ-70^\circ=60^\circ$입니다.\
 이제 양 끝 각을 다 알게 됐으니 ASA가 됐어요.
+
+![변 AB가 6 cm, 각 A가 50°, 각 C가 70°, 각 B가 60°인 삼각형 ABC](./20-two-angles-one-side.jpg)
 
 $\triangle ABC$와 $\triangle DEF$에서 $\overline{AB}=\overline{DE}=6$ cm, $\overline{BC}=\overline{EF}=8$ cm예요.\
 여기에 각 하나가 같다는 조건을 더해서 합동이 되게 하려면, 어느 각이 같다고 해야 할까요?
