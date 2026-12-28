@@ -14,12 +14,13 @@ import { rehypeExternalLinks } from './src/lib/rehype-external-links.mjs';
 import { rehypeRadicals } from './src/lib/radical.mjs';
 import { remarkInlineDisplay } from './src/lib/remark-inline-display.mjs';
 import { remarkMathRowGap } from './src/lib/remark-math-rowgap.mjs';
+import { sitemapLastmod } from './src/lib/sitemap-lastmod.mjs';
 import { SITE_URL } from './src/site.config.mjs';
 
 export default defineConfig({
   site: SITE_URL,
   trailingSlash: 'always',
-  integrations: [sitemap()],
+  integrations: [sitemap({ serialize: sitemapLastmod })],
   markdown: {
     // 수식($...$)은 KaTeX로 미리 그려서 넣는다(방문자 브라우저에서 계산 안 함 → 빠름)
     processor: unified({
