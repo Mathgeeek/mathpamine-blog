@@ -1,6 +1,7 @@
 ---
 // 왼쪽 목차: PC(1024px 이상)는 고정 사이드바, 휴대폰은 '목차' 버튼으로 여는 서랍. JS 없이 체크박스 + <details>.
 // part="button"은 본문 앞에, part="panel"(목차 전체)은 HTML에서 본문 뒤에 둔다. 긴 링크 목록이 본문보다 먼저 읽히지 않게(2026-12-26).
+// 글 목록은 지금 보는 과정·분야만 넣고, 나머지는 이름만 링크로 둔다. 모든 페이지에 같은 링크 230개가 붙지 않게(2026-12-28).
 import { getPosts } from '../lib/posts';
 import { rad } from '../lib/radical.mjs';
 import { levels, courses, courseTree, coursePosts, storyTopics } from '../lib/curriculum';
@@ -31,9 +32,12 @@ const topics = storyTopics(all);
             const n = coursePosts(all, c).length;
             const info = courses[c];
             if (n === 0) return null; // 글이 없는 과정은 숨긴다(2026-12-22)
+            if (c !== currentCourse) return (
+              <li class="side-course"><p class="side-link"><a href={`/curriculum/${c}/`}>{info.name}</a> <small>{n}편</small></p></li>
+            );
             return (
               <li class="side-course">
-                <details open={c === currentCourse}>
+                <details open>
                   <summary><a href={`/curriculum/${c}/`}>{info.name}</a> <small>{n}편</small></summary>
                   {courseTree(all, c).filter((u) => u.posts.length > 0).map((u) => (
                     <div class="side-unit">
@@ -56,9 +60,11 @@ const topics = storyTopics(all);
   <section class="side-sec">
     <h2 class="side-h"><a href="/posts/">수학 이야기</a></h2>
     <ul class="side-topics">
-      {topics.map(([cat, list]) => (
+      {topics.map(([cat, list]) => cat !== currentCategory ? (
+        <li><p class="side-link"><a href={`/posts/?field=${encodeURIComponent(cat)}`}>{cat}</a> <small>{list.length}편</small></p></li>
+      ) : (
         <li>
-          <details open={cat === currentCategory}>
+          <details open>
             <summary>{cat} <small>{list.length}편</small></summary>
             <ul>
               {list.map((p) => (

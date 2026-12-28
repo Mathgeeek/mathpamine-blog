@@ -187,6 +187,9 @@ a:hover { color: var(--accent); }
 .sidebar summary { cursor: pointer; padding: 4px 0; font-weight: 600; color: var(--text); }
 .sidebar summary a { color: inherit; text-decoration: none; }
 .sidebar summary a:hover { color: var(--accent); }
+.sidebar .side-link { margin: 0; padding: 4px 0; font-weight: 600; }
+.sidebar .side-link a { display: inline; padding: 0; color: var(--text); text-decoration: none; }
+.sidebar .side-link a:hover { color: var(--accent); background: none; }
 .sidebar small { color: var(--muted); font-weight: 400; font-size: .78rem; }
 .side-course.soon { padding: 4px 0 4px 16px; color: #a9aeb6; }
 .side-course.soon small { color: #b8bcc3; }
