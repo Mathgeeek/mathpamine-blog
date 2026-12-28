@@ -9,6 +9,7 @@ tags: ["100명의 죄수 문제", "순열", "고리 전략", "경우의 수", "�
 heroImage: ./01-thumbnail.jpg
 heroAlt: "줄무늬 옷을 입은 죄수가 나무 상자를 열어 보고 다른 죄수들이 문가에서 기다리는 그림. 제목은 ‘100명의 죄수, 함께 살아남는 법’"
 mpId: "MP-0840"
+tool: prisoners-loop
 prerequisites:
   - slug: permutations-and-combinations
     why: "번호를 일렬로 배열하는 순열의 개념"
