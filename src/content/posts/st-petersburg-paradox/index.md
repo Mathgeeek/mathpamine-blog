@@ -65,6 +65,8 @@ $$
 
 처음에 20달러쯤이면 할까 말까 망설였다면 꽤 정확한 직감이었던 셈이에요.
 
+동전 게임에는 이상한 일이 하나 더 있어요. 따로 하면 손해인 게임 두 개를 번갈아 했더니 [돈이 불어나는 경우](/parrondos-paradox/)가 있습니다.
+
 ## 천 달러의 무게
 
 이 문제는 1713년에 니콜라우스 베르누이가 꺼냈고, 사촌 다니엘 베르누이가 상트페테르부르크에서 [1738년에 낸 논문](https://archive.org/details/SpecimenTheoriaeNovaeDeMensuraSortis)으로 유명해졌어요. 이름도 거기서 왔습니다. 그 뒤로 나온 여러 풀이는 [스탠퍼드 철학 백과](https://plato.stanford.edu/entries/paradox-stpetersburg/)에 정리되어 있어요.
