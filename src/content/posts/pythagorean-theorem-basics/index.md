@@ -38,9 +38,9 @@ $300^2+400^2=250000$이고, 제곱해서 250000이 되는 수는 500입니다.
 ## 왜 제곱이 나올까
 
 $a^2$은 한 변이 $a$인 정사각형의 넓이예요.\
-그러니 이 식은 사실 넓이 이야기입니다. 작은 정사각형 두 개를 합치면 큰 정사각형 하나와 넓이가 같다는 거죠.
+그러니 [이 식은 사실 넓이 이야기입니다](https://openstax.org/books/elementary-algebra/pages/3-4-solve-geometry-applications-triangles-rectangles-and-the-pythagorean-theorem). 작은 정사각형 두 개를 합치면 큰 정사각형 하나와 넓이가 같다는 거죠.
 
-증명도 넓이로 할 수 있어요.
+[증명도 넓이로 할 수 있어요](https://www.mathsisfun.com/geometry/pythagorean-theorem-proof.html).
 
 ![한 변이 a+b인 큰 정사각형에 직각변 a, b인 직각삼각형 네 개를 넣고 가운데 한 변 c인 정사각형을 남긴 그림. 가운데 넓이는 c²](./02-square-proof.jpg)
 

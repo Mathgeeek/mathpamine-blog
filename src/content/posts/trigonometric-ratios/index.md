@@ -38,7 +38,7 @@ related:
 직각삼각형에서 각 $A$를 기준으로 볼게요.\
 직각과 마주 보는 가장 긴 변이 **빗변**, $A$와 마주 보는 변이 대변(높이라고 불러도 돼요), $A$에 붙어 있는 나머지 한 변이 이웃변(밑변)입니다.
 
-두 변을 골라 나누는 방법에 하나씩 이름이 있어요.
+[두 변을 골라 나누는 방법에 하나씩 이름](https://openstax.org/books/precalculus-2e/pages/5-4-right-triangle-trigonometry)이 있어요.
 
 $$
 \begin{aligned}
