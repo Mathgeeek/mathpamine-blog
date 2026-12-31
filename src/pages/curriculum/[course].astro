@@ -21,6 +21,10 @@ const tree = courseTree(all, course).filter((u) => u.posts.length > 0); // 글�
 const n = coursePosts(all, course).length;
 const intro = intros[course]; // 소개를 아직 쓰지 않은 과목은 없을 수 있다
 const start = (intro?.start ?? []).map((s) => ({ ...s, post: all.find((p) => p.id === s.slug) })).filter((s) => s.post);
+// 번호는 교과서 차례의 글이 1번부터 lastOrder번까지 빠짐없이 올라간 과목에만 붙인다. 빈 곳이 있으면 나중에 번호가 밀리기 때문.
+const orders = new Set(coursePosts(all, course).map((p) => p.data.order));
+const complete = !!intro?.lastOrder && Array.from({ length: intro.lastOrder }, (_, i) => i + 1).every((k) => orders.has(k));
+const number = new Map(complete ? tree.flatMap((u) => u.posts).map((p, i) => [p.id, i + 1]) : []);
 const heading = ['공통수학1', '공통수학2', '대수'].includes(info.fullName) ? info.fullName : subject;
 const jsonLd = [{
   '@context': 'https://schema.org', '@type': 'BreadcrumbList',
@@ -52,7 +56,7 @@ const jsonLd = [{
             <li>
               <a href={`/${p.id}/`}>
                 <Image src={p.data.heroImage} alt="" widths={[240, 480]} sizes="(max-width: 600px) 45vw, 240px" loading="lazy" />
-                <span set:html={rad(p.data.title)} />
+                <span>{number.has(p.id) && <b>{number.get(p.id)}. </b>}<Fragment set:html={rad(p.data.title)} /></span>
               </a>
             </li>
           ))}
