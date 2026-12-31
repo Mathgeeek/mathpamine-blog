@@ -43,7 +43,7 @@ $$
 $-i$도 제곱하면 $-1$이 되니, $x^2 = -1$의 해는 $i$와 $-i$ 두 개예요.
 
 이런 수를 처음 마주한 사람들도 꺼림칙해했어요.\
-[1545년에 나온 카르다노의 책](https://old.maa.org/press/periodicals/convergence/mathematical-treasure-cardanos-ars-magna)에 음수의 제곱근이 등장하는데, 쓸모없는 것처럼 적어 두었습니다.\
+[1545년에 나온 카르다노의 책](https://mathshistory.st-andrews.ac.uk/Biographies/Cardan/)에 음수의 제곱근이 등장하는데, 쓸모없는 것처럼 적어 두었습니다.\
 이름도 상상의 수라는 뜻의 허수(imaginary number)가 됐고요.
 
 ## 실수와 섞어 쓰면
