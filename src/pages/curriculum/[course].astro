@@ -1,8 +1,10 @@
 ---
+import { Image } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
 import { getPosts } from '../../lib/posts';
 import { rad } from '../../lib/radical.mjs';
 import { courses, coursePosts, courseTree, subjectName } from '../../lib/curriculum';
+import intros from '../../data/course-intro.json'; // 과목 소개, 막힌 사람이 먼저 읽을 글, 단원 설명
 
 export async function getStaticPaths() {
   const all = await getPosts();
@@ -17,6 +19,9 @@ const description = info.subject
   : `${info.fullName}${info.old ? `(구 ${info.old})` : ''} 수학을 2022 개정 교과서 단원 순서대로 정리했어요. 대단원별로 개념 글을 차례대로 읽을 수 있어요.`;
 const tree = courseTree(all, course).filter((u) => u.posts.length > 0); // 글이 없는 대단원은 숨긴다
 const n = coursePosts(all, course).length;
+const intro = intros[course]; // 소개를 아직 쓰지 않은 과목은 없을 수 있다
+const start = (intro?.start ?? []).map((s) => ({ ...s, post: all.find((p) => p.id === s.slug) })).filter((s) => s.post);
+const heading = ['공통수학1', '공통수학2', '대수'].includes(info.fullName) ? info.fullName : subject;
 const jsonLd = [{
   '@context': 'https://schema.org', '@type': 'BreadcrumbList',
   itemListElement: [
@@ -27,14 +32,31 @@ const jsonLd = [{
 }];
 ---
 <Base title={`${subject} 개념 정리`} description={description} jsonLd={jsonLd} side={{ currentCourse: course }}>
-  <div class="wrap-narrow page curriculum-page">
+  <div class="wrap page curriculum-page">
     <nav class="crumbs" aria-label="현재 위치"><a href="/">홈</a> › <a href="/curriculum/">교과 개념</a></nav>
-    <h1>{subject} 개념</h1>
-    <p>2022 개정 교과서 단원 순서대로 읽으면 돼요. 지금 {n}편이에요.</p>
+    <h1>{heading} 개념</h1>
+    {intro && <p>{intro.intro}</p>}
+    <p>2022 개정 교과서 단원 순서로 놓았어요. 지금 {n}편이에요.</p>
+    {start.length > 0 && (
+      <div class="course-start">
+        <strong>여기부터 읽어도 돼요</strong>
+        <ul>{start.map((s) => <li><span>{s.when}</span><a href={`/${s.slug}/`} set:html={rad(s.post.data.title.split(':')[0])} /></li>)}</ul>
+      </div>
+    )}
     {tree.map((u) => (
       <section class="unit-block">
         <h2>{u.unit}</h2>
-        <ol>{u.posts.map((p) => <li><a href={`/${p.id}/`} set:html={rad(p.data.title)} /></li>)}</ol>
+        {intro?.units[u.unit] && <p class="unit-note">{intro.units[u.unit]}</p>}
+        <ol class="unit-cards">
+          {u.posts.map((p) => (
+            <li>
+              <a href={`/${p.id}/`}>
+                <Image src={p.data.heroImage} alt="" widths={[240, 480]} sizes="(max-width: 600px) 45vw, 240px" loading="lazy" />
+                <span set:html={rad(p.data.title)} />
+              </a>
+            </li>
+          ))}
+        </ol>
       </section>
     ))}
   </div>

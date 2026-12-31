@@ -6,6 +6,7 @@ export async function GET({ site }) {
   const urls = [
     { loc: new URL('/', site).href, lastmod: posts[0] ? day(posts[0].data.pubDate) : undefined },
     { loc: new URL('/posts/', site).href },
+    { loc: new URL('/tools/', site).href },
     { loc: new URL('/about/', site).href },
     ...posts.map((p) => ({ loc: new URL(`/${p.id}/`, site).href, lastmod: day(p.data.updatedDate ?? p.data.pubDate) })),
   ];

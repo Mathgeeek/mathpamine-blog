@@ -247,8 +247,25 @@ a:hover { color: var(--accent); }
 .course-grid small { display: block; font-weight: 400; color: var(--muted); font-size: .85rem; }
 .course-grid li > span { color: #a9aeb6; background: transparent; }
 .unit-block h2 { font-size: 1.25rem; margin: 32px 0 6px; }
-.unit-block ol { padding-left: 1.4em; margin: 0; }
-.unit-block li { padding: 6px 0; }
+.curriculum-page > p { max-width: 720px; }
+.unit-note { max-width: 720px; margin: 0 0 14px; color: var(--muted); font-size: .95rem; }
+.unit-cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 22px 14px; }
+.unit-cards a { display: block; color: var(--text); text-decoration: none; }
+.unit-cards img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; border: 1px solid var(--line); }
+.unit-cards span:not(.rad) { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; margin-top: 8px; font-size: .95rem; font-weight: 600; line-height: 1.45; }
+.unit-cards a:hover { color: var(--accent-ink); }
+.unit-cards a:hover img { border-color: var(--accent); }
+.course-start { max-width: 720px; margin: 20px 0; padding: 14px 20px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.course-start ul { list-style: none; margin: 8px 0 0; padding: 0; }
+.course-start li { padding: 7px 0; }
+.course-start li span:not(.rad) { display: block; color: var(--muted); font-size: .9rem; }
+.tool-links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.tool-links a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--text); text-decoration: none; }
+.tool-item { margin-top: 44px; }
+.tool-item h2 { margin: 0 0 6px; font-size: 1.35rem; }
+.tool-item .mp-tool { margin: 14px 0 10px; scroll-margin-top: 80px; }
+.tool-item .mp-tool table { width: 100%; text-align: left; }
+@media (max-width: 600px) { .unit-cards { grid-template-columns: 1fr 1fr; gap: 18px 10px; } .unit-cards span:not(.rad) { font-size: .88rem; } }
 .unit-block .soon { color: var(--muted); font-size: .95rem; margin: 0; }
 
 /* 글자 루트 √2 → 막대 있는 근호(2026-12-18, src/lib/radical.mjs) */

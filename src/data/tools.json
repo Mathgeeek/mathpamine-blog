@@ -1,0 +1,32 @@
+[
+  {
+    "tool": "monty-hall",
+    "slug": "monty-hall-problem",
+    "name": "몬티 홀",
+    "question": "문 세 개 가운데 하나에만 차가 있어요. 사회자가 빈 문을 열어 준 다음, 바꾸는 게 나을까요?"
+  },
+  {
+    "tool": "birthday-room",
+    "slug": "birthday-problem-probability",
+    "name": "생일이 겹치는 방",
+    "question": "스물세 명이 모인 방에 생일이 같은 두 사람이 있을까요?"
+  },
+  {
+    "tool": "prisoners-loop",
+    "slug": "100-prisoners-problem",
+    "name": "죄수 100명",
+    "question": "저마다 상자 50개만 열 수 있는데, 100명이 모두 자기 번호를 찾아야 해요. 가능할까요?"
+  },
+  {
+    "tool": "benford-count",
+    "slug": "benfords-law",
+    "name": "맨 앞자리 세기",
+    "question": "수를 잔뜩 모아 맨 앞자리만 세면 1부터 9까지 고르게 나올까요?"
+  },
+  {
+    "tool": "sector-double",
+    "slug": "circles-and-sectors",
+    "name": "부채꼴 늘리기",
+    "question": "중심각을 2배로 늘리면 호와 넓이는 2배가 될까요? 현도 그럴까요?"
+  }
+]

@@ -1,7 +1,7 @@
 // 글 머리말에 tool: 이름 이 있으면 h2 앞에 체험 도구를 넣는다(위치는 아래 BEFORE).
 // 본문 파일이 아니라 머리말로 지정하므로, 글을 고쳐 써도 도구가 사라지지 않는다.
 // 움직이는 부분은 public/tools/<이름>.js
-const TOOLS = {
+export const TOOLS = {
   'monty-hall': `<section class="mp-tool" id="tool-monty-hall" aria-label="몬티 홀 직접 해 보기">
 <p class="tool-title">직접 해 보기</p>
 <p class="tool-msg" data-msg aria-live="polite">문을 하나 골라 보세요. 차는 한 곳에만 있어요.</p>
