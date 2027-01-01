@@ -1,7 +1,9 @@
-// /api/view 만 이 코드가 처리하고, 나머지 주소는 빌드된 정적 파일이 그대로 나간다.
+// /api/view 와 /edit/ 만 이 코드가 처리하고, 나머지 주소는 빌드된 정적 파일이 그대로 나간다.
 // 날짜(한국 시간)와 조회수만 저장한다. IP 같은 방문자 정보는 남기지 않는다.
 import { DurableObject } from 'cloudflare:workers';
 import { VIEWS_SHOW, VIEWS_MIN } from '../src/site.config.mjs';
+import { handleEdit } from './editor.js';
+import editorPage from './editor.html';
 
 const BOT = /bot|crawl|spider|slurp|yeti|daum|headless|lighthouse|preview|facebookexternalhit|curl|wget|python/i;
 
@@ -22,6 +24,8 @@ export class ViewCounter extends DurableObject {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    // 글 고치기(주인만). 권한 검사는 editor.js
+    if (url.pathname === '/edit' || url.pathname.startsWith('/edit/')) return handleEdit(request, env, editorPage);
     if (url.pathname !== '/api/view') return env.ASSETS.fetch(request);
     if (request.method !== 'GET' && request.method !== 'POST') return new Response(null, { status: 405 });
 

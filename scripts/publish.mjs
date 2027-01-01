@@ -6,6 +6,7 @@
 import { readFileSync, writeFileSync, mkdirSync, copyFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { execSync } from 'node:child_process';
+import { syncRemote, lastWebEdit } from './web-edit-lib.mjs';
 
 const args = process.argv.slice(2);
 const push = args.includes('--push');
@@ -18,6 +19,18 @@ const ROOT = '..';
 const WORK = join(ROOT, '03_콘텐츠작업');
 const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10); // KST
 const run = (cmd) => execSync(cmd, { stdio: 'inherit', shell: true });
+
+// 사이트에서 직접 고친 내용(/edit/)을 옛 원고로 덮어쓰지 않게: 올리기 전에 원격을 먼저 받고, 겹치면 멈춘다(2027-01-01)
+syncRemote();
+const clash = folders.filter((f) => {
+  const meta = JSON.parse(readFileSync(join(WORK, f, '발행.json'), 'utf8'));
+  const web = lastWebEdit(meta.slug);
+  return web && meta.webSynced !== web;
+});
+if (clash.length) {
+  console.error(`멈춤: 사이트에서 직접 고친 글이 있어요: ${clash.join(', ')}\n먼저 node scripts/web-edits.mjs ${clash.join(' ')} 로 고친 내용을 원고에 가져오세요.`);
+  process.exit(1);
+}
 
 const planned = JSON.parse(readFileSync('src/data/planned-posts.json', 'utf8'));
 const done = [];

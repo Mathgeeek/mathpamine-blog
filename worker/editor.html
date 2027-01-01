@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>글 고치기 | Mathpamine</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.47/dist/katex.min.css" integrity="sha384-nH0MfJ44wi1dd7w6jinlyBgljjS8EJAh2JBoRad8a3VDw2K69vfaaqm4WnR+gXtA" crossorigin="anonymous">
+<style>
+  :root { color-scheme: light; --line: #e5ded6; --accent: #d9480f; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body { font: 16px/1.7 system-ui, "Malgun Gothic", sans-serif; background: #fffaf5; color: #222; display: flex; flex-direction: column; height: 100dvh; }
+  header, footer { display: flex; gap: 8px; align-items: center; padding: 8px 12px; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+  footer { border-top: 1px solid var(--line); border-bottom: 0; padding-bottom: max(8px, env(safe-area-inset-bottom)); }
+  header b { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  a { color: var(--accent); }
+  button { font: inherit; padding: 6px 14px; border: 1px solid var(--line); border-radius: 8px; background: #fff; color: #222; cursor: pointer; }
+  button.primary { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 700; }
+  button:disabled { opacity: .45; cursor: default; }
+  #notice { padding: 6px 12px; background: #fff3bf; font-size: 14px; }
+  #status { flex: 1; min-width: 12em; font-size: 14px; }
+  #status.bad { color: #c92a2a; font-weight: 700; }
+  label.check { font-size: 14px; display: flex; gap: 4px; align-items: center; }
+  main { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 1fr; }
+  section { min-height: 0; overflow: auto; padding: 12px; }
+  #write { display: flex; flex-direction: column; gap: 6px; border-right: 1px solid var(--line); }
+  input, textarea { font: 16px/1.6 ui-monospace, Consolas, "Malgun Gothic", monospace; width: 100%; padding: 8px; border: 1px solid var(--line); border-radius: 8px; background: #fff; color: #222; }
+  textarea#body { flex: 1; min-height: 200px; resize: none; }
+  textarea#description { resize: vertical; }
+  small { color: #666; }
+  #view img { max-width: 100%; height: auto; }
+  #view table { border-collapse: collapse; } #view th, #view td { border: 1px solid var(--line); padding: 4px 8px; }
+  #view .katex-display { overflow-x: auto; overflow-y: hidden; }
+  #view .katex-error { background: #ffe3e3; }
+  .tabs { display: none; }
+  dialog { border: 1px solid var(--line); border-radius: 12px; width: min(560px, 94vw); max-height: 80dvh; padding: 16px; }
+  dialog li { margin: 0 0 10px; } dialog ul { padding-left: 0; list-style: none; }
+  @media (max-width: 800px) {
+    .tabs { display: flex; gap: 4px; }
+    .tabs button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); font-weight: 700; }
+    main { display: block; }
+    main > section { height: 100%; border: 0; }
+    main[data-tab="write"] > #view, main[data-tab="view"] > #write { display: none; }
+    header b { font-size: 0; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <b id="name">글 고치기</b>
+  <span class="tabs"><button type="button" id="tabWrite" aria-pressed="true">원고</button><button type="button" id="tabView" aria-pressed="false">미리보기</button></span>
+  <button type="button" id="history" disabled>고친 기록</button>
+  <a id="back" href="/">글 보기</a>
+</header>
+<div id="notice" hidden></div>
+<main data-tab="write">
+  <section id="write">
+    <small>제목</small><input id="title" disabled>
+    <small>검색 설명</small><textarea id="description" rows="2" disabled></textarea>
+    <small>본문 (수식은 $ 표시 사이)</small><textarea id="body" spellcheck="false" disabled></textarea>
+  </section>
+  <section id="view"></section>
+</main>
+<footer>
+  <label class="check"><input type="checkbox" id="mark" style="width:auto">글에 ‘고침’ 날짜 표시</label>
+  <span id="status" role="status">불러오는 중…</span>
+  <button type="button" id="save" class="primary" disabled>저장</button>
+</footer>
+<dialog id="dialog"><p><b>고친 기록</b></p><ul id="log"></ul><button type="button" id="close">닫기</button></dialog>
+
+<script nonce="__NONCE__" src="https://cdn.jsdelivr.net/npm/marked@15.0.12/marked.min.js" integrity="sha384-948ahk4ZmxYVYOc+rxN1H2gM1EJ2Duhp7uHtZ4WSLkV4Vtx5MUqnV+l7u9B+jFv+" crossorigin="anonymous"></script>
+<script nonce="__NONCE__" src="https://cdn.jsdelivr.net/npm/katex@0.16.47/dist/katex.min.js" integrity="sha384-CwjPRVHTvLiMBFjEoij+QZViMV5rhTOIp7CJzl24JEqpRDA1sJFHVXXLURktbYYp" crossorigin="anonymous"></script>
+<script nonce="__NONCE__">
+(function () {
+  // 비교용 글(1월 28일쯤까지 본문을 바꾸지 않기로 한 글)
+  var HELD = 'goldbach-conjecture russells-paradox bayes-theorem moving-sofa-problem fourier-series-epicycles law-of-large-numbers correlation-vs-causation carl-friedrich-gauss euclid non-euclidean-geometry collatz-conjecture prime-factorization-cryptography modular-arithmetic complex-multiplication-rotation mobius-strip klein-bottle enigma-machine qr-code-error-correction banach-tarski-paradox secretary-problem regression-to-the-mean accuracy-paradox six-degrees-of-separation nine-dot-puzzle arrows-impossibility-theorem birthday-attack braess-paradox bridge-and-torch-puzzle chomp-game counterfeit-coin-puzzle floating-point-error friendship-paradox hairy-ball-theorem hamming-code harmonic-series-book-stacking inspection-paradox kaprekar-constant-6174 mutilated-chessboard nontransitive-dice parrondos-paradox penneys-game penrose-tiling perfect-shuffle reuleaux-triangle riffle-shuffle-seven-times square-cube-law two-envelope-paradox'.split(' ');
+  var $ = function (id) { return document.getElementById(id); };
+  var slug = new URLSearchParams(location.search).get('post') || '';
+  var draftKey = 'mp_draft_' + slug;
+  var post = null, busy = false, timer = 0;
+
+  function status(text, bad) { $('status').textContent = text; $('status').className = bad ? 'bad' : ''; }
+  function values() { return { title: $('title').value, description: $('description').value, body: $('body').value }; }
+  function dirty() { return post && (values().title !== post.title || values().description !== post.description || values().body !== post.body); }
+
+  function call(route, data) {
+    var init = data ? { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(data) } : {};
+    init.redirect = 'manual';
+    return fetch('/edit/api/' + route, init).then(function (r) {
+      // 로그인 시간이 끝나면 Access가 로그인 화면으로 돌려보낸다
+      if (r.type === 'opaqueredirect' || r.status === 401) throw new Error('로그인 시간이 끝났어요. 화면을 새로 고치면 다시 로그인돼요. 쓰던 내용은 남아 있어요.');
+      return r.json().catch(function () { return { error: '권한이 없거나 응답이 이상해요(' + r.status + ')' }; }).then(function (d) {
+        if (!r.ok) throw new Error(d.error);
+        return d;
+      });
+    });
+  }
+
+  // 미리보기: 수식을 먼저 빼 두고 마크다운을 바꾼 뒤 다시 끼운다
+  function render() {
+    var maths = [];
+    function keep(tex, display) {
+      maths.push(katex.renderToString(tex, { displayMode: display, throwOnError: false, strict: false }));
+      return '@@M' + (maths.length - 1) + '@@';
+    }
+    var src = $('body').value
+      .replace(/(```[\s\S]*?```|`[^`\n]*`)|\$\$([\s\S]+?)\$\$|(?<!\\)\$((?:\\.|[^$\\\n]|\n(?!\n))+?)\$/g, function (all, code, block, inline) {
+        if (code) return code;
+        return block !== undefined ? keep(block, true) : keep(inline, false);
+      });
+    var html = marked.parse(src).replace(/@@M(\d+)@@/g, function (_, i) { return maths[i]; });
+    var box = document.createElement('template');
+    box.innerHTML = html;
+    box.content.querySelectorAll('img').forEach(function (img) {
+      var s = img.getAttribute('src') || '';
+      if (s.indexOf('./') === 0) img.setAttribute('src', 'https://raw.githubusercontent.com/Mathgeeek/mathpamine-blog/main/src/content/posts/' + slug + '/' + s.slice(2));
+    });
+    var h = document.createElement('h1');
+    h.textContent = $('title').value;
+    $('view').replaceChildren(h, box.content);
+  }
+
+  function changed() {
+    clearTimeout(timer);
+    timer = setTimeout(render, 300);
+    var d = dirty();
+    $('save').disabled = !d || busy;
+    try {
+      if (d) localStorage.setItem(draftKey, JSON.stringify(Object.assign({ sha: post.sha }, values())));
+      else localStorage.removeItem(draftKey);
+    } catch (e) {}
+  }
+
+  function fill(v) { $('title').value = v.title; $('description').value = v.description; $('body').value = v.body; }
+
+  function load() {
+    return call('post?slug=' + encodeURIComponent(slug)).then(function (d) {
+      post = d;
+      fill(d);
+      var draft = null;
+      try { draft = JSON.parse(localStorage.getItem(draftKey)); } catch (e) {}
+      if (draft && (draft.title !== d.title || draft.description !== d.description || draft.body !== d.body)) {
+        var old = draft.sha !== d.sha;
+        if (confirm(old ? '저장하지 않은 내용이 있지만, 그 뒤에 글이 바뀌었어요. 그래도 불러올까요? (저장하면 바뀐 부분을 덮어써요)' : '저장하지 않은 내용이 있어요. 이어서 고칠까요?')) fill(draft);
+      }
+      ['title', 'description', 'body', 'history'].forEach(function (id) { $(id).disabled = false; });
+      status('불러왔어요.');
+      render();
+      changed();
+    });
+  }
+
+  function waitLive(commit) {
+    var tries = 0;
+    (function check() {
+      tries++;
+      call('live?slug=' + slug + '&commit=' + commit).then(function (d) {
+        if (d.live) return status('실제 사이트에 반영됐어요.');
+        if (d.live === null) return status('저장했어요. 몇 분 뒤 글을 새로 고쳐 확인해 주세요.');
+        if (tries >= 20) return status('저장은 됐지만 10분이 지나도 반영되지 않았어요. Claude에게 알려 주세요.', true);
+        status('저장했어요. 사이트에 반영하는 중…');
+        setTimeout(check, 30000);
+      }).catch(function (e) { status(e.message, true); });
+    })();
+  }
+
+  function send(route, data) {
+    busy = true;
+    $('save').disabled = true;
+    status('저장하는 중…');
+    return call(route, data).then(function (d) {
+      try { localStorage.removeItem(draftKey); } catch (e) {}
+      return load().then(function () { $('mark').checked = false; waitLive(d.commit); });
+    }).catch(function (e) { status(e.message, true); }).then(function () { busy = false; $('save').disabled = !dirty(); });
+  }
+
+  $('save').onclick = function () {
+    render();
+    if ($('view').querySelector('.katex-error') && !confirm('빨간색으로 보이는 잘못된 수식이 있어요. 그대로 저장하면 사이트에 반영되지 않아요. 그래도 저장할까요?')) return;
+    var v = values();
+    send('save', { slug: slug, sha: post.sha, title: v.title, description: v.description, body: v.body, markUpdated: $('mark').checked });
+  };
+
+  $('history').onclick = function () {
+    call('history?slug=' + slug).then(function (list) {
+      $('log').replaceChildren.apply($('log'), list.map(function (c, i) {
+        var li = document.createElement('li');
+        var text = document.createElement('div');
+        text.textContent = new Date(c.date).toLocaleString('ko-KR') + ' · ' + c.message;
+        li.appendChild(text);
+        if (i === 0) { li.append('(지금 상태)'); return li; }
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.textContent = '이때로 되돌리기';
+        b.onclick = function () {
+          if (!confirm('글 전체를 이때 상태로 되돌릴까요? 되돌린 것도 다시 되돌릴 수 있어요.')) return;
+          $('dialog').close();
+          send('restore', { slug: slug, sha: post.sha, ref: c.id });
+        };
+        li.appendChild(b);
+        return li;
+      }));
+      $('dialog').showModal();
+    }).catch(function (e) { status(e.message, true); });
+  };
+  $('close').onclick = function () { $('dialog').close(); };
+
+  ['tabWrite', 'tabView'].forEach(function (id) {
+    $(id).onclick = function () {
+      var tab = id === 'tabWrite' ? 'write' : 'view';
+      document.querySelector('main').dataset.tab = tab;
+      $('tabWrite').setAttribute('aria-pressed', String(tab === 'write'));
+      $('tabView').setAttribute('aria-pressed', String(tab === 'view'));
+      if (tab === 'view') render();
+    };
+  });
+  ['title', 'description', 'body'].forEach(function (id) { $(id).addEventListener('input', changed); });
+  addEventListener('beforeunload', function (e) { if (dirty()) e.preventDefault(); });
+
+  if (!/^[a-z0-9-]+$/.test(slug)) {
+    status('고칠 글을 열고 ‘수정’ 버튼을 눌러 들어오세요.', true);
+    return;
+  }
+  $('name').textContent = slug;
+  $('back').href = '/' + slug + '/';
+  if (HELD.indexOf(slug) >= 0) {
+    $('notice').textContent = '비교용 글이에요. 1월 28일쯤까지는 틀린 내용만 고쳐 주세요.';
+    $('notice').hidden = false;
+  }
+  load().catch(function (e) { status(e.message, true); });
+})();
+</script>
+</body>
+</html>

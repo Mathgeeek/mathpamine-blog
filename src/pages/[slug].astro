@@ -122,6 +122,18 @@ const kdate = (x: Date) => `${x.getUTCFullYear()}년 ${x.getUTCMonth() + 1}월 $
       {d.tags.length > 0 && <ul class="tags" aria-label="태그">{d.tags.map((t) => <li>#{t}</li>)}</ul>}
     </div>
   </article>
+  {/* 글 고치기 버튼: ?me=1 을 해 둔 브라우저에만 생긴다. 보호는 이 버튼이 아니라 /edit/ 의 로그인이 한다 */}
+  <script is:inline define:vars={{ slug: post.id }}>
+    (function () {
+      try { if (localStorage.getItem('mp_me') !== '1' && !/(?:^|; )mp_me=1/.test(document.cookie)) return; } catch (e) { return; }
+      var a = document.createElement('a');
+      a.href = '/edit/?post=' + slug;
+      a.rel = 'nofollow';
+      a.textContent = '✏️ 수정';
+      a.style.cssText = 'position:fixed;right:16px;bottom:16px;z-index:50;background:#333;color:#fff;padding:10px 16px;border-radius:999px;font-size:15px;text-decoration:none';
+      document.body.appendChild(a);
+    })();
+  </script>
   {d.tool && <script is:inline src={`/tools/${d.tool}.js`} defer></script>}
   {moreCards.length > 0 && (
     <section class="wrap related">
