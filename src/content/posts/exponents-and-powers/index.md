@@ -3,11 +3,12 @@ title: "거듭제곱: 두 배씩 곱하면 왜 이렇게 빨리 커질까"
 seoTitle: "거듭제곱이란? 종이를 42번 접으면 달에 닿는 이유"
 description: "두께 0.1mm 종이를 42번 접으면 달까지 닿아요. 거듭제곱의 뜻과 밑·지수, 2의 10제곱이 약 1000이라는 어림, 0제곱이 1인 이유, 체스판 쌀알 이야기로 두 배의 힘을 느껴 보세요."
 pubDate: 2026-12-15
-updatedDate: 2026-12-31
+updatedDate: 2027-01-02
 category: "수와 연산"
 tags: ["거듭제곱", "지수", "밑과 지수", "종이 접기 달", "2의 거듭제곱", "체스판 쌀알"]
 heroImage: ./01-thumbnail.jpg
 heroAlt: "차곡차곡 높아진 종이 탑이 달에 닿은 그림. 제목은 ‘종이를 42번 접으면 달까지 닿을까?’"
+tool: paper-fold
 related:
   - slug: multiplication-rule
     why: "같은 확률을 거듭 곱하면 얼마나 빨리 작아지는지"

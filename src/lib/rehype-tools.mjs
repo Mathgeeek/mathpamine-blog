@@ -102,6 +102,36 @@ export const TOOLS = {
 </table>
 <p class="tool-help">주황 막대가 지금 센 비율이고, 검은 눈금이 벤포드 법칙의 값이에요. 곱해서 만든 수는 눈금 가까이 가지만, 1~999에서 아무거나 뽑으면 아홉 숫자가 모두 11% 근처에 머뭅니다.</p>
 </section>`,
+  'block-pi': `<section class="mp-tool" id="tool-block-pi" aria-label="블록 충돌 횟수 직접 세어 보기">
+<p class="tool-title">직접 해 보기</p>
+<p class="tool-msg" data-msg aria-live="polite">작은 블록은 1kg이에요. 큰 블록의 무게를 고르고, 정말 그만큼 부딪히는지 세어 보세요.</p>
+<div class="tool-row" data-mass></div>
+<p class="tool-big"><span data-count>0</span>번</p>
+<div class="tool-pair"><canvas data-track width="600" height="300" role="img" aria-label="벽과 두 블록"></canvas><canvas data-circle width="400" height="300" role="img" aria-label="두 블록의 속도를 나타낸 점이 원 위를 옮겨 다니는 그림"></canvas></div>
+<div class="tool-row"><button type="button" class="tool-go" data-act="run">밀어 보기</button></div>
+<table class="tool-score"><thead><tr><th scope="col">큰 블록</th><th scope="col">충돌 횟수</th></tr></thead><tbody data-score></tbody></table>
+<p class="tool-help">원 그림의 점은 두 블록의 속도예요. 부딪힐 때마다 원 위의 다른 곳으로 옮겨 가요. 100배씩 무겁게 하면 횟수의 자릿수가 하나씩 늘어나는데, 10kg은 어떨까요?</p>
+</section>`,
+  'circle-cut': `<section class="mp-tool" id="tool-circle-cut" aria-label="원 위의 점을 이어 조각 세어 보기">
+<p class="tool-title">직접 해 보기</p>
+<p class="tool-msg" data-msg aria-live="polite">원 위에 점을 찍고 모두 이으면 원이 몇 조각으로 나뉠까요? 점을 하나씩 늘려 보세요.</p>
+<canvas class="tool-square" data-cv width="600" height="600" role="img" aria-label="원 위의 점을 모두 이어 나눈 조각"></canvas>
+<p class="tool-big"><span data-count>1</span>조각</p>
+<table class="tool-score"><thead><tr><th scope="col">점</th><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th><th scope="col">4</th><th scope="col">5</th><th scope="col">6</th></tr></thead><tbody><tr><th scope="row">조각</th><td data-t="1"></td><td data-t="2"></td><td data-t="3"></td><td data-t="4"></td><td data-t="5"></td><td data-t="6"></td></tr></tbody></table>
+<div data-guess hidden><p>점 6개면 몇 조각일까요? 먼저 골라 보세요.</p><div class="tool-row" data-opts></div></div>
+<div class="tool-row"><button type="button" class="tool-go" data-act="next">점 하나 더 찍기</button><button type="button" data-act="reset">처음부터</button></div>
+<p class="tool-verdict" data-verdict></p>
+</section>`,
+  'paper-fold': `<section class="mp-tool" id="tool-paper-fold" aria-label="종이를 계속 접어 보기">
+<p class="tool-title">직접 해 보기</p>
+<p class="tool-msg" data-msg aria-live="polite">두께 0.1mm 종이를 계속 접을 수 있다고 해 볼게요. 에베레스트산보다 높아지는 건 몇 번째일까요?</p>
+<div class="tool-row" data-opts></div>
+<p class="tool-big"><span data-n>0</span>번 접으면 <span data-h>0.1mm</span></p>
+<p class="tool-mark" data-mark></p>
+<div class="tool-row"><button type="button" data-act="one">한 번 접기</button><button type="button" class="tool-go" data-act="all">달까지 접기</button><button type="button" data-act="reset">처음부터</button></div>
+<p class="tool-verdict" data-verdict></p>
+<p class="tool-help">계산으로만 해 보는 거예요. 진짜 종이는 몇 번만 접어도 더 접히지 않아요.</p>
+</section>`,
 };
 // 도구를 몇 번째 h2 앞에 넣을지(0부터). 적지 않으면 첫 h2 앞
 const BEFORE = { 'prisoners-loop': 1, 'sector-double': 2 };

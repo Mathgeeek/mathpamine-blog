@@ -3,12 +3,13 @@ title: "1, 2, 4, 8, 16 다음은 32가 아니다? 원 위 점들의 반전"
 seoTitle: "원 위 점 6개로 나눈 조각은 최대 31개: 1, 2, 4, 8, 16 다음 수"
 description: "원 위에 점을 찍고 모두 이어 원을 나누면 조각은 1, 2, 4, 8, 16개예요. 다음은 32일까요? 점 6개에서 31조각으로 깨지는 이유를 현과 교점으로 풀고, 몇 개의 패턴만 보고 일반화하면 안 되는 까닭을 알아봐요."
 pubDate: 2026-12-15
-updatedDate: 2026-12-24
+updatedDate: 2027-01-02
 category: "경우의 수"
 tags: ["원 분할", "원 위의 점", "1 2 4 8 16 31", "패턴과 일반화", "조합 활용"]
 heroImage: ./01-thumbnail.jpg
 heroAlt: "생쥐 요리사가 여러 번 자른 둥근 피자를 보며 조각을 세는 그림. 제목은 ‘1, 2, 4, 8, 16… 다음은 32가 아니다?’"
 mpId: "MP-0059"
+tool: circle-cut
 prerequisites:
   - slug: permutations-and-combinations
     why: "점 4개를 고르는 방법의 수를 조합으로 세는 법"
